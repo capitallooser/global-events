@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T21:41:02Z",
+  "updatedAt": "2026-11-29T02:39:27Z",
   "instruments": [
     {
       "key": "nifty",
@@ -74,20 +74,20 @@
     {
       "key": "usdinr",
       "label": "USD/INR",
-      "price": 92.98,
-      "change": 0.545,
-      "changePct": 0.59,
-      "sourceTimestamp": "2026-11-27T22:05:00Z",
+      "price": 92.99,
+      "change": 0.555,
+      "changePct": 0.6,
+      "sourceTimestamp": "2026-11-27T23:59:00Z",
       "sourceName": "Yahoo Finance",
-      "status": "Delayed"
+      "status": "Last available"
     },
     {
       "key": "bitcoin",
       "label": "Bitcoin",
-      "price": 59187.4297,
-      "change": -678.6363,
-      "changePct": -1.134,
-      "sourceTimestamp": "2026-11-28T21:40:59Z",
+      "price": 59209.5898,
+      "change": -112.8632,
+      "changePct": -0.19,
+      "sourceTimestamp": "2026-11-29T02:39:21Z",
       "sourceName": "Yahoo Finance",
       "status": "Live"
     }
