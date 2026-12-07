@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-07T17:23:17Z",
-  "eventCount": 545,
+  "updatedAt": "2026-12-07T21:59:48Z",
+  "eventCount": 544,
   "sources": {
     "manual_fallback": {
       "status": "ok",
@@ -28,8 +28,9 @@
       "events": 24
     },
     "rbi": {
-      "status": "ok",
-      "events": 6
+      "status": "error",
+      "events": 0,
+      "error": "HTTP Error 418: Unknown Code"
     }
   }
 }
