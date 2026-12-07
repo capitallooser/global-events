@@ -1,114 +1,54 @@
 {
-  "updatedAt": "2026-12-07T04:10:34.192Z",
-  "source": "https://archives.nseindia.com/content/indices/ind_nifty50list.csv",
-  "status": "ok",
-  "error": null,
+  "updatedAt": "2026-12-07T15:32:30.260Z",
+  "source": "https://capitallooser.github.io/global-events/nifty50.json",
+  "status": "fallback",
+  "error": "Error: official 403",
   "items": [
-    {
-      "symbol": "COALINDIA",
-      "company": "Coal India Ltd.",
-      "industry": "Oil Gas & Consumable Fuels",
-      "relevanceLevel": "low",
-      "relevanceScore": 31,
-      "reason": "Company-specific development",
-      "latestHeadline": "Stock to watch: Coal India, Sun Pharma, Zydus Lifesciences, SpiceJet - Business Standard",
-      "relatedStoryCount": 1,
-      "publishedAt": "2026-12-07T02:51:00.000Z",
-      "sources": [
-        "Business Standard"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNc0RYVE1VaDR5eGxPd2hCaWstYUFaaEE2emlNWUV6RVZyVV96Mm8ybEFWdnZqVm9nTGhNQnBiOUpiemFtX21QdUd4c3ZvdUUtN1N3YWhYRUt4VGs0U2s0OUM3RFYtMTBxZUVIc0NVbzdhMnl3c2E5RDMySEFYYm82X0EtaDd1cWxlaFZHbWJLVW5mUWRPVEU3RnRaaGpRSF9TVDdYeGVkb0tFWTBQTVBtMzQ5RGhhTEpUQ0NwQVZpWFdKWjQyeDVXUGJLMNIB0AFBVV95cUxQVUl0djUyRkZIcTBnZUtHNGJqVVdPR0hkaHMzMEdoQm10RHdmNkhKR0R2S0plYUtWQzBJRFN3UUR0YzdwR0hrczNaQk5GcFdzcjZMWmlmZUZROXBiWjhIcVRRWlk3RFFPQXdldTUwUkdGaWtaYlY3aVVMeHR6YUYyX004SWxWSXlZY2hXQVk5VUs3M2pkQzFWSVp6N3ZnLWIwb0lPRU1zMUNCLU9BT2FyMVZvbUxIaDBFM0dLcWJ5by1ULVdTOUJoc0ZNS09mMkFV?oc=5"
-    },
-    {
-      "symbol": "INDIGO",
-      "company": "InterGlobe Aviation Ltd.",
-      "industry": "Services",
-      "relevanceLevel": "low",
-      "relevanceScore": 31,
-      "reason": "Company-specific development",
-      "latestHeadline": "Stocks to watch, Dec 7: Indian Oil, Adani Ports, IndiGo, SpiceJet, Godrej Properties, Dr Reddy's, SAIL, NALCO - Upstox",
-      "relatedStoryCount": 1,
-      "publishedAt": "2026-12-07T01:46:41.000Z",
-      "sources": [
-        "Upstox"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOckRNZVQxZUo4R05mQkxZZzk4VUJudVZ0eVh5c3JOT05YbDFqV2FLT3JDTHgyM0s2SUZLS3FGQW10dU9tclBwOFZTSGo4VkEwYkRXRWJfUXZkTnZmcVZZcG1fdDFNZk5OSGhidmR1MUN2YkNxVkMwUzBJd2Z0V3pqNU93Sjd3aklYcmZyWG1pa0Z6Z0ZpLXM1bUQ1Yl9xOTg4QXhNcDlYaHFZcEdXZFFJOXNXZHBEaGpDbEpVRW5CRlNwZEpFWjVrUFZucEYtNDJuYUpDRkpOQV9BRko0Yy1qdUp1U2pEOHlmaUlyM0hjSzhoQURG?oc=5"
-    },
-    {
-      "symbol": "INFY",
-      "company": "Infosys Ltd.",
-      "industry": "Information Technology",
-      "relevanceLevel": "low",
-      "relevanceScore": 23,
-      "reason": "Company-specific development",
-      "latestHeadline": "IT Sector Stock Rally: Nifty IT Rebounds After Three Sessions of Losses as HCL Tech, Infosys and TCS Gain - Kotak Neo",
-      "relatedStoryCount": 1,
-      "publishedAt": "2026-12-04T07:42:05.000Z",
-      "sources": [
-        "Kotak Neo"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQjY4TjhvdGRiZzRMYzJ5NVE3REIxdXpBSldnVVg1b3I4NWhlZVU1aEpLOUhMMkRXY3VUdHVYZk9XZlhucTAtUHV3Mnp1S0swVDdxU0xMcXdxN3dPZi1RSGc1OTVla05BNzR0a2QwNno4anA1NnN1Qm1CbkNkT1BYZmh2V25iMDVWTU1UTzlxWGozWFBsZ0xZRFZzUkNXVjN2OFZkNDlzX2xjeXBJRnM4aU9yRW1PMlp5QndqSjFuUC11UHRyQkRJRXJWbUdPVWVVV2dmSVlCLUVEUQ?oc=5"
-    },
-    {
-      "symbol": "TCS",
-      "company": "Tata Consultancy Services Ltd.",
-      "industry": "Information Technology",
-      "relevanceLevel": "low",
-      "relevanceScore": 23,
-      "reason": "Company-specific development",
-      "latestHeadline": "IT Sector Stock Rally: Nifty IT Rebounds After Three Sessions of Losses as HCL Tech, Infosys and TCS Gain - Kotak Neo",
-      "relatedStoryCount": 3,
-      "publishedAt": "2026-12-04T07:42:05.000Z",
-      "sources": [
-        "Kotak Neo",
-        "Equitymaster"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQjY4TjhvdGRiZzRMYzJ5NVE3REIxdXpBSldnVVg1b3I4NWhlZVU1aEpLOUhMMkRXY3VUdHVYZk9XZlhucTAtUHV3Mnp1S0swVDdxU0xMcXdxN3dPZi1RSGc1OTVla05BNzR0a2QwNno4anA1NnN1Qm1CbkNkT1BYZmh2V25iMDVWTU1UTzlxWGozWFBsZ0xZRFZzUkNXVjN2OFZkNDlzX2xjeXBJRnM4aU9yRW1PMlp5QndqSjFuUC11UHRyQkRJRXJWbUdPVWVVV2dmSVlCLUVEUQ?oc=5"
-    },
-    {
-      "symbol": "TITAN",
-      "company": "Titan Company Ltd.",
-      "industry": "Consumer Durables",
-      "relevanceLevel": "low",
-      "relevanceScore": 23,
-      "reason": "Company-specific development",
-      "latestHeadline": "Sensex Today Trades Marginally Lower | Nifty Below 25,400 | TCS & Titan Company Top Losers - Equitymaster",
-      "relatedStoryCount": 1,
-      "publishedAt": "2026-11-18T08:00:00.000Z",
-      "sources": [
-        "Equitymaster"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWGQ2OFV0SVpETUpHX1ZDLTVIaXNLYzZkWlpsTWRtamg1TnBWcExUQ0JGLU1WQ3p0c2Y0V0JTbC1WUU9vTkJUZjRXemtvOWZ5NDVoMXY1QjdwYWM2UWF6emZhcGQwVFpWMnlXX3ZNbEFURVlHVjlWUjBzOGJJMjF6ZkdhU2JoZlk5NXNqMTFmd2lGOXhsUTV4QVNlZ1p6d09WcDVsQXEzYkVoQzh5cFF2QkVhVHR2Mi1CaDZwejFWa2M0b0JTSU9GRXBudnVhUmFRbXkxa3d5bzktYUtvWVVaSA?oc=5"
-    },
-    {
-      "symbol": "ASIANPAINT",
-      "company": "Asian Paints Ltd.",
-      "industry": "Consumer Durables",
-      "relevanceLevel": "low",
-      "relevanceScore": 23,
-      "reason": "Company-specific development",
-      "latestHeadline": "Sensex Today Trades Higher | Nifty Above 25,350 | Asian Paints & SBI Top Gainers - Equitymaster",
-      "relatedStoryCount": 1,
-      "publishedAt": "2026-11-17T08:00:00.000Z",
-      "sources": [
-        "Equitymaster"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcEUtNXNMcjczTUx4cjd1c3hDMXRwSUJNT3B3MFpHcGpyTTBLZDVhQm0xeE5Oa1dRVUUxdXpyVHNfM01zUUFuV2pNRUZaSFpmdzl2MWZMMzdGeVRaWWhkVnpJR3prbmt3b1Vjc3F0eHBsYk1JVHJYTHVrNGlyOHRMQnNpOUlad1RQOHpleXYzTUpMTzBfbVhVQklLRmdIaDVXV2xNZTVvZlFYQmN4UGYydjgzWVVaNzQxcFljMC15S3FJenZBb053REVPXzQ3V2VseVF3?oc=5"
-    },
     {
       "symbol": "BSE",
       "company": "BSE Ltd.",
       "industry": "Financial Services",
       "relevanceLevel": "low",
-      "relevanceScore": 15,
+      "relevanceScore": 39,
       "reason": "Company-specific development",
-      "latestHeadline": "Share Market Time in India 2026: NSE & BSE Trading Hours Explained - Kotak Neo",
+      "latestHeadline": "Tech Mahindra, HCL Tech, Kotak Mahindra, BSE top gainers and losers on Nifty and Sensex on Monday - The Economic Times",
       "relatedStoryCount": 2,
-      "publishedAt": "2026-11-20T08:00:00.000Z",
+      "publishedAt": "2026-12-07T12:41:10.000Z",
       "sources": [
+        "The Economic Times",
         "Kotak Neo"
       ],
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQN09EMkdkNHNnaDJiTUNKaTVRaW00MXMyb05CazFXTTMxV05IZk5jcUhmWkFKUFBYM0M0eGJhSzhVR2R0Rjg5WjQySFRiVGdadGE4SVJoUUViLUQ3NHpnQ3BiNFBsbmhsc0l3SWtBb1lRanJrWXRGUThOaUZ6UE1tbQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQNWwzUW5pM3FIZHN5RVRuOUd0OU1oLVNGTElTNHFCX2Ixa1lmc0Y5MFBfa0FlOXBybllxdjA3WmdVZG1KWjNYVDRtaXA5a3lUbEZHeHpVV196a1A1R3RjLTJRcXdkZnFTYWZLNEhfeElnNzNrcks3eWJicGgtX0t2QlBxdHZfZTVheVdTLXFLcUJIcmxJeW1kS1VDbE1OUk93YWJyWXFjZDFoNnNfd3FhNlpya2pqek02Tm1taXNLVWI4ZXE4REd4ajBULWVSSVR6YlU5NEl0cG5ULTY4aTBCX3NaU3R5a1BtUlFXZDJiMHJ0OE1rckRhYWVTUnfSAYICQVVfeXFMUE9Yc1NaT0tZTFltazM1Z3E2LW9xdndmZjJMa3Vxemllb2VDLW1zTFh5dHd0dC1OaVVabFhsY1ZJQllsSDhfN2pwaS03RnZ1Q0V6cGlBTEY0RXY0SFlUMXJweTlYcFJid0xvUVVtYkw3NWk4MHZpcERKMEtzVXYyUkZGTlBtQzdfd2VGX09HbDR4Z2xBUWlxRlVoenNJSUlKSktQa25ZS0toVkx0OVN1ZkVqeGdXWGcyMEdHT3EtY004REdvOFNnNDJESEx1YThzWE5zUDVSa0F5endYamFwWmdVcGhvZDNMMTlFMWs3VGVtSkM0Mlo1aDlnMGhnNEtkVHZR?oc=5"
+    },
+    {
+      "symbol": "TECHM",
+      "company": "Tech Mahindra Ltd.",
+      "industry": "Information Technology",
+      "relevanceLevel": "low",
+      "relevanceScore": 39,
+      "reason": "Company-specific development",
+      "latestHeadline": "Tech Mahindra, HCL Tech, Kotak Mahindra, BSE top gainers and losers on Nifty and Sensex on Monday - The Economic Times",
+      "relatedStoryCount": 1,
+      "publishedAt": "2026-12-07T12:41:10.000Z",
+      "sources": [
+        "The Economic Times"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQNWwzUW5pM3FIZHN5RVRuOUd0OU1oLVNGTElTNHFCX2Ixa1lmc0Y5MFBfa0FlOXBybllxdjA3WmdVZG1KWjNYVDRtaXA5a3lUbEZHeHpVV196a1A1R3RjLTJRcXdkZnFTYWZLNEhfeElnNzNrcks3eWJicGgtX0t2QlBxdHZfZTVheVdTLXFLcUJIcmxJeW1kS1VDbE1OUk93YWJyWXFjZDFoNnNfd3FhNlpya2pqek02Tm1taXNLVWI4ZXE4REd4ajBULWVSSVR6YlU5NEl0cG5ULTY4aTBCX3NaU3R5a1BtUlFXZDJiMHJ0OE1rckRhYWVTUnfSAYICQVVfeXFMUE9Yc1NaT0tZTFltazM1Z3E2LW9xdndmZjJMa3Vxemllb2VDLW1zTFh5dHd0dC1OaVVabFhsY1ZJQllsSDhfN2pwaS03RnZ1Q0V6cGlBTEY0RXY0SFlUMXJweTlYcFJid0xvUVVtYkw3NWk4MHZpcERKMEtzVXYyUkZGTlBtQzdfd2VGX09HbDR4Z2xBUWlxRlVoenNJSUlKSktQa25ZS0toVkx0OVN1ZkVqeGdXWGcyMEdHT3EtY004REdvOFNnNDJESEx1YThzWE5zUDVSa0F5endYamFwWmdVcGhvZDNMMTlFMWs3VGVtSkM0Mlo1aDlnMGhnNEtkVHZR?oc=5"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "company": "HDFC Bank Ltd.",
+      "industry": "Financial Services",
+      "relevanceLevel": "low",
+      "relevanceScore": 19,
+      "reason": "Company-specific development",
+      "latestHeadline": "Best 3 stocks to buy: Ganesh Dongre of Anand Rathi recommends Havells India, DLF, HDFC Bank shares | Target, stop-loss - Livemint",
+      "relatedStoryCount": 1,
+      "publishedAt": "2026-12-06T08:54:59.000Z",
+      "sources": [
+        "Livemint"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOZ0k5MGNaTHdzWUZSa0E0U1lyTkpmOVpOWVFnSnppbjN2TF9xNlRzZHFNaHJUWmVBaDFCZUZMajhLNDZuUEpYOEI2RXVza0RCVjZXSzBTWFhxZDhKUmp2WVB4Mmlhai1OM1VoaWVGODNaSGx4T0RGR0VrVGtuek15NmZxZlBxOVdGMFppbzluRU15eFpYZ2hqckR4T216eUx2aDZSV29aSkQ1aC1nVFY2aXFNLW5UTFF4SzdyRTJmYVZGdGtNbzdXa3VjWnNpaE84SFF5ekVVREo3TkFKRW9XcVlSYzduYkdEX09jOW9ZYm5JbUFGRzBvODJpSjVPeHl1d2ZsR1g1TVdEd1dQOFHSAZMCQVVfeXFMTzZqdU95cjI5RkREaUg0THRHWm1wbHhiN2lDYVRoUXQwOXI4NXF5MzFUOEM3VFE5U0JqT1F2QVA5a2NQR3pVeHYzYnNua0hCbDdrXzd5T2M3ZDhMM052dXhlNTRITk9zTWFMSGkwLUxHSWV0QmdmSXIyZDVwMzZOQXNNZDVNR0JYaDlrZ3huOVdlbWVVWWpBWnZxM2lSNWp2Z0NiSklpYjVmWE9fLVY2ak5rQlV6NkpsamJLdEd5cVNSOFQtUDdPOVlHTWNTb3VXU3lHYmpxSGoxVDVBeEl1WFdxUmtDY1NFLW9JYWhUYk5xRXE5dFZlX3VwZDdiSUJSNFo1N2VscFhNZjdVakY3bjA0Z1E?oc=5"
     }
   ]
 }
