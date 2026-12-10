@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T02:09:21Z",
+  "updatedAt": "2026-12-10T06:27:23Z",
   "methodology": {
     "minimumDirectionalSample": 8,
     "oneDayDefinition": "Close-to-close first reaction session",
@@ -11,47 +11,47 @@
     "nifty": {
       "label": "NIFTY 50",
       "priceSource": "Yahoo Finance chart",
-      "points": 2201
+      "points": 2203
     },
     "banknifty": {
       "label": "Bank NIFTY",
       "priceSource": "Yahoo Finance chart",
-      "points": 2202
+      "points": 2204
     },
     "sensex": {
       "label": "Sensex",
       "priceSource": "Yahoo Finance chart",
-      "points": 2198
+      "points": 2200
     },
     "sp500": {
       "label": "S&P 500",
       "priceSource": "Yahoo Finance chart",
-      "points": 2246
+      "points": 2247
     },
     "nasdaq": {
       "label": "Nasdaq Composite",
       "priceSource": "Yahoo Finance chart",
-      "points": 2246
+      "points": 2247
     },
     "gold": {
       "label": "Gold",
       "priceSource": "Yahoo Finance chart",
-      "points": 2249
+      "points": 2250
     },
     "crude": {
       "label": "WTI Crude Oil",
       "priceSource": "Yahoo Finance chart",
-      "points": 2249
+      "points": 2250
     },
     "usdinr": {
       "label": "USD/INR",
       "priceSource": "Yahoo Finance chart",
-      "points": 2327
+      "points": 2328
     },
     "bitcoin": {
       "label": "Bitcoin",
       "priceSource": "Yahoo Finance chart",
-      "points": 3264
+      "points": 3265
     }
   },
   "eventTypes": {
@@ -59,20 +59,20 @@
       "label": "Federal Reserve FOMC",
       "historySource": "Federal Reserve",
       "reactionRule": "default",
-      "historicalEvents": 47,
-      "impactScore": 2.44,
+      "historicalEvents": 48,
+      "impactScore": 2.45,
       "impactLevel": "very_high",
       "markets": {
         "nifty": {
           "label": "NIFTY 50",
           "oneDay": {
-            "sample": 47,
+            "sample": 48,
             "directionReady": true,
-            "upPct": 53.2,
-            "downPct": 46.8,
+            "upPct": 52.1,
+            "downPct": 47.9,
             "flatPct": 0.0,
             "avgReturnPct": -0.03,
-            "avgAbsMovePct": 0.7,
+            "avgAbsMovePct": 0.69,
             "medianAbsMovePct": 0.49,
             "maxAbsMovePct": 3.26
           },
@@ -92,13 +92,13 @@
         "banknifty": {
           "label": "Bank NIFTY",
           "oneDay": {
-            "sample": 47,
+            "sample": 48,
             "directionReady": true,
-            "upPct": 48.9,
-            "downPct": 51.1,
+            "upPct": 50.0,
+            "downPct": 50.0,
             "flatPct": 0.0,
             "avgReturnPct": -0.08,
-            "avgAbsMovePct": 0.83,
+            "avgAbsMovePct": 0.81,
             "medianAbsMovePct": 0.66,
             "maxAbsMovePct": 3.39
           },
@@ -118,13 +118,13 @@
         "sensex": {
           "label": "Sensex",
           "oneDay": {
-            "sample": 47,
+            "sample": 48,
             "directionReady": true,
-            "upPct": 53.2,
-            "downPct": 46.8,
+            "upPct": 52.1,
+            "downPct": 47.9,
             "flatPct": 0.0,
             "avgReturnPct": -0.03,
-            "avgAbsMovePct": 0.71,
+            "avgAbsMovePct": 0.7,
             "medianAbsMovePct": 0.5,
             "maxAbsMovePct": 3.26
           },
@@ -144,14 +144,14 @@
         "sp500": {
           "label": "S&P 500",
           "oneDay": {
-            "sample": 47,
+            "sample": 48,
             "directionReady": true,
-            "upPct": 42.6,
-            "downPct": 57.4,
+            "upPct": 43.8,
+            "downPct": 56.2,
             "flatPct": 0.0,
             "avgReturnPct": 0.02,
-            "avgAbsMovePct": 0.95,
-            "medianAbsMovePct": 0.74,
+            "avgAbsMovePct": 0.94,
+            "medianAbsMovePct": 0.72,
             "maxAbsMovePct": 2.99
           },
           "threeDay": {
@@ -170,14 +170,14 @@
         "nasdaq": {
           "label": "Nasdaq Composite",
           "oneDay": {
-            "sample": 47,
+            "sample": 48,
             "directionReady": true,
-            "upPct": 57.4,
-            "downPct": 42.6,
+            "upPct": 58.3,
+            "downPct": 41.7,
             "flatPct": 0.0,
             "avgReturnPct": 0.21,
-            "avgAbsMovePct": 1.26,
-            "medianAbsMovePct": 1.04,
+            "avgAbsMovePct": 1.23,
+            "medianAbsMovePct": 1.03,
             "maxAbsMovePct": 4.06
           },
           "threeDay": {
@@ -196,13 +196,13 @@
         "gold": {
           "label": "Gold",
           "oneDay": {
-            "sample": 47,
+            "sample": 48,
             "directionReady": true,
-            "upPct": 57.4,
-            "downPct": 42.6,
+            "upPct": 58.3,
+            "downPct": 41.7,
             "flatPct": 0.0,
             "avgReturnPct": 0.08,
-            "avgAbsMovePct": 0.6,
+            "avgAbsMovePct": 0.59,
             "medianAbsMovePct": 0.35,
             "maxAbsMovePct": 4.35
           },
@@ -222,13 +222,13 @@
         "crude": {
           "label": "WTI Crude Oil",
           "oneDay": {
-            "sample": 47,
+            "sample": 48,
             "directionReady": true,
-            "upPct": 59.6,
-            "downPct": 40.4,
+            "upPct": 58.3,
+            "downPct": 41.7,
             "flatPct": 0.0,
-            "avgReturnPct": 0.29,
-            "avgAbsMovePct": 1.9,
+            "avgReturnPct": 0.27,
+            "avgAbsMovePct": 1.87,
             "medianAbsMovePct": 1.46,
             "maxAbsMovePct": 6.95
           },
@@ -248,14 +248,14 @@
         "usdinr": {
           "label": "USD/INR",
           "oneDay": {
-            "sample": 47,
+            "sample": 48,
             "directionReady": true,
-            "upPct": 51.1,
-            "downPct": 48.9,
+            "upPct": 50.0,
+            "downPct": 50.0,
             "flatPct": 0.0,
             "avgReturnPct": 0.01,
             "avgAbsMovePct": 0.17,
-            "medianAbsMovePct": 0.13,
+            "medianAbsMovePct": 0.14,
             "maxAbsMovePct": 0.75
           },
           "threeDay": {
@@ -274,14 +274,14 @@
         "bitcoin": {
           "label": "Bitcoin",
           "oneDay": {
-            "sample": 47,
+            "sample": 48,
             "directionReady": true,
-            "upPct": 55.3,
-            "downPct": 44.7,
+            "upPct": 56.2,
+            "downPct": 43.8,
             "flatPct": 0.0,
-            "avgReturnPct": 0.51,
-            "avgAbsMovePct": 2.44,
-            "medianAbsMovePct": 1.8,
+            "avgReturnPct": 0.56,
+            "avgAbsMovePct": 2.45,
+            "medianAbsMovePct": 1.81,
             "maxAbsMovePct": 9.69
           },
           "threeDay": {
@@ -1911,47 +1911,47 @@
       "nifty": {
         "status": "ok",
         "source": "Yahoo Finance chart",
-        "points": 2201
+        "points": 2203
       },
       "banknifty": {
         "status": "ok",
         "source": "Yahoo Finance chart",
-        "points": 2202
+        "points": 2204
       },
       "sensex": {
         "status": "ok",
         "source": "Yahoo Finance chart",
-        "points": 2198
+        "points": 2200
       },
       "sp500": {
         "status": "ok",
         "source": "Yahoo Finance chart",
-        "points": 2246
+        "points": 2247
       },
       "nasdaq": {
         "status": "ok",
         "source": "Yahoo Finance chart",
-        "points": 2246
+        "points": 2247
       },
       "gold": {
         "status": "ok",
         "source": "Yahoo Finance chart",
-        "points": 2249
+        "points": 2250
       },
       "crude": {
         "status": "ok",
         "source": "Yahoo Finance chart",
-        "points": 2249
+        "points": 2250
       },
       "usdinr": {
         "status": "ok",
         "source": "Yahoo Finance chart",
-        "points": 2327
+        "points": 2328
       },
       "bitcoin": {
         "status": "ok",
         "source": "Yahoo Finance chart",
-        "points": 3264
+        "points": 3265
       }
     }
   }
