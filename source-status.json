@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-11T08:09:49Z",
-  "eventCount": 543,
+  "updatedAt": "2026-12-11T18:34:02Z",
+  "eventCount": 550,
   "sources": {
     "manual_fallback": {
       "status": "ok",
@@ -11,9 +11,8 @@
       "events": 930
     },
     "us_bls": {
-      "status": "error",
-      "events": 0,
-      "error": "HTTP Error 403: Forbidden"
+      "status": "ok",
+      "events": 313
     },
     "federal_reserve": {
       "status": "ok",
