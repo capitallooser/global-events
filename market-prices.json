@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T10:35:55Z",
+  "updatedAt": "2026-12-13T02:18:52Z",
   "instruments": [
     {
       "key": "nifty",
@@ -39,7 +39,7 @@
       "changePct": 0.278,
       "sourceTimestamp": "2026-12-11T21:00:00Z",
       "sourceName": "Yahoo Finance",
-      "status": "Delayed"
+      "status": "Last available"
     },
     {
       "key": "nasdaq",
@@ -49,7 +49,7 @@
       "changePct": 1.087,
       "sourceTimestamp": "2026-12-11T21:00:00Z",
       "sourceName": "Yahoo Finance",
-      "status": "Delayed"
+      "status": "Last available"
     },
     {
       "key": "gold",
@@ -59,7 +59,7 @@
       "changePct": -0.056,
       "sourceTimestamp": "2026-12-11T21:55:00Z",
       "sourceName": "Yahoo Finance",
-      "status": "Delayed"
+      "status": "Last available"
     },
     {
       "key": "crude",
@@ -69,25 +69,25 @@
       "changePct": -5.75,
       "sourceTimestamp": "2026-12-11T21:55:00Z",
       "sourceName": "Yahoo Finance",
-      "status": "Delayed"
+      "status": "Last available"
     },
     {
       "key": "usdinr",
       "label": "USD/INR",
-      "price": 92.318,
-      "change": -0.339,
-      "changePct": -0.366,
-      "sourceTimestamp": "2026-12-11T22:20:00Z",
+      "price": 92.42,
+      "change": -0.237,
+      "changePct": -0.256,
+      "sourceTimestamp": "2026-12-11T23:59:00Z",
       "sourceName": "Yahoo Finance",
-      "status": "Delayed"
+      "status": "Last available"
     },
     {
       "key": "bitcoin",
       "label": "Bitcoin",
-      "price": 47639.0,
-      "change": 704.53,
-      "changePct": 1.501,
-      "sourceTimestamp": "2026-12-12T10:35:52Z",
+      "price": 47885.0508,
+      "change": 283.5808,
+      "changePct": 0.596,
+      "sourceTimestamp": "2026-12-13T02:18:50Z",
       "sourceName": "Yahoo Finance",
       "status": "Live"
     }
