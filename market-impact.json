@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T06:46:32Z",
+  "updatedAt": "2026-12-15T13:01:39Z",
   "methodology": {
     "minimumDirectionalSample": 8,
     "oneDayDefinition": "Close-to-close first reaction session",
@@ -11,47 +11,47 @@
     "nifty": {
       "label": "NIFTY 50",
       "priceSource": "Yahoo Finance chart",
-      "points": 2205
+      "points": 2206
     },
     "banknifty": {
       "label": "Bank NIFTY",
       "priceSource": "Yahoo Finance chart",
-      "points": 2206
+      "points": 2207
     },
     "sensex": {
       "label": "Sensex",
       "priceSource": "Yahoo Finance chart",
-      "points": 2202
+      "points": 2203
     },
     "sp500": {
       "label": "S&P 500",
       "priceSource": "Yahoo Finance chart",
-      "points": 2249
+      "points": 2250
     },
     "nasdaq": {
       "label": "Nasdaq Composite",
       "priceSource": "Yahoo Finance chart",
-      "points": 2249
+      "points": 2250
     },
     "gold": {
       "label": "Gold",
       "priceSource": "Yahoo Finance chart",
-      "points": 2252
+      "points": 2253
     },
     "crude": {
       "label": "WTI Crude Oil",
       "priceSource": "Yahoo Finance chart",
-      "points": 2252
+      "points": 2253
     },
     "usdinr": {
       "label": "USD/INR",
       "priceSource": "Yahoo Finance chart",
-      "points": 2330
+      "points": 2331
     },
     "bitcoin": {
       "label": "Bitcoin",
       "priceSource": "Yahoo Finance chart",
-      "points": 3269
+      "points": 3271
     }
   },
   "eventTypes": {
@@ -82,8 +82,8 @@
             "upPct": 54.2,
             "downPct": 45.8,
             "flatPct": 0.0,
-            "avgReturnPct": 0.1,
-            "avgAbsMovePct": 1.53,
+            "avgReturnPct": 0.11,
+            "avgAbsMovePct": 1.52,
             "medianAbsMovePct": 1.13,
             "maxAbsMovePct": 5.32
           },
@@ -105,11 +105,11 @@
           "threeDay": {
             "sample": 48,
             "directionReady": true,
-            "upPct": 45.8,
-            "downPct": 54.2,
+            "upPct": 47.9,
+            "downPct": 52.1,
             "flatPct": 0.0,
-            "avgReturnPct": -0.17,
-            "avgAbsMovePct": 1.88,
+            "avgReturnPct": -0.16,
+            "avgAbsMovePct": 1.87,
             "medianAbsMovePct": 1.42,
             "maxAbsMovePct": 9.26
           },
@@ -131,8 +131,8 @@
           "threeDay": {
             "sample": 48,
             "directionReady": true,
-            "upPct": 50.0,
-            "downPct": 50.0,
+            "upPct": 52.1,
+            "downPct": 47.9,
             "flatPct": 0.0,
             "avgReturnPct": 0.07,
             "avgAbsMovePct": 1.49,
@@ -321,14 +321,14 @@
             "maxAbsMovePct": 8.3
           },
           "threeDay": {
-            "sample": 106,
+            "sample": 107,
             "directionReady": true,
-            "upPct": 62.3,
-            "downPct": 37.7,
+            "upPct": 62.6,
+            "downPct": 37.4,
             "flatPct": 0.0,
-            "avgReturnPct": 0.21,
-            "avgAbsMovePct": 1.42,
-            "medianAbsMovePct": 1.19,
+            "avgReturnPct": 0.22,
+            "avgAbsMovePct": 1.41,
+            "medianAbsMovePct": 1.18,
             "maxAbsMovePct": 12.06
           },
           "bias": "Mild bullish tendency"
@@ -347,14 +347,14 @@
             "maxAbsMovePct": 9.5
           },
           "threeDay": {
-            "sample": 106,
+            "sample": 107,
             "directionReady": true,
-            "upPct": 59.4,
-            "downPct": 40.6,
+            "upPct": 59.8,
+            "downPct": 40.2,
             "flatPct": 0.0,
             "avgReturnPct": 0.23,
-            "avgAbsMovePct": 1.75,
-            "medianAbsMovePct": 1.42,
+            "avgAbsMovePct": 1.74,
+            "medianAbsMovePct": 1.41,
             "maxAbsMovePct": 12.79
           },
           "bias": "Mild bullish tendency"
@@ -373,14 +373,14 @@
             "maxAbsMovePct": 8.18
           },
           "threeDay": {
-            "sample": 106,
+            "sample": 107,
             "directionReady": true,
-            "upPct": 61.3,
-            "downPct": 38.7,
+            "upPct": 61.7,
+            "downPct": 38.3,
             "flatPct": 0.0,
             "avgReturnPct": 0.21,
             "avgAbsMovePct": 1.44,
-            "medianAbsMovePct": 1.3,
+            "medianAbsMovePct": 1.29,
             "maxAbsMovePct": 12.07
           },
           "bias": "Mild bullish tendency"
@@ -399,14 +399,14 @@
             "maxAbsMovePct": 5.54
           },
           "threeDay": {
-            "sample": 106,
+            "sample": 107,
             "directionReady": true,
-            "upPct": 62.3,
-            "downPct": 37.7,
+            "upPct": 61.7,
+            "downPct": 38.3,
             "flatPct": 0.0,
-            "avgReturnPct": 0.24,
-            "avgAbsMovePct": 1.37,
-            "medianAbsMovePct": 1.07,
+            "avgReturnPct": 0.2,
+            "avgAbsMovePct": 1.39,
+            "medianAbsMovePct": 1.08,
             "maxAbsMovePct": 7.03
           },
           "bias": "Mild bullish tendency"
@@ -425,14 +425,14 @@
             "maxAbsMovePct": 7.35
           },
           "threeDay": {
-            "sample": 106,
+            "sample": 107,
             "directionReady": true,
-            "upPct": 65.1,
-            "downPct": 34.9,
+            "upPct": 64.5,
+            "downPct": 35.5,
             "flatPct": 0.0,
-            "avgReturnPct": 0.4,
-            "avgAbsMovePct": 1.76,
-            "medianAbsMovePct": 1.31,
+            "avgReturnPct": 0.37,
+            "avgAbsMovePct": 1.77,
+            "medianAbsMovePct": 1.32,
             "maxAbsMovePct": 8.14
           },
           "bias": "Mild bullish tendency"
@@ -456,8 +456,8 @@
             "upPct": 57.0,
             "downPct": 43.0,
             "flatPct": 0.0,
-            "avgReturnPct": 0.17,
-            "avgAbsMovePct": 1.32,
+            "avgReturnPct": 0.16,
+            "avgAbsMovePct": 1.33,
             "medianAbsMovePct": 0.99,
             "maxAbsMovePct": 8.64
           },
@@ -482,8 +482,8 @@
             "upPct": 60.7,
             "downPct": 38.3,
             "flatPct": 0.9,
-            "avgReturnPct": 0.96,
-            "avgAbsMovePct": 3.14,
+            "avgReturnPct": 0.95,
+            "avgAbsMovePct": 3.15,
             "medianAbsMovePct": 2.07,
             "maxAbsMovePct": 18.29
           },
@@ -3131,47 +3131,47 @@
       "nifty": {
         "status": "ok",
         "source": "Yahoo Finance chart",
-        "points": 2205
+        "points": 2206
       },
       "banknifty": {
         "status": "ok",
         "source": "Yahoo Finance chart",
-        "points": 2206
+        "points": 2207
       },
       "sensex": {
         "status": "ok",
         "source": "Yahoo Finance chart",
-        "points": 2202
+        "points": 2203
       },
       "sp500": {
         "status": "ok",
         "source": "Yahoo Finance chart",
-        "points": 2249
+        "points": 2250
       },
       "nasdaq": {
         "status": "ok",
         "source": "Yahoo Finance chart",
-        "points": 2249
+        "points": 2250
       },
       "gold": {
         "status": "ok",
         "source": "Yahoo Finance chart",
-        "points": 2252
+        "points": 2253
       },
       "crude": {
         "status": "ok",
         "source": "Yahoo Finance chart",
-        "points": 2252
+        "points": 2253
       },
       "usdinr": {
         "status": "ok",
         "source": "Yahoo Finance chart",
-        "points": 2330
+        "points": 2331
       },
       "bitcoin": {
         "status": "ok",
         "source": "Yahoo Finance chart",
-        "points": 3269
+        "points": 3271
       }
     }
   }
