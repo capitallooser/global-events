@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-18T03:32:59.430Z",
+  "updatedAt": "2026-12-18T10:01:10.032Z",
   "sourceHealth": {
     "India Market News": {
-      "status": "ok",
-      "items": 100
+      "status": "error",
+      "error": "Error: 429 Too Many Requests"
     },
     "US Market News": {
       "status": "ok",
@@ -272,42 +272,6 @@
       ]
     },
     {
-      "id": "news-b6b2dt",
-      "title": "Bank of England Holds Bank Rate at 4% in Surprise 5-4 Vote - Briefs Finance",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTEhkOUw5T0NsMi1DUTZDYm1yVHJ0RmlVZXRxd2xCdnZhYmYySmdhTV9ocEZLSGpYZEZhS1hkVUI5ODFmdGVxTkpkX3dYWnByeEQ3ZkJDWWZFV1g2UENPYzc2ZzAzNERLQ0FsTXdQMXh2b3pmZ2E4bVVFSXBBY1BCdnNEVEF5cTJsQWU4cDln?oc=5",
-      "source": "Briefs Finance",
-      "publishedAt": "2026-12-18T03:10:00.000Z",
-      "region": "GLOBAL",
-      "category": "central_bank",
-      "relevanceScore": 75,
-      "relevanceLevel": "high",
-      "reason": "Central-bank / rates development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Briefs Finance"
-      ]
-    },
-    {
-      "id": "news-q063u",
-      "title": "Nasdaq rises 4% as AI-linked shares rally, euro up after ECB hike - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oZkpad2NhVl9Jc3cwMjZMWW9VWmpiUXF6a1BnQWs3bUFpMW9aTUJvejZ4Q3JWQkZDZDVVRWg0WGNVSzcyRXZsWEVrSTRCaGhfOU1BekwzX3JqODBPc1BEdW9pUS1JUjl6bzc5QkdVRnMtNmN3N0FQby0yQQ?oc=5",
-      "source": "Reuters",
-      "publishedAt": "2026-12-17T22:29:27.000Z",
-      "region": "US",
-      "category": "central_bank",
-      "relevanceScore": 73,
-      "relevanceLevel": "high",
-      "reason": "Central-bank / rates development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Reuters"
-      ]
-    },
-    {
       "id": "news-zv5ciu",
       "title": "Agencies extend comment period for proposed third-party risk management guidance",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm",
@@ -349,6 +313,24 @@
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQY0wxTF9ZVnNKOXF5V3puOW9fWE13NmIxTWt3cVU4ZjhUblFEeVBfX2pORzlPbDVFR1NTRWR3QndHcl9MQnQ5VWdLVTF5UzY1RTFyby1XY0ZqYTU4dm1pTWxEQVN6RW5HbzdfTm1VYmJIRHZDdndmaG9wX0RzX2NxMzBLeFJPa0tva1BESFdIT1VwRUNKYkpZSTF1SEM5LTBnQXctX3ZLTm9nR3dCTUFMMW1aWUFCU1pMbllmME9oaFFvUQ?oc=5",
       "source": "Reuters",
       "publishedAt": "2026-12-17T17:16:51.000Z",
+      "region": "GLOBAL",
+      "category": "central_bank",
+      "relevanceScore": 67,
+      "relevanceLevel": "high",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Reuters"
+      ]
+    },
+    {
+      "id": "news-4je71g",
+      "title": "Traders brace for more rate hikes as ECB and BoE flag inflation risks - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONlYxLWpEMllWb3diNHVxTFJFdGFMRkNkMEk1NzFBemxUbXNweWpnaDlFUkxqSWJwRTB2Sk93WGtldXlvRDY4VHhndU90Rk1jNzFtV2JBcGFrc1Y5bllycC1ZWGM5MU9BMWNQY09wdk84bzJIQjRMOThlOHVydkhad2I4ZU1DbW80czdQNEh4Tl81amtyeU12dDg4R2t3dUlGVEdUMVdWTTludHc?oc=5",
+      "source": "Reuters",
+      "publishedAt": "2026-12-17T17:12:52.000Z",
       "region": "GLOBAL",
       "category": "central_bank",
       "relevanceScore": 67,
@@ -506,6 +488,24 @@
       ]
     },
     {
+      "id": "news-1l0t0rw",
+      "title": "Financial Stability Report - November 2026 - Bank of England",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ21icFRiN2xCbXp6eWpZeUNpQUtBUjZIOFc4bTlvYV95LVZqeVhIRXVfSTZSMEt3YW9XY2NHbkpzZlV5YVZqVFBoSkJQbVlwMmJ5Tjl3UnBhSFc3eWZ4NU5tVEFkNE8zU3BmTU9VTVhuNjRNUlVzMTZCN1dHdkI1TVFLaw?oc=5",
+      "source": "Bank of England",
+      "publishedAt": "2026-11-26T08:00:00.000Z",
+      "region": "GLOBAL",
+      "category": "central_bank",
+      "relevanceScore": 66,
+      "relevanceLevel": "high",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Bank of England"
+      ]
+    },
+    {
       "id": "news-1cs49ot",
       "title": "Financial Stability in Focus: Outcomes of the FPC’s review of the bank capital framework - Bank of England",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObC1LcWoxUXllSWJKSzgyR3lydW1KcndiUmttTkI2eWN0WDRLd1NiR25XdGFhZkdaS0dPOEF0cFVmeE9ZM3UzckRqVzBDV19zdkpLa3Jva0FTS0Z1ME1vcERMeENOMDAzZEJINGpSRExDSXk2bTZ1NzdRTzNOMkphZWdPYXI5LVpLdHEybnBUQnZtdExuTU9razhTZ3dCUURPbkNzTmx2ZGk2cDllbG9ZX0ZaQWRmaU5TQjkzSmVHc1RKY1NDZE1B?oc=5",
@@ -542,12 +542,12 @@
       ]
     },
     {
-      "id": "news-j0gqhv",
-      "title": "Pre-Market 18 December 2026: GIFT Nifty Signals Positive Opening as Wall Street Rallies; RBI Minutes in Focus - Kotak Neo",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPYzNUX1ZoVnBDZ2JsRmpOd3VQZ1BCY0xOSjZOY0l6aUF2RzFJeURlNnZlZ1Zsekp4eEl4eWZ1c1VlQlZja2Y3RGllZnZ0ajYtc2czcTMwbmdpWDl1TTdhQmhxalZVdTFyNUwxNWdmT1NrQmJYeG1ZYUlXN1Z1OGxFSHZsbC1rZDZBOWE4ZW12LXR0aUVPQTMxakdYX3RubmZWM010bllqUWZQR0dmeVM4MGU4cURZY0RaMXdocEpHMGJYZXBRbUx5QjRpNERudXQzY25KUmo4c3hfeUxuN09DZ0J5LVY?oc=5",
-      "source": "Kotak Neo",
-      "publishedAt": "2026-12-18T02:42:37.000Z",
-      "region": "IN",
+      "id": "news-b6b2dt",
+      "title": "Bank of England Holds Bank Rate at 4% in Surprise 5-4 Vote - Briefs Finance",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTEhkOUw5T0NsMi1DUTZDYm1yVHJ0RmlVZXRxd2xCdnZhYmYySmdhTV9ocEZLSGpYZEZhS1hkVUI5ODFmdGVxTkpkX3dYWnByeEQ3ZkJDWWZFV1g2UENPYzc2ZzAzNERLQ0FsTXdQMXh2b3pmZ2E4bVVFSXBBY1BCdnNEVEF5cTJsQWU4cDln?oc=5",
+      "source": "Briefs Finance",
+      "publishedAt": "2026-12-18T03:10:00.000Z",
+      "region": "GLOBAL",
       "category": "central_bank",
       "relevanceScore": 63,
       "relevanceLevel": "medium",
@@ -556,7 +556,7 @@
       "corroboration": 1,
       "official": false,
       "corroboratingSources": [
-        "Kotak Neo"
+        "Briefs Finance"
       ]
     },
     {
@@ -578,8 +578,44 @@
       ]
     },
     {
-      "id": "news-1lolbdz",
-      "title": "Bank of England: Final rate hike expected in February - ING - www.tmgm.com",
+      "id": "news-5fd2r6",
+      "title": "Bank of England Delivers Surprise Interest Rate Hold - Morningstar",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRDFRV3pLUU8yMVBYWTcyMlBhQ1N2UlB6ekVwVlAxaENUWDNJTnFleVViV0Yxa1RzZVBsc1l6NjUyNnFNZTY5NWxZN0xjLVRKRlpQckliNVJKSGN3VzM3UUhNZWlrVmhQeGtlNTF4UHJlRDMxaFpqSktXZUQ5bUZ2UVNWbkJUVktzWUNDY1Z3eGRwVVJBdWVLR3B3?oc=5",
+      "source": "Morningstar",
+      "publishedAt": "2026-12-17T16:59:35.000Z",
+      "region": "GLOBAL",
+      "category": "central_bank",
+      "relevanceScore": 63,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Morningstar"
+      ]
+    },
+    {
+      "id": "news-cy7cvk",
+      "title": "Bank of England expected to deliver final rate hike in February - ING - www.tmgm.com",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTjBnbk9kQk5BNDFzSllFZFc2alhQdk44MFNlaHROM25OVkJDNmMtanNyUkVJeWk4WGJzRUhfOGpqTnFvLUY5R1J3Y2ozSEVRdHZjYXpQM3cwdTVTdWc4eGJlX19vS3VzcW5KTWl5aElDSXZ2LVhFMl9JRTUzSWdpTjA2Q1paMnZIZGs1WXZ3Vi1UWVE1aTI0WDFIcGJCWlZTVjg5V085aWxQc202aVRPUFFBTGpKYk9pTEFjYlNUTXd3SU0?oc=5",
+      "source": "www.tmgm.com",
+      "publishedAt": "2026-12-17T14:02:23.000Z",
+      "region": "GLOBAL",
+      "category": "central_bank",
+      "relevanceScore": 63,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "www.tmgm.com"
+      ]
+    },
+    {
+      "id": "news-1tx5u92",
+      "title": "Bank of England: Will February bring the expected final rate hike? - ING - www.tmgm.com",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQb2xEb3QtRWpfOFZDVHVCMmg1WTAzVy1IRVZEUEkzUUVFcV96OG1iM2dPYV9reFZfRjl2R2pmX2hDbWREcnJyZVJaZ2hna015ZGJqNU4wOUVXU1g3TExwcFNLeXhFalhNQ19yd3JuZlhLR3R5bndldWRqbGVoX3k2dGhmWjZhUHlQTTVDbVBDNXAzSy1qUllRYXJrZUhsUEhYa0NQT0s2M3RXZlYzOVBUUDNuZkpheTdnZlg0bE9nV0czaEE?oc=5",
       "source": "www.tmgm.com",
       "publishedAt": "2026-12-17T13:52:25.000Z",
@@ -614,16 +650,16 @@
       ]
     },
     {
-      "id": "news-fom0v7",
-      "title": "UK inflation sticks at 3.6% ahead of expected BoE rate hike - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMkRyS0FtSHkzcXF0d2JmR0tjbi1NU1JpUTVZMUJnQzZvX0VWNlBNMkstcmFrRTlFd1V5U1lWSEpUalFpQWV6elBxbWtYX1lha3gxaEFDUWtFSElaQ3NRSGhFb2xDdFNNN2l1a25Vdmc5VzNvNkI5Um1kaktkcEY2Z05SLUZCbloxbWp6YU1ZREY0dw?oc=5",
+      "id": "news-2iwzdp",
+      "title": "Nasdaq rises 4% as AI-linked shares rally, euro up after ECB hike - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oZkpad2NhVl9Jc3cwMjZMWW9VWmpiUXF6a1BnQWs3bUFpMW9aTUJvejZ4Q3JWQkZDZDVVRWg0WGNVSzcyRXZsWEVrSTRCaGhfOU1BekwzX3JqODBPc1BEdW9pUS1JUjl6bzc5QkdVRnMtNmN3N0FQby0yQQ?oc=5",
       "source": "Reuters",
-      "publishedAt": "2026-12-16T09:38:58.000Z",
-      "region": "GLOBAL",
-      "category": "inflation_macro",
-      "relevanceScore": 60,
+      "publishedAt": "2026-12-17T01:33:00.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 61,
       "relevanceLevel": "medium",
-      "reason": "Inflation / macro data",
+      "reason": "Central-bank / rates development",
       "matchedStocks": [],
       "corroboration": 1,
       "official": false,
@@ -722,30 +758,12 @@
       ]
     },
     {
-      "id": "news-1as3fvc",
-      "title": "Indian shares likely to open higher; elevated crude prices to weigh - Livemint",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNWw2NVVhMW9VX0dmWi1NX0VqRDRrVjBRM01xb0g3R3dQVzVVeFFacFFXdXRrUFJEN2MtQjBHMTNyTVliRWRQNmQ2OHBtbU5IYkNKendXSU1VbDRsZnQxSUV1ODNLNmFhNVZqb2ZYQzQ3dTAxZHhiRE9XUkNiRnlrQ1dJeS1RUHB0cU1ZTUlaNDVlS2tYVktuTTJJUmRfX0xfeHFKa29zYmZqbGZyZFE0dUxSeHFPNE85bmotYnJaSDdUNk5yaUd3ei1WOVJxSXFrNlHSAdcBQVVfeXFMUHJVVGdfVEg2T3A5ZVBZcHo2MWlZOFl3Z1phX2FMdjlReG1YS0xITmJSNEpraEg5cjRub2JDdXl0anQ5SGxyNmY1anlyaUZROTNFNlBkcTllclkySG1aTnJVYzR1VEd6eVdBZGtyZlN2N0dLVDlmN0EwR2pOSUp6VEtuYzRZRWhpdU9UeW9ISWZ6R2xleW0zSTJkeDd3czR2OFlfWXVlQTc1dml3OVN2X0lOYkxqaGVrUVlucmVQQjAyYW5WUllUVVlpQndmQWFRUUpyRTlWX1U?oc=5",
-      "source": "Livemint",
-      "publishedAt": "2026-12-18T02:40:30.000Z",
-      "region": "IN",
-      "category": "oil_commodities",
-      "relevanceScore": 58,
-      "relevanceLevel": "medium",
-      "reason": "Oil / commodities development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Livemint"
-      ]
-    },
-    {
-      "id": "news-5cxa21",
-      "title": "Global Rate Reset: How US Fed Moves Are Shaking Indian Stocks, Rupee - NDTV",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVE9iOTdsSGJ4WFhrS0d2eEFBSE4tSjhYUGpzLWctYTJ0Ukp1ZVUteWJHSTBZXzlSM0JLeUpXQktDV1Zpa3BuVUtFcm54aVpCei1jWUVJSG1MWHJYaEpPVWptb2VxUUxEc0VwQTJXejdQZ1ZoTmFlVlFNRlVkT3RxTTRSQ0lQaHNqem5tcEx4NUdmTkZsVXpmWXZ1b3ZQY1k3UmJKTHUtU0ZUZUNIUVJN0gG3AUFVX3lxTE9hV25DRDRYOXBsTmttZzQzN1JOdDc2b0N5QkwtWm81Sndtb1hZQ1pHanpSREk5YnM3ZlVnVWd3SDhLMzMxak1KR3NraW90UWNxcUE5T1EtVmhzMFRjaGY0OVFid1dLY0U4Nnh6ZENjb0IxcW1rUXdCQnJYZW9TZEk4MmtvMllraDZ5aVFpMXhUWVFzRlNRb2psaE1SOThEYkY2czhsWmc1UXlCVFZRR284ejBHbEJERQ?oc=5",
-      "source": "NDTV",
-      "publishedAt": "2026-12-18T02:19:37.000Z",
-      "region": "IN",
+      "id": "news-155wejs",
+      "title": "Bank of England and ECB Both Step Back in Tandem; Global Rate-Hike Camp on Brink of Splintering as Dollar-Only Strength Takes Shape - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3TldIaG1aZVFkMS1aT2I2SnFVOU9UOE1iREVRcUEwVHB5dzlHakFMNHJIa1dqMnJmMDF0U3drRGhkeGRYdWo0T3EyQ0NfdkVmaC11RVhzTnJ2MURYRGhfMEI0UmxkejFDa1Y3V3cwZy1COTlIZFE?oc=5",
+      "source": "BigGo Finance",
+      "publishedAt": "2026-12-18T08:35:00.000Z",
+      "region": "GLOBAL",
       "category": "central_bank",
       "relevanceScore": 57,
       "relevanceLevel": "medium",
@@ -754,15 +772,15 @@
       "corroboration": 1,
       "official": false,
       "corroboratingSources": [
-        "NDTV"
+        "BigGo Finance"
       ]
     },
     {
-      "id": "news-sy84tx",
-      "title": "Bank of England holds rates, says February hike ‘possible’ - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdVJtdXFXdjVqdEYxelU0eXE5dmxBWlhqLUYyaGtzNHFWU0tUMDRDZlI0SVVBbm5tdWpGYWhfS1k5RW1fTllZbkpUUlVkSC1FNnRkcWlaYlFXM0t3S3JlVzJZbTkzVTNoaUtMaUxhR0lvZld6WGZaOV9yUWtOX0FCOWFQLVJZLVBvaUpvWFllWjBwQTlUVGFBYWMxZ20zM0JyWGtuUGEwWFpIY18zMmwwaUtyXzFqakFDR3Y3SkE5cVU5RTFmREFDcjZzUXnSAdIBQVVfeXFMUFlMZ0IxelVtdURlU0FCWFYxdXAwTDd3MnduNC1CVzJrUFF3MXRMbm9rdTA5MkRveWo2bXlkNkFYRGd3Zi1YY1FSU0JEU2JWc1R5OUlkaXQ0N1I0YnJ6MUhjdFZuT1h5YlNlWEhFd2RFT3BtdEN4OHFsdGxoOTRRVWthMFl0SGdCdVVfVHM2eVRqcWhiaDZjemJvYUFubFpVNV9ENHFXem9GUDdrTVZtRXdVY2FCSGhFVlFKbHg2MDhDTVlyS3pSdmRXQ0pZWnNpR29R?oc=5",
+      "id": "news-d0zgtr",
+      "title": "BoE rate pause, ECB's cautious outlook signal global central bank policy divergence in 2027 - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOSnFOeDhTRklJc0JuTTEzUjIwYzFCVFh4cnF0TnBBU2R3eUpGTDBBNURralQzMzlMMXZmN1pqVTZiV2Vla1htczV6Q2ZHdWFYMkNMbDdmM1RROVZtY19zRjA2Yms5MkljdmE5czhSXzMwZE1TYWNXWUY0NFFPa1pXT0lfR0JPcEVCNlRNVkxpR0d3QUZPRnNyd3YzWjc4Xzh3UExFeDVEeFJKZksxcWloWWI0bEpxZFBaY3hvbHFWcWNGWnB2eE1ZWEdScVp3c2NvNnVFY0FfdURkNGFuY0I2MW1MU1JuS0s3NWY5SjU4Rl9EWFdfTHAzUzJEb3NRQzRROGpLbnVMRG9IMGvSAZACQVVfeXFMTi10TEprejVCa1JBRF9zdWxueUVrNHNtMEpTcnJIa3YxTFJVRTFPMVpmaldWUXBaaW1qLXcyMHZpZEdmeThySFRleHYyYm9vLVZCSkNyRHlsTTNqdXJNdmF6N1dSTlg3WmdoTWxFY0VyN0dBa1hSd0JTSmIxRnFSSGlRa0RjVzdPbzNzN2FCcWhMMU1FOFQwRmotU1otYmhIWFZfdDhJbjlXb08xc2FGcmNGQXhRYU1Dc3JNVlB5WXlhdDZ3enZJd283aFoyTW9FbUpJQ3ExZkJjQUg2aF9FZlNiRUloQzhLVzJISXV3bUpaT3JKMU1STGpTbmdOTFEyaHVLWXZTN21rNVNRVnU0VXc?oc=5",
       "source": "The Economic Times",
-      "publishedAt": "2026-12-18T02:00:22.000Z",
+      "publishedAt": "2026-12-18T06:52:09.000Z",
       "region": "GLOBAL",
       "category": "central_bank",
       "relevanceScore": 57,
@@ -776,12 +794,12 @@
       ]
     },
     {
-      "id": "news-g6hgn0",
-      "title": "ECB Hikes Rates as BoE Remains Firm - Global Finance Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRlJWdGg3QUt6MmxtbEE4MXZSY3hmTi1oSjJ6QUVEZnU4V3NvbTZDYVNmNkUxTVNGTUZxRGNDR2ZQVTRZZjJwNDE0cDhjMlN1Yktia0pxblRXWkJXd210N1RXSVo4dGFGVUF6WEdzWG4ySDJTcF9JWlpCMHpBeENTWjhCSFVoTW1MY0E?oc=5",
-      "source": "Global Finance Magazine",
-      "publishedAt": "2026-12-17T21:56:19.000Z",
-      "region": "GLOBAL",
+      "id": "news-o24jz8",
+      "title": "Wars, Fed Hikes, and 3 Negative Jobs Reports Couldn't Stop S&P 500 Earnings Estimates From Rising - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUUo2TFgtVGNyNUNjZzRqVkRIQU5PSWJYcjRHT1FtT28ySUptWGhDMnlVSWJkX3lLc0tmX1U5OHlPZzVBcG9MbENoMV9SRGw0YmZlTUIxWmVkaXUtdXRVVm9tRjF6SzUwakYwRHBIRHoydmVFZ3NuWGFiNzVDd3ZPZS04cVhZaHk2dGhBbkE2c3pramRLZVB4S2VRNmRac253cmhmeXpOd3ZNOXN1aThscHhRZXNUSHFEWXFsSDZHak9vSjFsclhRUldsVjRwQVdPUWdTMlROUGMyUQ?oc=5",
+      "source": "The Motley Fool",
+      "publishedAt": "2026-12-18T04:30:00.000Z",
+      "region": "US",
       "category": "central_bank",
       "relevanceScore": 57,
       "relevanceLevel": "medium",
@@ -790,7 +808,7 @@
       "corroboration": 1,
       "official": false,
       "corroboratingSources": [
-        "Global Finance Magazine"
+        "The Motley Fool"
       ]
     },
     {
@@ -818,24 +836,6 @@
       "source": "Reuters",
       "publishedAt": "2026-12-07T08:00:00.000Z",
       "region": "GLOBAL",
-      "category": "central_bank",
-      "relevanceScore": 57,
-      "relevanceLevel": "medium",
-      "reason": "Central-bank / rates development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Reuters"
-      ]
-    },
-    {
-      "id": "news-j9xqpp",
-      "title": "Indian stocks rise, bonds fall as RBI intensifies inflation fight with jumbo hike - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMDRLNzlkUEttb2VuWUFCUTBLV2NndWxvd2pzb0FQN1lfRGtyTEF1WlZEVTVXSVBEMEZ5aFFlNlJDMWhHTFNteWxPakJlc0FCbUUyMHpyYWJ2Vy1RSkhPUlY5cFVxNUFPYzYxenNCc011WkdsSkhRaElIYW95UFFZTWdpU0xEckJ6V2ZEaklLMmtFdTJrMzZtVi1hY0gySlVjOUJOUVhxMXo5QQ?oc=5",
-      "source": "Reuters",
-      "publishedAt": "2026-12-04T08:00:00.000Z",
-      "region": "IN",
       "category": "central_bank",
       "relevanceScore": 57,
       "relevanceLevel": "medium",
@@ -1226,34 +1226,16 @@
       ]
     },
     {
-      "id": "news-1sqnvky",
-      "title": "Oil surge, AI trade rally cloud rupee outlook - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMk5DZTFFMkJ4YjBCT2kyLVV5NW5ZNlA4TWNqUDZERnRpVzE0VXVvWFJSa2JIdEg2VzBMQW9QQVZlVjlRQmwxMzlmSVNwMTBSd0paOWhKTkdvR0VMLUxfd1p2VlVlaVE4TVRscmdhQTZkRkM2RWRNN210aW56UVNYdUpHSkRFbWhzWFdOY3MzaVAxdHZzSy1N?oc=5",
+      "id": "news-fom0v7",
+      "title": "UK inflation sticks at 3.6% ahead of expected BoE rate hike - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMkRyS0FtSHkzcXF0d2JmR0tjbi1NU1JpUTVZMUJnQzZvX0VWNlBNMkstcmFrRTlFd1V5U1lWSEpUalFpQWV6elBxbWtYX1lha3gxaEFDUWtFSElaQ3NRSGhFb2xDdFNNN2l1a25Vdmc5VzNvNkI5Um1kaktkcEY2Z05SLUZCbloxbWp6YU1ZREY0dw?oc=5",
       "source": "Reuters",
-      "publishedAt": "2026-12-18T02:16:34.000Z",
-      "region": "IN",
-      "category": "technology",
-      "relevanceScore": 55,
+      "publishedAt": "2026-12-16T09:38:58.000Z",
+      "region": "GLOBAL",
+      "category": "inflation_macro",
+      "relevanceScore": 56,
       "relevanceLevel": "medium",
-      "reason": "Technology-sector development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Reuters"
-      ]
-    },
-    {
-      "id": "news-1vge9pw",
-      "title": "Stocks surge, Nasdaq leaps more than 4% as tech powers rally - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5",
-      "source": "Reuters",
-      "publishedAt": "2026-12-18T00:17:31.000Z",
-      "region": "US",
-      "category": "other_market_moving",
-      "relevanceScore": 55,
-      "relevanceLevel": "medium",
-      "reason": "Broader market-moving development",
+      "reason": "Inflation / macro data",
       "matchedStocks": [],
       "corroboration": 1,
       "official": false,
@@ -1277,24 +1259,6 @@
       "official": false,
       "corroboratingSources": [
         "Bloomberg"
-      ]
-    },
-    {
-      "id": "news-1s8sl01",
-      "title": "India markets regulator restricts IPO grey market premium disclosures - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOamV4emxvaWtsYU5zOElwdEVsZUN2czZrWDB6aWkzVnhsMTRxODhVRnZpUGFicnlrNS16blQxRzVacUpKNDNBYmtqT29oa3RWQVI4RVB4R1BsaXlKLV9GdFRQR3BzSHVfNFhXS2JfM20yblEzZTJ2WU5UdUh2akNETC0zWGIzd1BnaTlhU19CRm5xMUZEdk1FREppSzV6RWtuc19Fdmw2c2dXUzNSWVRjN3pjR083d0E1NVNXVnM5QQ?oc=5",
-      "source": "Reuters",
-      "publishedAt": "2026-12-16T11:58:08.000Z",
-      "region": "IN",
-      "category": "government_regulation",
-      "relevanceScore": 53,
-      "relevanceLevel": "medium",
-      "reason": "Government / regulatory development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Reuters"
       ]
     },
     {
@@ -1388,39 +1352,39 @@
       ]
     },
     {
-      "id": "news-e5uaro",
-      "title": "GIFT NIFTY futures signal positive open for Indian stocks on Dec 18 despite sharp rebound in crude oil prices - Upstox",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNU2I3bG5iU0stV3l0TVpUZ1RKNWlENW9kT1RjTk1RWFhRMUV3dDB6YnJfM2hpT2hHcHZLR3JDX0daSEEzbzdMRkVwdlJncTdCRXFDT0w4ZktjTDdVYlVjQnVsSV9VaDFGbzRLcGJuRXhOX2gxMDJadjdYRlZWUFNiTGhHTXB6N3YzOWFLb0JrNnA0aTFjZ3gtdnBXa3RodE9KSVJ2Y1RyMVZEY0NxaU5JVm1JbGlYUzNad2l1WDh4MVlKQk15dEpRNUxscDVFY1hSMmhfZ3liTWFOMFMzOXVOTU5nUThUX1VuQk1oeWNQRXFlcUZ3ckxXRm95MnI?oc=5",
-      "source": "Upstox",
-      "publishedAt": "2026-12-18T02:11:59.000Z",
-      "region": "IN",
-      "category": "oil_commodities",
-      "relevanceScore": 52,
+      "id": "news-sy84tx",
+      "title": "Bank of England holds rates, says February hike ‘possible’ - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdVJtdXFXdjVqdEYxelU0eXE5dmxBWlhqLUYyaGtzNHFWU0tUMDRDZlI0SVVBbm5tdWpGYWhfS1k5RW1fTllZbkpUUlVkSC1FNnRkcWlaYlFXM0t3S3JlVzJZbTkzVTNoaUtMaUxhR0lvZld6WGZaOV9yUWtOX0FCOWFQLVJZLVBvaUpvWFllWjBwQTlUVGFBYWMxZ20zM0JyWGtuUGEwWFpIY18zMmwwaUtyXzFqakFDR3Y3SkE5cVU5RTFmREFDcjZzUXnSAdIBQVVfeXFMUFlMZ0IxelVtdURlU0FCWFYxdXAwTDd3MnduNC1CVzJrUFF3MXRMbm9rdTA5MkRveWo2bXlkNkFYRGd3Zi1YY1FSU0JEU2JWc1R5OUlkaXQ0N1I0YnJ6MUhjdFZuT1h5YlNlWEhFd2RFT3BtdEN4OHFsdGxoOTRRVWthMFl0SGdCdVVfVHM2eVRqcWhiaDZjemJvYUFubFpVNV9ENHFXem9GUDdrTVZtRXdVY2FCSGhFVlFKbHg2MDhDTVlyS3pSdmRXQ0pZWnNpR29R?oc=5",
+      "source": "The Economic Times",
+      "publishedAt": "2026-12-18T02:00:22.000Z",
+      "region": "GLOBAL",
+      "category": "central_bank",
+      "relevanceScore": 51,
       "relevanceLevel": "medium",
-      "reason": "Oil / commodities development",
+      "reason": "Central-bank / rates development",
       "matchedStocks": [],
       "corroboration": 1,
       "official": false,
       "corroboratingSources": [
-        "Upstox"
+        "The Economic Times"
       ]
     },
     {
-      "id": "news-1jypbn3",
-      "title": "FACTBOX India stocks roar back as foreign cash, earnings revive Nifty - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeUViSGJEVURvMm0xcEZNMWExOXlvYnV1a3hyNFJiSG1mUFp4Q1NhOEx3NTlGc2VPdm54TDBPNW5qdEVTTnIzLURRZHpLTFhNcGxxUXNzNG0yek96VU5Yc3U2NGJvNW5qWlpJRmgyTmZhUGZyRUFyRnZ0SUMzODJuLWpodDloTzYwNjQ2Q3I4YV8yb1dURndBTW5QMGNDVnJONExGTE9Od2k?oc=5",
-      "source": "Reuters",
-      "publishedAt": "2026-11-30T08:00:00.000Z",
-      "region": "IN",
-      "category": "earnings_guidance",
-      "relevanceScore": 52,
+      "id": "news-g6hgn0",
+      "title": "ECB Hikes Rates as BoE Remains Firm - Global Finance Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRlJWdGg3QUt6MmxtbEE4MXZSY3hmTi1oSjJ6QUVEZnU4V3NvbTZDYVNmNkUxTVNGTUZxRGNDR2ZQVTRZZjJwNDE0cDhjMlN1Yktia0pxblRXWkJXd210N1RXSVo4dGFGVUF6WEdzWG4ySDJTcF9JWlpCMHpBeENTWjhCSFVoTW1MY0E?oc=5",
+      "source": "Global Finance Magazine",
+      "publishedAt": "2026-12-17T21:56:19.000Z",
+      "region": "GLOBAL",
+      "category": "central_bank",
+      "relevanceScore": 51,
       "relevanceLevel": "medium",
-      "reason": "Earnings / guidance update",
+      "reason": "Central-bank / rates development",
       "matchedStocks": [],
       "corroboration": 1,
       "official": false,
       "corroboratingSources": [
-        "Reuters"
+        "Global Finance Magazine"
       ]
     },
     {
@@ -1442,11 +1406,11 @@
       ]
     },
     {
-      "id": "news-w0nzbg",
-      "title": "February Expected to Mark Bank of England’s Final Rate Rise - Rabobank - www.tmgm.com",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMGdNZlpCVFpPaDE2Qm1MVlRkOEVhbnNmQlRGeWszakJvaGJJU3h0aHozREtSN09DeTIzOTNXYmN0aTlLSEFXUnRjZWtXLUlkYzdmNGdpeTBxTzltNEttTzllTDZSMGZaa0V2WUlsOFRyX0pLUlZfb0ZPSTFrX1FrdDkyR2Jra3owVXNqZWVNUEpFTUZudkU4TnkydnQ1T2RTMy1WdS13aUtWYkRoWDg0dHVfZ3pqRFZXdVNSTzJYNGFycmZWVy1z?oc=5",
+      "id": "news-1vj5dfi",
+      "title": "FX Today: ECB hikes and BoE stands pat; what will the BoJ decide on Friday? - www.tmgm.com",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSXdSYUV4NFpMTFlKZlRMYTNFY1dXY1V0bE5iX1ZFSERNdllqRG95WklYUDdGQU5HV25OclhMR0h6YW9JMFhRbVlqcFFhT3M1UGwya3YtU3kzSEtOczlfUFdsdzR4NlVLaDRvaldWYldPeWxQX1FHN25GdE5QZHVZNHNJa01NVC1UaTVuZEo5R3NJeTFSN3pnSWEzTWdQWlJNc2o4ZmVHZUVkTjFhaEtmUDAtSmFMWXlLajZaMUgtbFhweVd1MTFJ?oc=5",
       "source": "www.tmgm.com",
-      "publishedAt": "2026-12-17T19:23:03.000Z",
+      "publishedAt": "2026-12-17T18:02:25.000Z",
       "region": "GLOBAL",
       "category": "central_bank",
       "relevanceScore": 51,
@@ -1529,24 +1493,6 @@
       "official": false,
       "corroboratingSources": [
         "kalkine.ca"
-      ]
-    },
-    {
-      "id": "news-1w1xxdn",
-      "title": "Bank of England in UK keeps rate at 4% after 5-4 vote — Cyprus Mail - UA.NEWS",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeWRQamIxUkx4cWdzY0FDdE9nZjlTTTlYUHlWMERnSHBtUjd0LWFjMHZzcGt2dG1qYW5pTEJTNHZFZVRVZ3lpalRhOWVuRmZzS1VsYWJ2N3Y1TVlCRVFGTXdyYmxGZ0xndjdhRnM3cUM1YXUwRXlEX2dQWkVGbmdPRXlqU3FxLVJldGE3ZGNBX1FIWEZKU3BraDNRVDYzcGdYcnZkY05zY05xdV82MTF1eWdMeEpYbTlZdTVEMU1TZzY1R28?oc=5",
-      "source": "UA.NEWS",
-      "publishedAt": "2026-12-17T15:49:19.000Z",
-      "region": "GLOBAL",
-      "category": "central_bank",
-      "relevanceScore": 51,
-      "relevanceLevel": "medium",
-      "reason": "Central-bank / rates development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "UA.NEWS"
       ]
     },
     {
@@ -1766,93 +1712,21 @@
       ]
     },
     {
-      "id": "news-awgi8r",
-      "title": "UK Gilts in Focus Ahead of Bank of England Rate Decision - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVWtKS0xDcEtaVmtmOFhwTGNXNTRYV1ViSm13cGNYYXI2Qmtsank3dU5lY25rc1NOdEFVWVZYSEJNR2VTSnFMNXpoZXBwUURHa2FoRy0tUHgyRFNzVUdfQVlJWXJUOHRxSXY3cnQ5WEJyelp1NlJxVzkwckNpb0UyQVUxbC1UYVpRRTRBcElrTVFmM2R2ck1idHk1UEVkNUZQaFJVZHp6bWpqeFJuUk44?oc=5",
-      "source": "Bloomberg.com",
-      "publishedAt": "2026-12-17T07:33:05.000Z",
-      "region": "GLOBAL",
-      "category": "central_bank",
-      "relevanceScore": 51,
-      "relevanceLevel": "medium",
-      "reason": "Central-bank / rates development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Bloomberg.com"
-      ]
-    },
-    {
-      "id": "news-1txbpie",
-      "title": "Bessent Criticizes Fed for Only Looking in the Rearview Mirror as S&P 500 Falls Nearly 11% From Peak - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOZ0VXLXc5LU92RFpQWlpZbXB4QVpQWUx6cVdrQjB0RVpHa2k0MWZJaGM2VFUzbkNQaS1SeFNVTklGZjF5Y0RvNEVUc2xZRmxSWVlkY2xQekdFYml6blJ1aXZvMTFBY0Q0SThsSm9aN00zQzBiZnc?oc=5",
-      "source": "BigGo Finance",
-      "publishedAt": "2026-12-17T07:29:56.000Z",
+      "id": "news-1vge9pw",
+      "title": "Stocks surge, Nasdaq leaps more than 4% as tech powers rally - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5",
+      "source": "Reuters",
+      "publishedAt": "2026-12-18T00:17:31.000Z",
       "region": "US",
-      "category": "central_bank",
-      "relevanceScore": 51,
-      "relevanceLevel": "medium",
-      "reason": "Central-bank / rates development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "BigGo Finance"
-      ]
-    },
-    {
-      "id": "news-1ht9p89",
-      "title": "Bank of England expected to raise interest rates again but decision set to be close - 95.5 WSB",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUnlNWmRQZTZWb3NFRWk3UHEyaFRPTDQ1cXlranYxQkx1azR5ZGhGV3V4alFSMTUxTWwzSUN6UWxSc3d2WW55YkQ3ZGlpaE96R1ZQMHRpLWlLZkhlbTBzVWZncE5PRzlrUUtzM2FZVTVickcwZVZ0amNuZnpwdmxlUU9R?oc=5",
-      "source": "95.5 WSB",
-      "publishedAt": "2026-12-17T06:00:06.000Z",
-      "region": "GLOBAL",
-      "category": "central_bank",
-      "relevanceScore": 51,
-      "relevanceLevel": "medium",
-      "reason": "Central-bank / rates development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "95.5 WSB"
-      ]
-    },
-    {
-      "id": "news-8rj88a",
-      "title": "SEBI's GMP clampdown: Will retail IPO participation take a hit? - Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPc2gtQTJiZ1JTUWZYRnZyMXVuRF9hT3F1dUhfdjg0OV9MZ3hkcjRnVGdqRnVveG1PTjBQOGtkdWYtUHYwV1NUekJVMUlPTTRoby1aZFdBOW5RVExzZHF0LUhIUXBha0xHckU0VXplU1I4b3VWOXJxRl9jb0R5RnJHRmc1RlZLRGs5NTdBWGJ6MXBXRmxBbEk2RXFNbk5vZThPaFRESkNNSkdfS1FFQ0t2cC0wSnhhVFRBQXdYRWdIbHNxUWpUV0sw0gHMAUFVX3lxTFA1dmJyeVVRV0l0cnA1VnBvcGY2OHRlZFZZaFV0YW9FWUJPTmhqY0FwMXA1VzlxaE1yV3FnSnhFQk9Sa2pKNzBnUXRRekowSllhT2stNlhJVVc3ZklYcnVHTWtnS3VqcFhRMFpMc2V3VnIxT1d3WjlTeXZZUmhTT0ZaSnJjcjBHRk9UWWxHbEkwZ2UyMDdkdzUyeUl1TFJSSDI2NHJKQ0NJVVpWLXpFQmswVmtrUll5cmpaUjJFX19jSFMxeFdfN05oanBTRw?oc=5",
-      "source": "Business Standard",
-      "publishedAt": "2026-12-18T02:20:47.000Z",
-      "region": "IN",
-      "category": "government_regulation",
+      "category": "other_market_moving",
       "relevanceScore": 49,
       "relevanceLevel": "medium",
-      "reason": "Government / regulatory development",
+      "reason": "Broader market-moving development",
       "matchedStocks": [],
       "corroboration": 1,
       "official": false,
       "corroboratingSources": [
-        "Business Standard"
-      ]
-    },
-    {
-      "id": "news-jy1hml",
-      "title": "FPIs may get relief from disclosure rules as Sebi shifts onus to India Inc - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQem83Y2MwNlQ1VXcxX1hVRGpFTkxKRHI3cUQ4VHJDNld3NzAzZi1ZMTQzbDI2N1kwT3p3Z18tcmdORWlNdEk5U1Bua3NvQ0Jtbkw4ZUVfSDBDbW1NUkQ2TWpuZzZmY2NuY1JqYVpJMC1zR2R4akVTemc4bmloeGtZWFhGeTdKQkNQdmRHMkNvcE43b1poZmQzZU5NQTZxR2w4VndEWS1CR0JDN2hfQ05SUWQwOFhVMkpRXzl6RENwcUlCV1V0MXlqTUxB0gHPAUFVX3lxTE0zSnVHVDk3VGV0N0QtTl9EYS1wQkU3enNDZ1FhdFllT20ycHJxSXN1dEltbUVmLXJHYktxVEtDSC05SVVjaFM1ZEtyOFpsUHc3WEN1STZSZXVROXBfTk9zaVZkcUxmSk5jeFlMMmJjNHBWM3U1YTh6VUxHVUZfUk9MRjRMaFd3YVZzZ0NVZ0EyWnk1Z2NuamJkX0JIbVhrczhNckJubG5KZmllTGkwb3QtNjBhalZRcDlwNjVzdjBIT1VPR2YwN1cyYmpOQklXYw?oc=5",
-      "source": "The Economic Times",
-      "publishedAt": "2026-12-18T00:53:11.000Z",
-      "region": "IN",
-      "category": "government_regulation",
-      "relevanceScore": 49,
-      "relevanceLevel": "medium",
-      "reason": "Government / regulatory development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "The Economic Times"
+        "Reuters"
       ]
     },
     {
@@ -1928,79 +1802,57 @@
       ]
     },
     {
-      "id": "news-rpb35v",
-      "title": "Indian Pharma Stocks Outshine Market in 2026 on Weight-Loss Drug Boom - Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNmtKd3h1R0xrc1RqTDNyeTQxNUhReTZURWJaYVAyaXBCN3doWnhUNWFvVF9VRm5nc1FleHRlQUZWU2JCUG1JcUNRV3lEcVozeUx5LVlTMHZnLTJMMHlVZTNULUNmcVhOTUxwRXFlQWUzTHNGUGNEQmIyQUtLckZfX19zWnFBenA5SkNiMHVIRml3Q290ZkNzS2lTX0xSSl9SaV9qVVpHOFFUblN1d05LbVJrRGhPUEU3Z2IxZjF1VQ?oc=5",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-18T02:31:05.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 47,
-      "relevanceLevel": "medium",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Bloomberg"
-      ]
-    },
-    {
-      "id": "news-wkg9lt",
-      "title": "Stock Market Highlights: Sensex Ends Flat, Nifty At 25,660; Trent, ITC Gain, Infosys, Wipro Drag - NDTV Profit",
-      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQalBwMk5iX1diM09fNUNfVm1tZTJndFAzMDRsY3E3Vk9BTVFjU01lZ2U4aEJzNmdZWngxMXdWOG9TRmQ2UVJNV0M3bzJkQzNBaFNDZkNMR0J5ZnA0VkNQZHY2UjliYkdFdlM1azdBQnJId0tGbkRxYTVVY1MyWmJkTy15WGQ4RHI4ZlhIbWFkdDBLbkhJSURud0ZYZ1BjRHlLLWFaS3o1aV9VUEx4SmdQTmVseGhpaEhXSHNLMzlEaW1UZGRLZmpIZV9YRDlpSGFHVTlJUXVUNFBMVjFCV1Rmc3N6bWhYXzVPcmh0RUJCaFRlRHpxcjFNV1p5UUROX1E4QmJhaTVjdzlmM3NNc3lMems1eWd3clJsYjNRUlA2VdIBpwJBVV95cUxPLXVMMldxem9EZ0N3SFlVaE0ybkpheGZxZTJYUXRTWlc4aEZfMzhYRzk4b21MSjBjM2pmLXdKQ050MVlqNV9wNEJJYzZlRm01bG1ZNkFZTWFuc2xMR2MyQmZmcDgxMC1CX3U3c2w1MXlkd0hZVTh4X0RXRHhrSGRMV1EwY1ZwRGp0azdJZ0lpSXhmQ201clBKTVB1c2xRU083bFpic0Vrbmd4TWVXLVBXTFFJOXJNSTJyaE1ZSEZlRXA2Z3o3V2poQ2ZLX0Mwbjh2dmpjRW94Q0FnY2loNzRzaXI2aFpvVHNkcDU0S1RWeU5xajhENllNY1VOMVlOMHdCV0Q2WjJkNElsT0JqMVgxNTZ5UE9uRDI5eWkxQjBuQUNsMkVhbWU0?oc=5",
-      "source": "NDTV Profit",
-      "publishedAt": "2026-12-17T13:21:26.000Z",
-      "region": "IN",
-      "category": "earnings_guidance",
-      "relevanceScore": 46,
-      "relevanceLevel": "medium",
-      "reason": "Earnings / guidance update",
-      "matchedStocks": [
-        "ITC",
-        "INFY",
-        "TRENT"
-      ],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "NDTV Profit"
-      ]
-    },
-    {
-      "id": "news-pducxj",
-      "title": "UK inflation disappoints; US retail sales slow and crude oil inventories decline - Equiti Global",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVU1wOGl5RnFSTlkzVHZteFB6UDZaRXhHeGFFTnNSZHFlN3Z0TjV2Z0NMd253cUQ0R3lBY1pDaDJOcVRpbmpXOWhPNVQwR2E5cUhvbmJ1N1hQZDNCT3RhZGlfR0FqNDBmTW1raVluU3kwLTEtWXN2cHNMOHdxSzBzejFzX0p1SzZQVkMtYkJ4Ujh6NHNfRy0tTEpCaGl6UVJfaTVRNTlzaUwyYVBNZVZFbm1qVGNGeDF1a3AwaENpU3dtMTNJ?oc=5",
-      "source": "Equiti Global",
-      "publishedAt": "2026-12-17T09:54:29.000Z",
+      "id": "news-awgi8r",
+      "title": "UK Gilts in Focus Ahead of Bank of England Rate Decision - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVWtKS0xDcEtaVmtmOFhwTGNXNTRYV1ViSm13cGNYYXI2Qmtsank3dU5lY25rc1NOdEFVWVZYSEJNR2VTSnFMNXpoZXBwUURHa2FoRy0tUHgyRFNzVUdfQVlJWXJUOHRxSXY3cnQ5WEJyelp1NlJxVzkwckNpb0UyQVUxbC1UYVpRRTRBcElrTVFmM2R2ck1idHk1UEVkNUZQaFJVZHp6bWpqeFJuUk44?oc=5",
+      "source": "Bloomberg.com",
+      "publishedAt": "2026-12-17T07:33:05.000Z",
       "region": "GLOBAL",
-      "category": "inflation_macro",
-      "relevanceScore": 46,
+      "category": "central_bank",
+      "relevanceScore": 45,
       "relevanceLevel": "medium",
-      "reason": "Inflation / macro data",
+      "reason": "Central-bank / rates development",
       "matchedStocks": [],
       "corroboration": 1,
       "official": false,
       "corroboratingSources": [
-        "Equiti Global"
+        "Bloomberg.com"
       ]
     },
     {
-      "id": "news-z1yrjk",
-      "title": "Stock markets fall in early trade amid rising crude oil prices - The New Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOTNYZnFkM2t4WlFMMGtydzFwVUFzQ0dlaXZZcUI3MTRTY05SZEhPcWFOeS1PUDJUNXFVc05FZkpTZ0Znd0VvNDB3LXV5WWpaUi1XbjlaLWw1b0xDRHY5bUNJWDFyMFZ2THJXVjdjSVZDdFMyUUY1OHI5aXhqRkZlVkFjQkotSEtRTXd2dDE1U0RyLTJjZUdaU2ZpcS0xQnpjTnc2cTFqVE9aYXdaOEJpUWJiT0Y1VTTSAcQBQVVfeXFMTjdudExDakRiTjltanhOYzh3anFlVXFRSXdDTjB5azBHcGNKQlo1U1hkT1p1ejg5NDYtcERWajduVTRlTFRoWkRULXBKWDJuTFNjODJqLWZxYXhhN2FsYjFHand2T2lQN0hzd3M4cWZHeEx3VG4xYjdVV1l0bkRfSWhEMUV0bXVUNFBRVXlSeWJhd3YzSWhBaFpBcUxkYUhReHBoQzBTTFREZWZTc2MySS1tLTlEOG04cWRHSWl5R2pXOEdmTw?oc=5",
-      "source": "The New Indian Express",
-      "publishedAt": "2026-12-17T04:40:18.000Z",
-      "region": "IN",
-      "category": "oil_commodities",
-      "relevanceScore": 46,
+      "id": "news-1txbpie",
+      "title": "Bessent Criticizes Fed for Only Looking in the Rearview Mirror as S&P 500 Falls Nearly 11% From Peak - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOZ0VXLXc5LU92RFpQWlpZbXB4QVpQWUx6cVdrQjB0RVpHa2k0MWZJaGM2VFUzbkNQaS1SeFNVTklGZjF5Y0RvNEVUc2xZRmxSWVlkY2xQekdFYml6blJ1aXZvMTFBY0Q0SThsSm9aN00zQzBiZnc?oc=5",
+      "source": "BigGo Finance",
+      "publishedAt": "2026-12-17T07:29:56.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 45,
       "relevanceLevel": "medium",
-      "reason": "Oil / commodities development",
+      "reason": "Central-bank / rates development",
       "matchedStocks": [],
       "corroboration": 1,
       "official": false,
       "corroboratingSources": [
-        "The New Indian Express"
+        "BigGo Finance"
+      ]
+    },
+    {
+      "id": "news-1ht9p89",
+      "title": "Bank of England expected to raise interest rates again but decision set to be close - 95.5 WSB",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUnlNWmRQZTZWb3NFRWk3UHEyaFRPTDQ1cXlranYxQkx1azR5ZGhGV3V4alFSMTUxTWwzSUN6UWxSc3d2WW55YkQ3ZGlpaE96R1ZQMHRpLWlLZkhlbTBzVWZncE5PRzlrUUtzM2FZVTVickcwZVZ0amNuZnpwdmxlUU9R?oc=5",
+      "source": "95.5 WSB",
+      "publishedAt": "2026-12-17T06:00:06.000Z",
+      "region": "GLOBAL",
+      "category": "central_bank",
+      "relevanceScore": 45,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "95.5 WSB"
       ]
     },
     {
@@ -2040,24 +1892,6 @@
       ]
     },
     {
-      "id": "news-1o357nn",
-      "title": "FTSE 100 Falls 1% Ahead of Bank of England Rate Decision - Global Banking & Finance Review",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSFg4VVA1TTA1dTNuTThjbVpqQ3Z2UmJhWjFvZlcwZFhmTjR3YW43RHo4TmptNThEdllHWkMxRW1TNmtsdVYzSWxMT2I0M2FSeVlVNlhhdWNmaFBSVnJfVDVyMEJRdDNVT3RqX2ZjdDNnZEFacGpQZXNHaW5iV25UWFZNTHdOTEdRNUFZLW5oNlk2S3VkeDU3Tk93WVZYTXcxWUE?oc=5",
-      "source": "Global Banking & Finance Review",
-      "publishedAt": "2026-12-16T15:57:18.000Z",
-      "region": "GLOBAL",
-      "category": "central_bank",
-      "relevanceScore": 45,
-      "relevanceLevel": "medium",
-      "reason": "Central-bank / rates development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Global Banking & Finance Review"
-      ]
-    },
-    {
       "id": "news-1eewiy2",
       "title": "Inflation Sticks At 3.6% To Give Bank Of England Food For Thought On Interest Rates - Forbes",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSUNDd3FCbTZLUWt6bFk4T2V0RXh4VDh2aDJZak9EMUZGMVRzckVHOEFmemJuLTdlSmpTS1g0akxBN0hmaWlldlVVTktVQ1N4dHkySjZfNVVqREhScWsxcGJ4VGV1WGg1Sk5uRVJGV0l6TUMwMGpGNWNkY203bnlQbjBHaElVZWRyc3pLVQ?oc=5",
@@ -2073,42 +1907,6 @@
       "official": false,
       "corroboratingSources": [
         "Forbes"
-      ]
-    },
-    {
-      "id": "news-1noc6ps",
-      "title": "US Stock Market Today: S&P 500 Futures Rebound On Fed Tightening And Retail Test - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQREh2WDNEbkQ2U09qM0JwUlVfRm9YZ3ZVbk1MT3JiZnYtcHUxR3dkLW9iQ0tfVkNabi01MjJ5TzdtTWoyUmliMGE1bU5LTkR5ZzF4NWViVXNlTmVCbWVrYlQ0dEZtbU96d2dpOFo2c1VzUmFIVHFwUWd0ZG0wR0hiSVNwbWhaVnM2RzBjaERTdURjUQ?oc=5",
-      "source": "Yahoo Finance",
-      "publishedAt": "2026-12-16T13:12:47.000Z",
-      "region": "US",
-      "category": "central_bank",
-      "relevanceScore": 45,
-      "relevanceLevel": "medium",
-      "reason": "Central-bank / rates development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Yahoo Finance"
-      ]
-    },
-    {
-      "id": "news-aypavh",
-      "title": "Trump calls Fed rate hike 'absolutely killing the market,' blames midterms for stock slide - CEO Economy",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOM01MWHpPR1VTVTVncmtnbThPUURaNDJmUjQtaDdxN1JaaGV0cW45eFUwMEJ1WDk2VHExM1VtWGpnLXk0ZkJxZEpsc1hPQUpLVVRQdUxWVVJCYUpNRUUwcnpHRXF1R0tLSmtxc1c0M05xTGk0dmdObnhxMkpjTWF3NzNURFhQWmZxeTd6WkRXSTVkdUluZEtsMkVIN05iSFR1WnlN?oc=5",
-      "source": "CEO Economy",
-      "publishedAt": "2026-12-13T14:22:27.000Z",
-      "region": "US",
-      "category": "central_bank",
-      "relevanceScore": 45,
-      "relevanceLevel": "medium",
-      "reason": "Central-bank / rates development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "CEO Economy"
       ]
     },
     {
@@ -2166,114 +1964,6 @@
       ]
     },
     {
-      "id": "news-19gbqkx",
-      "title": "Indian IT Stocks In Focus As Accenture Q1 Results Signal Demand Stabilisation: Motilal Oswal - NDTV Profit",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQaGZTX3ZwUTJTa21xRXBJeWhqVzhRVmRpNVM0VVNBM3dkSFhRR2FGQjdzeGk5Z2JjZTYyX1AyMkItOUotUlFJRTBndWVkME5PU3luWTNMdnZrSG1EckEtWUtCMDhCSGdyU1czWE9ZWmVObzdnTkNTdk9nSS1ZVWJ6Um9ZN1RBNDdxal9DekphbWgxM2RHYkVIcTR3ODZjNFZ6S1hZTUFiLTM3Q3ota0ltbTlob2Zua3NhYjN6dnVTUW9HUm9IQS13TnNqU1lzQ3d5?oc=5",
-      "source": "NDTV Profit",
-      "publishedAt": "2026-12-18T02:11:33.000Z",
-      "region": "IN",
-      "category": "earnings_guidance",
-      "relevanceScore": 44,
-      "relevanceLevel": "medium",
-      "reason": "Earnings / guidance update",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "NDTV Profit"
-      ]
-    },
-    {
-      "id": "news-c4qwy2",
-      "title": "Aavishkaar India Micro Venture Capital Fund settles Sebi case; pays Rs 10.87 lakh - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNU1BTYVRMZkM3Q0NKX0Y2LTBMSHJCdUlqZXFpdW9YMnpKOG55TzR5MGwzdm1oU0xESTRUUjVXMmZ0YmZSckxlNUJpM2d0M09hWGZJRTNoeFNqZm5sZ3V0NzVvVlVtTURCNWpDYWpSSGZsU1VURWNhckp1OUdwRVhGaTRHZFVKQUZ0SXYyYUZQY0NjWG9CNE9zbUw1d3k0TXpFX01lVWRzbTVpamo5Z1NVYkxPcDJuSGlmLXNMLWFWUlJhSjdLQmRKOHVocEVDcUdQOThNaHViR0tuY3FBcmhMQnRWRXg3eGFSNHRTajhPcjgzSUdRVk1qSEtsZWx0NlZ5b2lWdDRkdExVc3JSZnQ3YlZvbC10VFN4U1U5SU0tSnJNYTJMWm5ta3BQa2VqNWtCRmdwOFhuSVVCT25SQ09KVm44c0kzZV9ZbmxfSEh5T3lYbnfSAe8BQVVfeXFMUHFXbERlVkVnZjBuaWxhYnFsa1MxUVFndl81amxmampRZW5fVWNRdkhCYTdTRGhtYy1BTTI5bkxDY0lLRmRiOWMySUdwVDF6RGxxSWM2MWtpNTBNTmRENzJfVl85a1RQaE5Pa201WndMN0l4X2xlWlRvZHVUTThQalczakg2MlF6Tkh5MHZaWHZJTFU4MkI5N3lHQklrQUNPbzEzZWlHVFFWMDZwUnB1eEtXWEFkM2ZqSkxYOEg4QjE2VTlpSmR0UmJOdERrSHpvbWg1VnFUTGw1bDhxOWU1MC1NdGNFd0hkWWlRS0UzeUk?oc=5",
-      "source": "The Economic Times",
-      "publishedAt": "2026-12-17T15:33:25.000Z",
-      "region": "IN",
-      "category": "government_regulation",
-      "relevanceScore": 43,
-      "relevanceLevel": "medium",
-      "reason": "Government / regulatory development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "The Economic Times"
-      ]
-    },
-    {
-      "id": "news-1udwzai",
-      "title": "How the Government of India’s top 10 stock holdings performed in 2026 so far - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQb1p5NWt4NFVXWDJsblV2SW9XaFVkTWdYU2dhQldkbnVCdE9YRm5yNzkxNFhMSzRSOGdMbHUxX1ZIeDRaamdyZGJpaXQ5aUVMVVVBQXNUejNKeGg4Z3ZLX0E4WkpIblRpZnRDdnNJaFpvM0NRVC11UG5tVVlVa3VBeEZLa1A4b0NaNlRTOXlBQm9McGEyU2FZQ1o4YlBoalFsRlE5Y0Y5Xzd0RnBYU0lMUTZUSTdlYUxVQ0dFS3RtVUcxYllVUm1MeG5oS1dITE03aGU2ZGhtSjkyV3ZsZmFORkZEQWdvUnhqUkIyblJacEpDcm9KanhVWHZYOEVVRWZN?oc=5",
-      "source": "The Economic Times",
-      "publishedAt": "2026-12-17T13:05:46.000Z",
-      "region": "IN",
-      "category": "government_regulation",
-      "relevanceScore": 43,
-      "relevanceLevel": "medium",
-      "reason": "Government / regulatory development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "The Economic Times"
-      ]
-    },
-    {
-      "id": "news-1a3hgi",
-      "title": "Sebi targets dubious listed firms with trading ban, promoter asset freeze - Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWmtEUXpxTEJBLXBxMlV5Q283enRydjB3U2ItOFA1MzNURkVTRktITE8yM1AxSlNqMTE2cTk4bnp1aFJHQkIxWTZJaHgxOXJiY1UwU05GMlJ5V1NFX2RGWXNnb0pxeDdhWGJFLVVhdUs3bVNSY2tQMHlyR0lleV9mWWM5UzFLTkdKRnlPY0x5NGJuQzVkS0dUOWFyZGtiZnB1VERtZV9nQ2c1dXFvQ3JQQkhsRlpzUUNoaXBqRXcxWWxtSEJN0gHKAUFVX3lxTFBuVTNOenhncF9yY2ZBb0tEMUVocTR2UkZFQUFTY2lBNlBmUXcwN3RoTFNTcHdQMFZ5VW9ta0VjclVFZU9mRDVfV1NWblV4dHpFVE9KcTNYVkN3bUhFVnNhdmtKUGFDSGJfWFF6U0d5WlRxeUJ3WDFQSFhyU0hReUx1cmk0Nzc3TlNiSzZEZGhFVmY4M2Vna0h0RDJ4clJuLW1vRExRMl9XdjNjc1d3NVZrNUpSZVJRSjdpaW9qZmRhUXpQenFFNVFocmc?oc=5",
-      "source": "Business Standard",
-      "publishedAt": "2026-12-17T08:23:20.000Z",
-      "region": "IN",
-      "category": "government_regulation",
-      "relevanceScore": 43,
-      "relevanceLevel": "medium",
-      "reason": "Government / regulatory development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Business Standard"
-      ]
-    },
-    {
-      "id": "news-1cf4x6z",
-      "title": "Drought Risks Hit India Bank Stocks as Nifty’s Record Bid Stalls - Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSXl5azZuR2xPU0xZQ1JoMkdrMG1raURKc1VRemZPbV9aR0FsNnpjR3BOaVhsWnI2WmtnYTBBVHNNb3lNZXZpdkFWZV80RWVBS2IteWF0dGlvZDFTaHZBUHhzRExsV0Q4bFVPQW1zUWM2eVRiVTFLWkw0R0tWRmREVlF4QzlCTTNpVVFHYmRCTmZQalpfejhiNnRfU1JFcTdQbmZ5VFBnMl91X0FpczZjek83MTUxbFVOc1E?oc=5",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-17T02:39:17.000Z",
-      "region": "IN",
-      "category": "banking_credit",
-      "relevanceScore": 43,
-      "relevanceLevel": "medium",
-      "reason": "Banking / credit development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Bloomberg"
-      ]
-    },
-    {
-      "id": "news-vqtefk",
-      "title": "Jefferies sees Indian equities outperforming EM peers in 2027, sets Nifty target at 29,500 - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUVVBVlBZXzktcV9VVExvQ0ZWOHJmY2tWMTlJVGx6NjFCejdLVFIxelNYZHh5STdFQXJfWXFaX0NVam1lTzFORDUybXhGRUV3S0gyYzRLUGhfQTk5RDAtV3F3ZkVmUEUtS1R1RzNzcjNLTTRETUd1Q2xreXBlXzVPU0FPUTFHRUJUMGRocW5nQ2hjdXFVNVZZVVptZHJDOWRCekdPLWhWeUhRZndYX19ZVFRsMjNsSUtTYkJTajZEdVBzQQ?oc=5",
-      "source": "Reuters",
-      "publishedAt": "2026-12-16T06:42:00.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 43,
-      "relevanceLevel": "medium",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Reuters"
-      ]
-    },
-    {
       "id": "news-sx9jmm",
       "title": "BoE joins the rate hike club, Australia may be done already - Reuters",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZXFXYWhzdHpRY3JzRGtmbUUzUjJreHZPWEpia1B2aDc0ZVo5cUVUcUFQMXNMdWlETWpGNHo0ZE00UzhBN1Q5YWxaeUVMLTdnOU9JQjlCSGdMUVJQcnJkUkxuVEpibVA3emtVTlNGclBWbERaR1ZTRzBDOWJISU9hQlhtSGVHRldjRV90eTVFMUNFYWdNUnc?oc=5",
@@ -2292,14 +1982,14 @@
       ]
     },
     {
-      "id": "news-wfmqqj",
-      "title": "UK businesses still face squeeze on margins, BoE's Bailey says - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTnFZSUk3UnJLTGx1YndnaWJjczZZaEVyNkdpRUN6aUtVbDhCZXZJRXlUNmswQkFfMXlWdDEtOVk4VVR4Q1E2WXMtZ0NTYlFsVEw3Mks3d24ycjVpOXZ2Q01KUkU3M3VBVEQyUXhLcFVuQmdhRlduYzdzTHVBb3Z1cUphRDVKRWR4U1R6cHlmcTMyTDdiaUkwRU9QNGZiSUZaZGlpcA?oc=5",
+      "id": "news-xgvbnn",
+      "title": "BoE's Bailey pushes back against idea of rate hike being inevitable - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSk5ZbUFqcWNQcktCOExEaGVxMVVya3JQc0dBdE50NE1NN2hHQzEtcTRGaThDMERRZk9CWlBLRW9EM0QtUWxoeFdsY3BXdkExMDBvZ2E3VDFlWHJXc1FoM1N2Q2x2N0Itbk5yNlA0V2dubWFlUXotY0VpVzlEem5wT2owa3hyd012RVJYNEwwN08xUDhfajlodUJ1ZkJwTFVfRDRYZGd3?oc=5",
       "source": "Reuters",
-      "publishedAt": "2026-12-17T17:07:35.000Z",
+      "publishedAt": "2026-09-08T07:00:00.000Z",
       "region": "GLOBAL",
       "category": "other_market_moving",
-      "relevanceScore": 41,
+      "relevanceScore": 43,
       "relevanceLevel": "medium",
       "reason": "Broader market-moving development",
       "matchedStocks": [],
@@ -2310,11 +2000,11 @@
       ]
     },
     {
-      "id": "news-1e5v9wp",
-      "title": "Morning Bid: Four central banks, three growth scares, but few nervous doves - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOU1V5V0VkaDF6LW9KQk1IZ2hfU0hsYVl0N3FCOXUtN0pxWVZYMzZjaFJsTzN5SDc0MHBHSHBaNWhIMm0zUVoxMDEyZUNmekVVR3Jld2xVUnR6ZzlEbWtyOHcxZ1h6dVFFQ1FTbGcwaUdLWnBOZHAxQ1ZSRjlPemh4eDdZSmNRX1NISl95OXZVVVM?oc=5",
+      "id": "news-wfmqqj",
+      "title": "UK businesses still face squeeze on margins, BoE's Bailey says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTnFZSUk3UnJLTGx1YndnaWJjczZZaEVyNkdpRUN6aUtVbDhCZXZJRXlUNmswQkFfMXlWdDEtOVk4VVR4Q1E2WXMtZ0NTYlFsVEw3Mks3d24ycjVpOXZ2Q01KUkU3M3VBVEQyUXhLcFVuQmdhRlduYzdzTHVBb3Z1cUphRDVKRWR4U1R6cHlmcTMyTDdiaUkwRU9QNGZiSUZaZGlpcA?oc=5",
       "source": "Reuters",
-      "publishedAt": "2026-12-17T05:56:26.000Z",
+      "publishedAt": "2026-12-17T17:07:35.000Z",
       "region": "GLOBAL",
       "category": "other_market_moving",
       "relevanceScore": 41,
@@ -2436,24 +2126,6 @@
       ]
     },
     {
-      "id": "news-1qqy4k2",
-      "title": "India-US Trade Deal Fails to Lift Sensex and Nifty Despite Tariff Relief and $500 Billion Trade Target - Kotak Neo",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNOWlheWJiODUwQXE4a0hoUV94aGZRRGJ5SkduN2I2OU1FbmtwUUZhZVUwYzNtenhfUGlCemZlWEJMWVNvT2RGWlJ3NmlqRE15NExUQXBCNE9fLWc2bUZVdE5qWVJIb1VhVXBXeG9JMGZ4NDdocmFVY3B5aXZfbVpzMUE1Y1ZFTl9fblVWcXUwTTVmYWZFR1JlZFFMS0QxNG9tTmZNVFhrZkNBSTA1ZGw2b2hwS0xkYk1McTZOZTJUTHlfTGx0QjMyd1BtenBadW1pY1JfVkV1MWRpdUNI?oc=5",
-      "source": "Kotak Neo",
-      "publishedAt": "2026-12-15T08:13:14.000Z",
-      "region": "IN",
-      "category": "government_regulation",
-      "relevanceScore": 41,
-      "relevanceLevel": "medium",
-      "reason": "Government / regulatory development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Kotak Neo"
-      ]
-    },
-    {
       "id": "news-iwqy3h",
       "title": "S&P 500 Falls As Fed Hikes Interest Rates And Signals More Are Coming - Seeking Alpha",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYTM4ZzlTazZ0LXhNbGV4V2tQX1VMOUR3NEJKNFlieWVTbXhVamZtN3hxd0lJelZVTlFvdFh6b2NWUGZKWW50UjVnTlpHQU11ZnNiTkx6TXRHcE5xNVd4bzd1M2t2TW9TektQODdnN1E0Z0RZVVZHMVV0Mkl5MlM4T0ptckFYTm5hTEdBYWZiMldlOTl5ZncwYXV0Ymt5T3hwU3NlTFBfRk1Ea2k0VjB6SHZjOHRvYUxlWlV5bUlQQQ?oc=5",
@@ -2544,24 +2216,6 @@
       ]
     },
     {
-      "id": "news-18cc8zl",
-      "title": "The Federal Reserve Just Crushed the Stock Market. Here's Why I'm Not Worried About 2027 - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYTdmNDV6TFhKUWlzYVV0clhLTUtFY2pQSnI0Y2ZndDh2S09aRnRXLXNNVzU1Q18xTlcyN2dMX3dENVV2ZUpFWThuUUw2MXJRcU1NSWhsekJMQU1Zc2toeU4zZkZYR3RLaU5UVWhJYTdmR3oxdnFnZEJLZUhCY1BRYUFLUjFXcGhETXFSN0FjMFN1X0o1OVZMeEZTckpOdE9YVk5BUlNQUVhEblQ5T0ptbXVSekVvME92UXliWUlmbXBJS2ZCY2NLV1F3?oc=5",
-      "source": "The Motley Fool",
-      "publishedAt": "2026-12-11T18:00:01.000Z",
-      "region": "US",
-      "category": "central_bank",
-      "relevanceScore": 41,
-      "relevanceLevel": "medium",
-      "reason": "Central-bank / rates development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "The Motley Fool"
-      ]
-    },
-    {
       "id": "news-j2dsp6",
       "title": "S&P 500's worst start to December since 1980 as AI, Fed fears spark global risk selloff - CEO Economy",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcUI2RE9vZHlTV2U1dE10Z0NTZV9FNFZQR3hrS1FlX1E0dWVnUmhvUVI2RVNxdFBHM1VNRjlEanNTWW1KbTRrVWdBLTh1aVBSdG1mUF9GSWtzVnFaRjV4TXZiMGl3MGw0WTJ5MDduUEtWYlR3MXVQck1SWmVwWmpoVkJpdU92MXF4dzBRNHlHQWNqVWtvSEhiMEh0RkxueHloNUFZ?oc=5",
@@ -2631,6 +2285,24 @@
       "official": false,
       "corroboratingSources": [
         "Moomoo"
+      ]
+    },
+    {
+      "id": "news-uicqug",
+      "title": "US Stock Market Today: S&P 500 Futures Slip As Traders Brace For Fed Hike - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYm52RlJ0WWZIT3dBbHI3NTBHbHhzam5SMFhWT3dtTE9JY0h3WWRPclk0ZTEySjNFbXNlUUlEWkI0ZFJKTkQ1emJsVmt4M3lrVnNxX29oWDdHUWY2UW1VM2ZmcnVCUElZVnYzSmk5ejVZTVRTZUN6X08zZTA5SUxPM2dCUGVYaHJsRjdHVnd1dzJsUQ?oc=5",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-09T08:00:00.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 41,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Yahoo Finance"
       ]
     },
     {
@@ -2742,24 +2414,6 @@
       ]
     },
     {
-      "id": "news-1v30ei8",
-      "title": "S&P 500, Nasdaq edge higher as hyperscalers lead recovery ahead of Fed meeting - Kitco",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVEp3ZTJ3OWQ1N0h4V0FTcVpUMjlZaFFoQ1ZVTzZMU1ZqZHd3cUU1dDlWWmwtSDEzdWV6WHVPbVpRbkxlWXRZM0tmSzhJMTltek5ia2hnQzFVWmxlbXZVTElSTnRpb3hDQTltVmprRDBXQlE0dHE3M2daNDcxN25qdmpCY3E4Sm5SakRTY3VQZkU4NGp3LWVlTFgyaDVVNjBqalh0TG80N3dIQ1RzQ3pPRm5OVkdBYXR0Mk5WdWZR?oc=5",
-      "source": "Kitco",
-      "publishedAt": "2026-12-08T08:00:00.000Z",
-      "region": "US",
-      "category": "central_bank",
-      "relevanceScore": 41,
-      "relevanceLevel": "medium",
-      "reason": "Central-bank / rates development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Kitco"
-      ]
-    },
-    {
       "id": "news-yewls4",
       "title": "Billionaire Investor Bill Ackman Just Called Dove on Fed Chair Kevin Warsh. Here's What This Could Mean for the S&P 500 as This Year Comes to a Close. - The Motley Fool",
       "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQUTd4RXl0Wms1Z19LRkpBT2lqNTFoNU9vX1IxeTBNUjZtZGR4T0ItNGI4Vkcwc3BDUHBWWUd3OHhGTDhtTFFTVktITGg3QVlQNE5IaXQ2aFlxZ2Mtck83Q1VlWWdjX2F6Y3JsdnoySEl4R0pDaVdGTWhUQ1ZsYjRSTXV1WnBVZk9PQ19QQzNjOEhvY09QUFJicVNyajltN3JPT1gzSVhySG1aVGpxOEh5UkVwNGd3cy00ZlpJNDE3UWt4QXJRal9hUG5PSWFmNnRPQTVuRnlZSjhVQ3hiQWlqZ3JDV2lvOVdrYzRmUklMSExRdGVMYVVYWlNhX0k5ZFV5UW9Yd2VPZExISWVBYU1JcWc1bUV6OUU4eWRQR2xJaDk?oc=5",
@@ -2775,6 +2429,24 @@
       "official": false,
       "corroboratingSources": [
         "The Motley Fool"
+      ]
+    },
+    {
+      "id": "news-1v30ei8",
+      "title": "S&P 500, Nasdaq edge higher as hyperscalers lead recovery ahead of Fed meeting - Kitco",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVEp3ZTJ3OWQ1N0h4V0FTcVpUMjlZaFFoQ1ZVTzZMU1ZqZHd3cUU1dDlWWmwtSDEzdWV6WHVPbVpRbkxlWXRZM0tmSzhJMTltek5ia2hnQzFVWmxlbXZVTElSTnRpb3hDQTltVmprRDBXQlE0dHE3M2daNDcxN25qdmpCY3E4Sm5SakRTY3VQZkU4NGp3LWVlTFgyaDVVNjBqalh0TG80N3dIQ1RzQ3pPRm5OVkdBYXR0Mk5WdWZR?oc=5",
+      "source": "Kitco",
+      "publishedAt": "2026-12-08T08:00:00.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 41,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Kitco"
       ]
     },
     {
@@ -2886,24 +2558,6 @@
       ]
     },
     {
-      "id": "news-yhob01",
-      "title": "India VIX Falls 2.49% to 15.75 Despite Stock Market Decline Ahead of RBI Monetary Policy Meeting - Kotak Neo",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdVVKM2xGNmJhczVaTDlLN2ZZWE9uVlVldWhMRUlhYnFiUmR5am9ZLXpZbURxbXZiazZuQ3lSNUk0OGFkVDltRVlhWGhQVUlXZ2lNazJhcWFIR2I0a3puWXhreUExcHQzZGFWS0NvRWZfa0ZXTjZBMTk5eVhIbVZfVkhsMElBd1FGb1VfYlprWnhCNFJreEwtb0NTcXBoYmVvOGxyMFpmYjhSdjZGSms0RGQ4Ykt4SENGam9tY0pONTJNZw?oc=5",
-      "source": "Kotak Neo",
-      "publishedAt": "2026-12-01T08:00:00.000Z",
-      "region": "IN",
-      "category": "central_bank",
-      "relevanceScore": 41,
-      "relevanceLevel": "medium",
-      "reason": "Central-bank / rates development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Kotak Neo"
-      ]
-    },
-    {
       "id": "news-lhown3",
       "title": "Stocks are caught in a ‘Fed put’ trap. Why the S&P 500’s rally may stall at 7,500. - MarketWatch",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUUNzc0RtNkg3N2JHbl9heTZDUmQ3NkxWbWtVRzFzQVV4VEJhSmR5UlNsWHJfMlVobDBpVUVGM3JIcjZGa2dJMlM3M3lwcWVuVnd6dk4wNFM2a0RfdGcxLWZsUmFuaVhuZGZmelF6UWw1RkNOX0R2azY4VW9jdGk0TDFsckw4YlZGZmdpSTl5ZFBfZEN1QWs1dnZGME9vM1FaSkFzXzM3a2ZRMmxiMk01ay1WRjBhNFV5NEYxYg?oc=5",
@@ -2937,24 +2591,6 @@
       "official": false,
       "corroboratingSources": [
         "Moomoo"
-      ]
-    },
-    {
-      "id": "news-qs5swj",
-      "title": "Watch RBI’s Rate Decision Key Test for Indian Stock Market and Rupee - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYkVBQUpIZGNGVW9TWUdUQS1KZDJ6ZDlYeTAza2FOOHpXaWxOOWxyQkkzZFdoN2tWbUpySnZCYUxHUkd6UDQ4OW1SWU43MWRQdXNsN2kzQldUaFlZbmRRNmpRWHR6MXlSbVlEQ1YwR0N3dEpkNTU3QmRaTjdtYXFNSldiYTRMd3NjQWtncVdMZTBDbFI4SFdSbkUwNm9vdEM2VDBkR3JvTl83bUNrdXVlVw?oc=5",
-      "source": "Bloomberg.com",
-      "publishedAt": "2026-11-30T08:00:00.000Z",
-      "region": "IN",
-      "category": "central_bank",
-      "relevanceScore": 41,
-      "relevanceLevel": "medium",
-      "reason": "Central-bank / rates development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Bloomberg.com"
       ]
     },
     {
@@ -3084,11 +2720,11 @@
       ]
     },
     {
-      "id": "news-1a5ypm6",
-      "title": "How the Bank of England Decision Signals Its Path Beyond One Hike - StoneX",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMjdnbFFQbUdRNWR4Y2xJYzRfQkdOMjN4b2IyWkpkSl9MaWhFQ2Z4SmRsa01xTDF6ZnRQbTh4dUlTSTRKQ1R4eWZPRnJjVzhSNWxuS0psOWFCaTRnMmIweEFFUExrQmt1Y0dNbVZ4bUs5Rmd4VXNVR3ZpUUJPbzZwTF9QaFlxNFcybkhXaWxHQmNmSVNOOVVxbXpTWGNLUW8yWUxB?oc=5",
-      "source": "StoneX",
-      "publishedAt": "2026-11-03T21:42:57.000Z",
+      "id": "news-137t59r",
+      "title": "How the Bank of England Decision Signals Its Path Beyond One Hike - www.stonex.com",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU1NiS3VrbXJtOFdHeksxQjYyUHNNbVVGYkdVWXJPSk9jU09nQ3BQVVFLMHQwcTZIeDFleUVHTUVxZV9wNXZMTGlkUXNIS09DVFdxZVlRZENZRDhlYXF5eFpkRTZGSzBNZmlvazg2WXYxZUs4UFprcDhTd2RpNG5Bd3Z0Rk9iNVNXOG96aGt1elJVQ19ZdUVVQngzVHRRRk9IYXR1d2lFNA?oc=5",
+      "source": "www.stonex.com",
+      "publishedAt": "2026-11-03T18:11:22.000Z",
       "region": "GLOBAL",
       "category": "central_bank",
       "relevanceScore": 41,
@@ -3098,7 +2734,7 @@
       "corroboration": 1,
       "official": false,
       "corroboratingSources": [
-        "StoneX"
+        "www.stonex.com"
       ]
     },
     {
@@ -3210,47 +2846,29 @@
       ]
     },
     {
-      "id": "news-1maxgxd",
-      "title": "US and UK banks enjoy $2.2tn boost from watered-down capital rules - Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMDQ4Ynp3NGpoZkEtN1pkcUhqcllVUTBiblFydUFPRlFSbGdKV05pQjVXU2tSOE1Ka2FVOEdTcWl1WHNQeFdvZFRyd1pFbXM4S2tuVjdlcGFKN2RUb2VjcVBLcFNVbWcxZ05sY2w2OEt4QUxYZG5La3I0QUwwWXplTmk3TEs?oc=5",
-      "source": "Financial Times",
-      "publishedAt": "2026-12-17T05:00:16.000Z",
+      "id": "news-pducxj",
+      "title": "UK inflation disappoints; US retail sales slow and crude oil inventories decline - Equiti Global",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVU1wOGl5RnFSTlkzVHZteFB6UDZaRXhHeGFFTnNSZHFlN3Z0TjV2Z0NMd253cUQ0R3lBY1pDaDJOcVRpbmpXOWhPNVQwR2E5cUhvbmJ1N1hQZDNCT3RhZGlfR0FqNDBmTW1raVluU3kwLTEtWXN2cHNMOHdxSzBzejFzX0p1SzZQVkMtYkJ4Ujh6NHNfRy0tTEpCaGl6UVJfaTVRNTlzaUwyYVBNZVZFbm1qVGNGeDF1a3AwaENpU3dtMTNJ?oc=5",
+      "source": "Equiti Global",
+      "publishedAt": "2026-12-17T09:54:29.000Z",
       "region": "GLOBAL",
-      "category": "other_market_moving",
+      "category": "inflation_macro",
       "relevanceScore": 40,
       "relevanceLevel": "medium",
-      "reason": "Broader market-moving development",
+      "reason": "Inflation / macro data",
       "matchedStocks": [],
       "corroboration": 1,
       "official": false,
       "corroboratingSources": [
-        "Financial Times"
+        "Equiti Global"
       ]
     },
     {
-      "id": "news-w3o4p8",
-      "title": "Stock Market Today: Gift Nifty, India-EU Trade Deal To Gold Rates; Five Key Factors That May Drive Sensex, Nifty 50 On December 17 - NDTV Profit",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeElFcjJCa2x4TTlzTG1GOXZPcjBlQXRYVElvb1Zpdko0aGZQUTloTXJzLUhjMERRYk9kSE9KV3FIQVFYRVd6dTE1bU85UjhmRFZtRkI3X2p0MFNlVEs2QnQzTlcyOXF0UDZqYWxCcmRIdHo2ME5uOW10SE1sMERqMTJKcHFXb3Z6N19CV25ZRXkyOEVaN2otTk9fMDNDU3lDNmZ1S2FOdHMtLWVBZXJEd0pjTHVhUGJHLS1IelB1MHBzenpkcmVWb002aHE4ekRxWUkxOUlvdU9fVTd3ZmV6dEc0MGpFVElJSzVDbW1WZGVZOV80VHpzZEU4UlVOQdIBhgJBVV95cUxQaWNreE12R0E1U0xkYmM1dHE3SmRheXI2T1YydzNwbVNlenVWTE5TcnRUYTJYT3NDeGFyVF9XSjJFM3E0Q0UxMk1JZXdIZEM1XzAzell6MGlWOUZDX3p2ekRqWVI5UnBDdzM5Y0pManE2LVdHUTM1SlJRVHViaDRWRmltT3dnYkFkX0tUY2FUeEFZUGFrMVZITnRKSndFY0ZfVlVWOTVzM1RuZHFxeElMX0YwVE5WWmh5SjFIcjY1NHVfc3FteEUyRHdmWnpydGlhMzRqNzJ4SzM1dU51WTdtS2xsTXRmUVdBbExpQWxYcHN3TDVhUDRQTWNXdk1GeERUMkoySjRR?oc=5",
-      "source": "NDTV Profit",
-      "publishedAt": "2026-12-17T01:48:05.000Z",
-      "region": "IN",
-      "category": "earnings_guidance",
-      "relevanceScore": 40,
-      "relevanceLevel": "medium",
-      "reason": "Earnings / guidance update",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "NDTV Profit"
-      ]
-    },
-    {
-      "id": "news-1nvne34",
-      "title": "JPMorgan Sees $140 Billion in Year-End Stock Buying as S&P 500 Awaits Pension Flows - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBENDNHcURZdW1lZDFZblBYcUcwU3Y3MU9PWm92T29yQjNZLWJWUXc2emVNcjdlUFl6NXljVGJmS1Jsck5qcGdUV09jSktBM1JZeV8xaFZOTTMxeExUc296dWtILXdfbngyVkYxU2hwcEx3SkExLVE?oc=5",
-      "source": "BigGo Finance",
-      "publishedAt": "2026-12-18T01:25:00.000Z",
+      "id": "news-8od71",
+      "title": "E-mini S&P 500 Futures - CME Group",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xWEJSUmxNNlg4ZmpIdzM0eUZFVzNWbDJHOU5RQkU4cnR0VkI4TkFZaWZUMGU4a3hDNXJnZ2pMTUpSWHB2RHJSLTNyR25sVzJnLUJVX1V6cTF3aFQzWmJvX3lXcXljZWNvV3NLdA?oc=5",
+      "source": "CME Group",
+      "publishedAt": "2026-12-18T06:04:00.000Z",
       "region": "US",
       "category": "other_market_moving",
       "relevanceScore": 39,
@@ -3260,16 +2878,16 @@
       "corroboration": 1,
       "official": false,
       "corroboratingSources": [
-        "BigGo Finance"
+        "CME Group"
       ]
     },
     {
-      "id": "news-xqga6z",
-      "title": "Stock market outlook today, 18 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNTnBwZ0NHd29HajN2Z0ZiNEh2cVBpQWRvVUNaMjBzSHdWSjg5RDlWbXhzaTc0amZYYTVObEl3SHlodnJGbWdESUViWlYyWkFWQmFQVDdpaF9pN05ZTFUxMUkyOGVEOWNuRDNERGNHN0Z5X3JKb2x6NHVERFhTRF9uNzhTSWdhR05BYmp3Yzh3Wm5KVllKdF9Kek9yV1dtNFVoQU84THQzMVd4TF9JU09SWU9HNTg2ZEJnSjMzWTI0enpmMTBKb1JKUlEzLW5FZlBPR0s4MjZKNXJlYmVBbWZTVVFvb2RHMlQ1cG8wUHRTaVVVUFJqZXNQakNqVUtwNGxOSWFrWGVnckJkd9IBjwJBVV95cUxNNlFOQlBwQ2hLSVFVT05wRXFWZm9QMlRRU1IxQi1ES3piTUpydWRGYmxJSEctRlRBOVVNM2ZUT3h1SV93UW9WbngwMzM2MzhiS21Waktna1FLQmRDM25OWUhGUXlkMUNNNTBSaHRfQ0xsMjhtamFSUEdXaGFKX1R1cTFfM1VhXzRSZWpoRGIwcFBRZ1RLV0pyTUg0MjV5MGg2RlVKbng1RUphNVZDZGhHQ3F0eEJrcXJxWjFLZ0dGTkhNTHNlN2ZlZ3czczB3d215R1hQRUEwRmRBNDlDOEoyal96RVk3Qm1sM2JqS28yUk9KUzVRMDhCZ1JoS1pEcUtpZWpzN3FldEZhVTAyRkZR?oc=5",
-      "source": "Livemint",
-      "publishedAt": "2026-12-18T01:06:21.000Z",
-      "region": "IN",
+      "id": "news-3r2qtw",
+      "title": "Short-Term Treasuries Advance as S&P 500 Slide Spurs Haven Bids - Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcHUycTdlenNydmVzcG9IMGVHMkFYMTA4VVVMOFkyd1VReE9SeTRWTFN3c3BzSzhDcXc3Sm03Szh1TDlfeEswdW9Jdzh2WUlGRHRCSGVjdlp4d2o1MDZEVUZUdWprRGY2M3VrTXlHQURqQnVEbTBaMUhvUUxCTzJaY1VvdzlmSkNnNzJuUlNqLWluRjJzNFRONnlpOEU5Rm5YQTk2bFZKR3VldUFEMUFmZ3ZBUlA?oc=5",
+      "source": "Bloomberg",
+      "publishedAt": "2026-12-15T19:31:05.000Z",
+      "region": "US",
       "category": "other_market_moving",
       "relevanceScore": 39,
       "relevanceLevel": "low",
@@ -3278,7 +2896,7 @@
       "corroboration": 1,
       "official": false,
       "corroboratingSources": [
-        "Livemint"
+        "Bloomberg"
       ]
     },
     {
@@ -3318,167 +2936,21 @@
       ]
     },
     {
-      "id": "news-1yybifx",
-      "title": "India's Nifty 50 turns positive for 2026 after best month in over six years - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNzE1eXRnR1JUWkdFTHlYbnFXR05WWFdmNkJVZEItMVRBR05NOVRjbVJqUHlCMlExeDRTTndMdVFVV3dZN3NZQ0thOWo0WXFBWVgxRm5kRUY0NC1zWHVUUkVGeXBFVXBIbWVaRHJXV3ZmSkJ4YVRNTkVoTkdwV2w3SGNRbkd4R1J0NTJaYUt1NEphSzVXd0xNMElHMWNYYi0xM1ZDdk1DWWtlUEw0ZW9oMA?oc=5",
-      "source": "Reuters",
-      "publishedAt": "2026-11-30T08:00:00.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 39,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Reuters"
-      ]
-    },
-    {
-      "id": "news-1q9xfru",
-      "title": "S&P 500, Nasdaq end lower as Nvidia uncertainty weighs on tech shares - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPa0xIRkJ1T2xEOU9abUNDYi1vTlpmRWJzd0MyQkFqa2NSb1BkMEdUNDROMmVmaXo3bDVRdThuRDFRaWZySXAyRjN5d1NDNjhCclFJUDVxdG9CQ1dyWWpDbUEwVHVRaHpNWUg5SjdreUtMeHNHXy1feGNBVkFLN3Z4cGNTcGtyYXg2bXFHdlpZQWtneFJDSWVreFROZ09oamc?oc=5",
-      "source": "Reuters",
-      "publishedAt": "2026-11-13T08:00:00.000Z",
-      "region": "US",
-      "category": "other_market_moving",
-      "relevanceScore": 39,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Reuters"
-      ]
-    },
-    {
-      "id": "news-thz0er",
-      "title": "Indian Oil board to mull interim dividend on December 23; shares decline 14% year-to-date - Upstox",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOY1U0Y0xZYm5xSkFnUHZBSUtPUEg0THJlcG82MENrY3pQeUN2bFQ5Wm9zNVFyY3ZBamFRVlZhVjdta3Z2NTdYdVVMSzJ4WFRmNnlydHRzeEg3ZlpiOHlTRGdYYU1XUWpIUWpod0U0cDlaSlBzSXRIcXd1WG5MYXVHdDY0SmIwbGFBdnpEX1pxVzdCYkNfRjVIdE1KRnhnTFhJclJhNmI0MW5IS0lUUzlXWHByNkxQQTAxVVljQ1poZnVUM192c1FSTlY4QjhCXzJKUE1QLU9OZWlvV1ZmeTA4?oc=5",
-      "source": "Upstox",
-      "publishedAt": "2026-12-17T07:35:21.000Z",
-      "region": "IN",
-      "category": "corporate_actions",
-      "relevanceScore": 38,
-      "relevanceLevel": "low",
-      "reason": "Corporate action / M&A development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Upstox"
-      ]
-    },
-    {
-      "id": "news-12m5es3",
-      "title": "Top stocks to buy today: Stock market recommendations for December 18, 2026; check list - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPVjlRMHlhbzJfb1VaWUxhd3I3Mm4tTGNJaU9DNGg2Z1hIRzZRZHpMWm4zQkQ4M0NycXRGS0Y0RTlmZGZRdGp0ZzRtMHh1UVcxYUQ3QlpRZDFMdm5DZ093UnhHX0U5OVhXVEZZMW9DSWhtRkhhNjJHLTl0dlBKUnJCX2k2Z1J4LU5ZUWs5U3NWZjY0SnZKdGkwWnRKa0tXNTZrQ04yQW5pYTNRUGJJNmNISUZpQzludXFhUnY4azVncFBCcFB1OEJuX2k1dEduRVlaTUViQkJ1bzRuRk9RZXM5RVNxR1VGZUV5UUFKYkh0YzZIOFh0dTFxMV95dDAzMlRCcjhSZ2labVEtSURtT3BUdmV1UnQybHI3NmM5VnZ4cWdvVElJWEd5cGI0QkdZaUJMSHpUTmVaUUtqZ9IBvwJBVV95cUxPUUVxcmNVQ2V0dkgwZ3RFTHdIMGZ2LWhxU2RzOEk4VVlzTm83SmVsUHQ3RlkyelE5cG1RS1hiQlRxbTEyYUlPXzdWRHRKS1pnOHljUDJKYTNIUHhuN1ZhNm5wbndiRFVZVkllZVI3OXRBNWJyLUUxcGtFRDZ1cHJPbHVpS01UMU1zTXRnSjlLN3VBWW1nczFhM0lkVnBvTXNpeTNCbE5IR1YzSlJ6c2dpdWxDc2JqeVFlblRNemRBdV80VHhCOGh6NC1pV3UxUVNELWlpV3QzcDVRMzEtMEVvaDd0Q2RVNnBEUGlNMlNXTDZqZEREb3RvZlNoYzZka3Y3SGFpdjBkZDdTaFZGME1NVHd3bHd2WnhMc1JNX3lCdHRjdXhvYnI1ZjdveWpCaGRLV3V1MEo3c2h4NEVDeXVn?oc=5",
-      "source": "The Times of India",
-      "publishedAt": "2026-12-18T03:12:00.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
+      "id": "news-1vfx8j7",
+      "title": "Global markets advance amid sustained AI, tech optimism amid central bank rate hikes - Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOE1iTzdMLXJORkNXY3NfenFJaUhVYVREanNTOWVZR01iVlNPTFhWOGxRZWtHNUR1cFVuUTl3MG1MZGowQ2ZNTVIyNmJvSUsyNk01QnhKVzA5TlgyR3ZzNEJCTnd0MlJEVmFzeHJfcDl1eHY5ZDlLNDJ4LWF0U3I2YUs1Q0hYckR6U0ZmdFRILXpQWm9WTlM5UG5pSG9lbkp5Q1R2R3Y5U3ZydlJrenVMNVpHcGdZaWRlNXRpbg?oc=5",
+      "source": "Anadolu Ajansı",
+      "publishedAt": "2026-12-18T09:36:25.000Z",
+      "region": "GLOBAL",
+      "category": "banking_credit",
       "relevanceScore": 37,
       "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
+      "reason": "Banking / credit development",
       "matchedStocks": [],
       "corroboration": 1,
       "official": false,
       "corroboratingSources": [
-        "The Times of India"
-      ]
-    },
-    {
-      "id": "news-e3jtf2",
-      "title": "Zee Business. . STOCK OF THE DAY Buy BSE Futures: SL 3925 Tgt 4025, 4075, 4150 Changes in transaction charges is big positive BSE has shown competitive strength against NSE in F&O segment #StockOfTheDay #BSE #BSEShare #TransactionCharges #AnilSinghvi - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPNmdjMDVlc0FIV3BSVHFmWG4yZjJaNXpHMjZRWEpveEhXQlNQbEg3UU01dGtJamthRW1lQUh6V2M5d0hveE01b01Jd3lLdllpVjIyVmpOUS12R2hrNml4d0hqUzQzTFA4cDNlRGxyX0lFRktDTlJjYktlZUJZbHFUS0hGQUQwQnAyaU5qWHZWSXc2emNlMU1GQzVJeWUyMC1fUVozb1BsNFJ1V2pQQ1dOOGNsczJncnJDX00wVjQ2REhSMjRMVklnNDFRbE1nOWtSellPNk5NVDI2aGJLOEZOQktB?oc=5",
-      "source": "Facebook",
-      "publishedAt": "2026-12-18T03:09:43.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 37,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [
-        "BSE"
-      ],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Facebook"
-      ]
-    },
-    {
-      "id": "news-1l5tket",
-      "title": "India ships $8 bn to $293 bn EU market: Jefferies lists key textile stocks to benefit from FTA - The Financial Express",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNckxUU3lBSDMwc2c4dTVPamRyOTZxamJBc01MMXdoakp2SmNaMDFLWE11a0k0WUVXTExiTDA4ZUZuRlc5eU5jd2s3bWY0R1N4NGh1YUUxR2RaNFRiNWVGR2dtSjhkd0NybmxndkQ5X1cwcHUxbUdlakhzcHFqWjkzYWtkTHhJS0pDOFAzX0Nud3VvRkoyVjZ0Wk1SVTAyOEhuQ2F1b20tNHpCcmpBMVhOa1BSN0dxYVFneXpDTnRkR3V5QTRoTTdsU3ZYeTkxMERJT3g0WFFia9IB3gFBVV95cUxPUlZ4UjFwY3phNHNHcW5salhHODJrTGVWTmpHMDVXOG5TcHp0WE5pQTNadDBDX0kxMlVIVWRqOVJveF9qRG5QLVJBOXhLZ2VsZ0hmeTV5dUFleTVNYm9SU2ZDUEdLSEpPUWVhZnFnd1hUYmtyNkRRQ3AtWFItQmZvZkZPU29QNkdISE5nSUFTSlZxWDN2RzAtZk5fZ3EtdEg3aXFTTzZRVm81bFJyZjdaYzRmTmtlZnRtNHZNamtjU0pLdUxBZzBvQjhZOG5ySmNFMWx0T2VGV1ExMk90a2c?oc=5",
-      "source": "The Financial Express",
-      "publishedAt": "2026-12-18T03:04:55.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 37,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "The Financial Express"
-      ]
-    },
-    {
-      "id": "news-13gkxfk",
-      "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE10ODMzMTZmS29hTlk4ZXV0ZWQzSFhSVmxBSHFfM0FJUmliZ3ItMVRwa2VSTFZUZGJ1cUhXbWs4YWpRZUtXbTRlaUw5Tm5zSkx3MGpkRnlfNmNGZHRmY1BkS05fMkZuRHZtbHZacmptTGNsQdIBd0FVX3lxTE9TdUh4dzlPNmRRZHZ3WlIycmpILXlSN0VyQy1wSFBSUjB1VVN2TFhseEE1emhXN2lDcHltXzQyOHZ4OEE3ZGdhbnlLMWg2aEU1dTBINTczZnNYWTR3TzRqbklCRFIwejJLb0dvdW5maGFGMkwzLUpz?oc=5",
-      "source": "CNBC",
-      "publishedAt": "2026-12-17T08:42:43.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 37,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "CNBC"
-      ]
-    },
-    {
-      "id": "news-1tqx3kb",
-      "title": "Indian markets open lower as rising dollar, US rate hike concerns weigh on sentiment - ANI News",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTEhqN1dBNEVsZ0cycThDUGFrMUNoTkl5eVhwLVRnamJoaDhKbldycThQSzFQaWRDQ0JFcm9mSG9ZZzhod2dpVG9wLU04a05TbnMwcnB5ZXAzaVV6c3dVbUdJLVVacW5zN1I2eFpxUHBXdGVnOGpBMEUxd21oazAzRjF6TTFMT3FTQ0x0OFd6enZodlNyWGlSLUhlZ1FZajRnaGxra2Uya2NOSU1paTUtZ2ZIbHc2SmlKUE1MZy1hLWh5U3Q0MElrUlJNZU9WaFpP?oc=5",
-      "source": "ANI News",
-      "publishedAt": "2026-12-17T04:10:00.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 37,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "ANI News"
-      ]
-    },
-    {
-      "id": "news-uepev7",
-      "title": "Pre-Market 16 December 2026: GIFT Nifty Points to Weak Start; India-EU FTA, Crude Oil and Global Cues Remain in Focus - Kotak Neo",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOUW5aTzZ0cHJJdkZMQkFvdzcyT1JzdERkVnZvWFBHaWVKNW5fT2dUOXhBa2Jwa3BCLXNGVmRVV1AtOU1UN2xjWi0wRWtYUUtHZE5nak53dVYtT0RXbTZKUGZXbExNV21QSUl3dnV4eHMzdWdoQld0WkVKQldFX3c3bGxfZC1Ha1JFR01pUXo4YlV0TmFpOXVjUzRPV3FnNXZFb01NZ2R6eGN2UFl6dTY1YUcyaEZhYmQ0cXR1WWZhQ011MFp6RVZlNUc0dHRuRHRqX1FQamdVZktCTllDTjg4QTNYTUkwX2JJMEpueXF3?oc=5",
-      "source": "Kotak Neo",
-      "publishedAt": "2026-12-16T02:45:42.000Z",
-      "region": "IN",
-      "category": "oil_commodities",
-      "relevanceScore": 36,
-      "relevanceLevel": "low",
-      "reason": "Oil / commodities development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Kotak Neo"
+        "Anadolu Ajansı"
       ]
     },
     {
@@ -3500,65 +2972,11 @@
       ]
     },
     {
-      "id": "news-pky8gd",
-      "title": "US PPI Inflation Data Today: Check Release Time in India and What It Means for Gold, Dollar and Stock Markets - Kotak Neo",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZFB6TFFNczNsUTJ6blVhZUhSNzJoaEpvOFZsVndadmFIRGxncllEMG1ZWmdhV1FLSXgtR1hqMVA3NDVYbG1aYVJFSXhaQ1JGSndTNDJqcGV5TUJFR3M1T3dnUHRTR0NucS1tUmQyOFdHU0h5QVQ0Y1plUjI1cUQzVGowdzZlV3Mzang0TjNnRE1WR3NZcWMtMFowZGlzNk9uc3pNTUpXazRlWno3Y28tMzZTcHp4NzdrRDE1eFVESU5Ic1pDZnA3MWJUMEF6alFhS185NGRvNVV2ZjI0UDlEZnV5LU4yTlE?oc=5",
-      "source": "Kotak Neo",
-      "publishedAt": "2026-12-15T10:51:08.000Z",
-      "region": "IN",
-      "category": "inflation_macro",
-      "relevanceScore": 36,
-      "relevanceLevel": "low",
-      "reason": "Inflation / macro data",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Kotak Neo"
-      ]
-    },
-    {
-      "id": "news-bcqj4",
-      "title": "Stock Market Today: Gift Nifty, India-US Trade Deal To CPI Inflation; Five Key Factors That May Drive Sensex, Nifty 50 On Dec 15 - NDTV Profit",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQRm9IQUxaamU3b0pGODhnTmFxMkhGSUdMcXFJY21wSjFFU2JIblZ3UUR3YTlTdC03VzN1dzVMMkNzN0hNVVdKbmt6aThWN2k0T0g5TEs0V1VXbWZLUk51bXc3Rmtxa0FfTGFMcU8tcUxKNDRhdjZmb0xSbW9HNVhDZExCaXV5dUJjaEoyZFkxMDVsckpIYkYtTFdVbkJyRGkzR2hHMm9FbEtNSTMxNUEzSVlqQ2tnS0ZnZzFGb1FPcEh5WXd2X1JURkNrMVNuSWhUemZpZ0ljSWR2NktjZ3JiREhnbG51blloQTJpVkNMRzFJVF95U3pueXUxcUZjakRLelNz0gGLAkFVX3lxTE5iaU9ldjNXbHdxWWdZOGlJcWUwbU9WVjhETGRsSjdWdnlkb1VsZU5IVVZpbFk0eGNrX0RfUjVZVEUwMDJvLTVReFVqYmJzcjVLYk9xbWJIclotUndpQzBjeDBsYlNhTlFGVlhnVzFaU3Rib2xEVW5tWDZTZExPYWs4ZndhLUdjc296d0FGLUV4SERSc2JUNHZZOENpXzlud1dIcDNDOHljVEYyV3V6YTNabjktUThBS0M5NGJpUjZ0U1h4WmhaT2NBZklmeHkwTXFiMFpGLW9rbWZ4Z012eFRsajZBOVdyU1BaV1h1WDk0ajBGaWdqVURXRjcyZE9KV1dSX2NESmZjWWZNaw?oc=5",
-      "source": "NDTV Profit",
-      "publishedAt": "2026-12-15T01:25:53.000Z",
-      "region": "IN",
-      "category": "inflation_macro",
-      "relevanceScore": 36,
-      "relevanceLevel": "low",
-      "reason": "Inflation / macro data",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "NDTV Profit"
-      ]
-    },
-    {
-      "id": "news-k3qzjx",
-      "title": "Stock Market Today: Gift Nifty, India-Canada Trade Deal To Oil Prices; Five Key Factors That May Drive Sensex, Nifty 50 On Dec 14 - NDTV Profit",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNTHBhY2hOTXV1WG9jbDBkX0UtVlhqN2JCUHczQlIxaG8wUnh2N0ZZQXJhUlVxNE1sVmoxOVotaGZJbGJvNmxGVWZSNkxyMGpIOHNFdWxuUUlURWZic0loNVFJa3Q3eWRkZWFpNlE0aXRFVC1CUTN3VmFMajgxZlU4RmdlZE1KZjhGZG9WXzNhTG1qUjhtNlZ5YmFsLW5WV2hzeGFxVmdzQlBUcTMwbnllLUctSk1LbjJBbDVZNXRId1pacVZSeXZ4d0ZuZC1XWVh1SkVVYTZJMkZ3NWllZElpbFhpRGJXcGVaeDI5cHNlQlBhenBfNnBHZUpzQ2pCcUpBUW1jSdIBjAJBVV95cUxOemVyaEYyclJaRjViaTQ5UUNVRFJQRU84XzJWSjY4bDBvakRYNkNDYVc5VkEwVWJsRVg0TDUtQjFXeGN3Q3hfWE9OQ3J2Uk42SGlWdUd2YTZNdEV1dWVjYVJBeWI4UjdZODJKSS1SRmx4WDhpSWJiU2FxRnVnZ2h0a0s1UzBGZEFUY1BYa1ZYV2NxaldCMzdqNHZ0RDJOc2cxSWRodU1aSWpjMVdwNlVkMEJtczVPQWxDX245OHRJZ0sxaXJOSldJRm5mWl83MlAyQk9HUS0zZS1DcVJNQzIzT1hUc3Z6WXpwdDZ5Mk9Zanp6N2owWmtXOHRiWXN1aHdDTjNmYndYMGc1c3RD?oc=5",
-      "source": "NDTV Profit",
-      "publishedAt": "2026-12-14T01:28:57.000Z",
-      "region": "IN",
-      "category": "earnings_guidance",
-      "relevanceScore": 36,
-      "relevanceLevel": "low",
-      "reason": "Earnings / guidance update",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "NDTV Profit"
-      ]
-    },
-    {
-      "id": "news-be7u4j",
-      "title": "THE CLOSING BELL: The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - WPTF",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBrdC1lTTFfVk43bjAwQ0kzZDB1dTZLdFIxbXZQaUUtOUZfV3JFSDBZSFBPNThhdmhZNS1XZmFxM3FVanlhSG1jTjNhX1Y4Z28?oc=5",
-      "source": "WPTF",
-      "publishedAt": "2026-12-10T22:11:58.000Z",
+      "id": "news-4wel4n",
+      "title": "The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - Boston Herald",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1fRTA4dmtWdHRxT0gyV2FZUWs2RERJbWlmZTBGbG8wMDYyMzBxY05NanRVeHNHLXZCbmd4UjBDbWsybTN3QnVjdGVoM21PWmVZcjFGQnlvUU1qMFdRM3djdTBWZjEwS1RPdGxpZzdXN1VfZ0k?oc=5",
+      "source": "Boston Herald",
+      "publishedAt": "2026-12-10T22:02:57.000Z",
       "region": "US",
       "category": "inflation_macro",
       "relevanceScore": 36,
@@ -3568,25 +2986,7 @@
       "corroboration": 1,
       "official": false,
       "corroboratingSources": [
-        "WPTF"
-      ]
-    },
-    {
-      "id": "news-1j0h1vo",
-      "title": "The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - AP News",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYktIUm56NkhtckVsbk5fRUZqSHo1d1dXMjZ0dUxSdDMzNkJZNGdqU2xYRjV0dlRWMW5OVS1CcjVwT2E1Z0hyWkdyOHRTNVJQWUJkdGw4WTI5ZFhZbzQ1dDVqU19lazgwSjl6VmljbEFrN0tJUW0zeUtKdDB6aG5lelFoSFNvb0tZWUtQS2szOHZYZw?oc=5",
-      "source": "AP News",
-      "publishedAt": "2026-12-10T21:25:00.000Z",
-      "region": "US",
-      "category": "inflation_macro",
-      "relevanceScore": 36,
-      "relevanceLevel": "low",
-      "reason": "Inflation / macro data",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "AP News"
+        "Boston Herald"
       ]
     },
     {
@@ -3608,6 +3008,42 @@
       ]
     },
     {
+      "id": "news-e14l5i",
+      "title": "The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - AP News",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYktIUm56NkhtckVsbk5fRUZqSHo1d1dXMjZ0dUxSdDMzNkJZNGdqU2xYRjV0dlRWMW5OVS1CcjVwT2E1Z0hyWkdyOHRTNVJQWUJkdGw4WTI5ZFhZbzQ1dDVqU19lazgwSjl6VmljbEFrN0tJUW0zeUtKdDB6aG5lelFoSFNvb0tZWUtQS2szOHZYZw?oc=5",
+      "source": "AP News",
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "region": "US",
+      "category": "inflation_macro",
+      "relevanceScore": 36,
+      "relevanceLevel": "low",
+      "reason": "Inflation / macro data",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "AP News"
+      ]
+    },
+    {
+      "id": "news-pl8084",
+      "title": "The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - KSAT",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOWJjVVdhdDRwTGN4Nlp2YVNlNmFxaDNOSVAyTEt6S3cwZUN1bDM5R2o1MWRiUUtMQUhVejN0MmF0TU1neEtaOUlzMW9KUnBsUnl3LTV2Z3l5dzBBWm1IWWN2OTFlV3hxb3p0Ty1QR3VZdWQ4U1lJbVFUYXBiTGl0RjVjdXR0QkxfTkcxbzdsWEdTYzdUY3I5MDdRV3d2VkJOZXN6VmpNN21LQQ?oc=5",
+      "source": "KSAT",
+      "publishedAt": "2026-12-10T07:35:50.000Z",
+      "region": "US",
+      "category": "inflation_macro",
+      "relevanceScore": 36,
+      "relevanceLevel": "low",
+      "reason": "Inflation / macro data",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "KSAT"
+      ]
+    },
+    {
       "id": "news-zl8e2z",
       "title": "S&P 500 drops as much as 2% following the latest reminder that inflation remains high - Audacy",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWHM2MWNCaGhrTWtyN3dETWNpUnl1WkdxYUhjVkdzdnBLZXh1SmhpaTNyRzVQRXVBczZzTmdhMlJkR3VJVnZSTlUwNngzVC14dGlFcWVlSE5kVU5kQVJlVzlYQ3hSdUh2WklYX19OWGhVREhud3haUXJOaTRJS2xpVTNqSi0xVWNqdHZ0TE80OTRfNTB6dDN1WWNiVGk2NXZWUWttQ1VUVm8wUnZMb3AtRQ?oc=5",
@@ -3623,24 +3059,6 @@
       "official": false,
       "corroboratingSources": [
         "Audacy"
-      ]
-    },
-    {
-      "id": "news-fbu9qe",
-      "title": "The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - KSAT",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOWJjVVdhdDRwTGN4Nlp2YVNlNmFxaDNOSVAyTEt6S3cwZUN1bDM5R2o1MWRiUUtMQUhVejN0MmF0TU1neEtaOUlzMW9KUnBsUnl3LTV2Z3l5dzBBWm1IWWN2OTFlV3hxb3p0Ty1QR3VZdWQ4U1lJbVFUYXBiTGl0RjVjdXR0QkxfTkcxbzdsWEdTYzdUY3I5MDdRV3d2VkJOZXN6VmpNN21LQQ?oc=5",
-      "source": "KSAT",
-      "publishedAt": "2026-12-09T08:00:00.000Z",
-      "region": "US",
-      "category": "inflation_macro",
-      "relevanceScore": 36,
-      "relevanceLevel": "low",
-      "reason": "Inflation / macro data",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "KSAT"
       ]
     },
     {
@@ -3662,6 +3080,24 @@
       ]
     },
     {
+      "id": "news-1e5v9wp",
+      "title": "Morning Bid: Four central banks, three growth scares, but few nervous doves - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOU1V5V0VkaDF6LW9KQk1IZ2hfU0hsYVl0N3FCOXUtN0pxWVZYMzZjaFJsTzN5SDc0MHBHSHBaNWhIMm0zUVoxMDEyZUNmekVVR3Jld2xVUnR6ZzlEbWtyOHcxZ1h6dVFFQ1FTbGcwaUdLWnBOZHAxQ1ZSRjlPemh4eDdZSmNRX1NISl95OXZVVVM?oc=5",
+      "source": "Reuters",
+      "publishedAt": "2026-12-17T05:56:26.000Z",
+      "region": "GLOBAL",
+      "category": "other_market_moving",
+      "relevanceScore": 35,
+      "relevanceLevel": "low",
+      "reason": "Broader market-moving development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Reuters"
+      ]
+    },
+    {
       "id": "news-jrcn9u",
       "title": "US stocks rally, powered by tech shares - Reuters",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dGJZVVBMUl9ja3NyOVBvTy1IYVUzdVlFLVd0aA?oc=5",
@@ -3680,42 +3116,6 @@
       ]
     },
     {
-      "id": "news-kvzjs3",
-      "title": "Saudi Bank Dynasty Expands London Family Office in Global Revamp - Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY1JkTnV4RXZzMnZuYk5DYTl1bHo5V0V6OHBLYjJNRVVPXzlmY2tPVE5lR2lXSDBkZGFQc0w5Q1FJN3k0OHhFazVONmdhamtUNTgySHZhN19VRnVnSHNKTUNEWG1xdVQtTTRjRmRIN0VaQm5NOEk5SXIyU1Fra05WNGJtekh4cWl1NEdlMnhkbVpZSWxvLWVlclBwT3padHlIcmFXd0hwTXJGTzl3NnRHcWVoYTFrQQ?oc=5",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-16T13:35:04.000Z",
-      "region": "GLOBAL",
-      "category": "banking_credit",
-      "relevanceScore": 35,
-      "relevanceLevel": "low",
-      "reason": "Banking / credit development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Bloomberg"
-      ]
-    },
-    {
-      "id": "news-ah8bni",
-      "title": "World’s Costliest Stock Futures Market Squeezes Traders in India - Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTVZNdzZKbzY4b1hwV3FCbnhuamo0TVhXRUhzT2tqcUI5X1NqQlZkQU4tWnJnVkJTTjc0R09NQm9HUWx6ak5JY2hQeC0tWFBDOVFiT2hjdGMtVmNqN3RIWDI3Z29za0tuTlV5eGJrZkVVTDBkVFNHcDFtajBTeFBBdGhHRVRiWnh0VmtfTGI2REVQbEJfbEZucXBpdDMxLXg1bWxrMGpRZmFNQzVsTm5MZEJYcmJ2bkJ6Ukow?oc=5",
-      "source": "Bloomberg",
-      "publishedAt": "2026-12-16T11:09:12.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 35,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Bloomberg"
-      ]
-    },
-    {
       "id": "news-ectaxg",
       "title": "The S&P 500 is in a correction. Bear markets and recessions don't always follow - CNBC",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTm5DeGJHejVWUHhCa2RES3A3NklOdlY0WUM0UnVOYjBkWTRGaldZQUlvLU12ZWUyQ3VfT3F1RnhXVEFxWEhPZnFXQlF2WEYxMUNfUWFVRUtDampTbWc3RlpUc1JiQ0JZZDhSaU80WUdKanh4bFRSRzBNOG1CRFl4QWtIMlB6QmpTbWZ5R2RjRnRRRHFzbDhkbHVXcWJpNzhZOVBveXp2V0ZmRC1HeTZJM2lNTdIBuAFBVV95cUxNaWstM2xzU1BIS191TkZCaXhOaEpBUkQ5OTlKNU9GV3hDRWRndjBxWXlxbTRxckhlTF9nT0g3RlNXWjR5STg5RnFGM1pia2MwS3lJYVpYYUJOUzlZWkZSVEo1N1h5TzJWejY2UjNSa1dyaS1pd0o5bGluYWMzNWJabnVfNm5hR1llVEZxOG9mVVlEaEJtOTRER0tMRFdxaUpCUm1iS0FZSGRpS1hHLWphaDZaYmd5NW1x?oc=5",
@@ -3731,6 +3131,60 @@
       "official": false,
       "corroboratingSources": [
         "CNBC"
+      ]
+    },
+    {
+      "id": "news-1wplbnf",
+      "title": "Ackman Calls Stocks \"Absurdly Cheap\": S&P 500 Forward P/E Below 17x, Heavy Bets on Microsoft and Netflix While Passing on Nvidia - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBEQ080d0xvc3lUTGJhYl9nMWxpVU5fa2IxTnhta3BtN2lmbDZBSDB5N2k2UEM4cUQ2a3Bka1AzemJTaExYendWdjVJN3ZCbjFWamh5eFdpTHhLc3Z4eDVtWllyenA4RzlYWUZqMFFqZEdwU2ZVSnc?oc=5",
+      "source": "BigGo Finance",
+      "publishedAt": "2026-12-18T03:25:00.000Z",
+      "region": "US",
+      "category": "other_market_moving",
+      "relevanceScore": 33,
+      "relevanceLevel": "low",
+      "reason": "Broader market-moving development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "BigGo Finance"
+      ]
+    },
+    {
+      "id": "news-nepc25",
+      "title": "JPMorgan revamps S&P 500 target for 2027 in a rare flip - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSks0UHBkcFRXdUhvZzdicUp0NDhnbmZOSmJ1OUE2dWExZVNPZ3R2X3R4ckRPMXdiVXg5TGo0ajBWcmxLOEVFZWdmOHF1cWJOd2E2b3RFWDF1SFc3aU1TUWJpS2g2Uk1WaTIyNVBwa1FXeFN3dHdYTWU2NUVKQ3F2NG1sSjB3bFFmazc1dUdhOGdXWGUxamlheFhR?oc=5",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-18T02:17:00.000Z",
+      "region": "US",
+      "category": "other_market_moving",
+      "relevanceScore": 33,
+      "relevanceLevel": "low",
+      "reason": "Broader market-moving development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Yahoo Finance"
+      ]
+    },
+    {
+      "id": "news-1nvne34",
+      "title": "JPMorgan Sees $140 Billion in Year-End Stock Buying as S&P 500 Awaits Pension Flows - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBENDNHcURZdW1lZDFZblBYcUcwU3Y3MU9PWm92T29yQjNZLWJWUXc2emVNcjdlUFl6NXljVGJmS1Jsck5qcGdUV09jSktBM1JZeV8xaFZOTTMxeExUc296dWtILXdfbngyVkYxU2hwcEx3SkExLVE?oc=5",
+      "source": "BigGo Finance",
+      "publishedAt": "2026-12-18T01:25:00.000Z",
+      "region": "US",
+      "category": "other_market_moving",
+      "relevanceScore": 33,
+      "relevanceLevel": "low",
+      "reason": "Broader market-moving development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "BigGo Finance"
       ]
     },
     {
@@ -3770,60 +3224,6 @@
       ]
     },
     {
-      "id": "news-10par3k",
-      "title": "India stocks, rupee, swaps, call at close - marketscreener.com",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc25mV2pnd29fWnhPbE5KTDRtZ1FhTlpLemJuOElhenk4Qlh5LUFZUU0xQ0lNV050bkNrUUt2RF9CdG5EaHBXUFhwX0VvSjRMX0VRd2V6QnFSNnA2M2pWemswYjk4UjByeng5Z2ladEdVLVdVYUs2R2ZZWjd1YjRNMktpUFR2UUNBNWx4ZTdxYmJXWHhKcUE?oc=5",
-      "source": "marketscreener.com",
-      "publishedAt": "2026-12-17T11:48:37.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 33,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "marketscreener.com"
-      ]
-    },
-    {
-      "id": "news-q1ui9j",
-      "title": "Sensex snaps 3-day slide on buying in healthcare, bank stocks, optimism over EU trade deal - The Hindu",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOY3ROZXQxX1owVDBFcHpQNVgyVWhIeFpHMFUxc3dLTlhzSUl4cnZNR3ZLOHhNZTVweWptRndpSzc0UFgweU9GZTY3bGhtUWdWSGJDazRHUDNTZnZMYzhZUEk5UFRqTGlFMFdqVFpJdlVfaUdWLTlCV0xuOHY3eUxmOU16aXJoMVhtZmJwNTJyMDJZWG5haThxNWNXR1QtYXhJNkttV2VUblFzOFdMU2Uydy1iZlFoYTlSeFpfbUYtOUJWNmZLdVVrSm84N05CNzI1WmNCajFSamZDNTZRRGwybFhyS2PSAesBQVVfeXFMTzBlTzBSQ25zLXJvcGxYVldEWm5SUEtuS2IyVXRVVncwTVJEXzFQVHB5Sng3b1NsbU9KUVdOQnk5LWVPQ2VKUmlFWjBPdlI4UTJORXBpWm9VZTgwdTdPYUZab18zM08zQkRhM0d6cHVfdVRYaTc5VExfRU1FZ0t6NTI5cFpPemtxaGxsT0pYSWo2cDlOYk9HUVBMVmNQeDRvaXJOM3V2MThJb0lybDAwdlBsUzd0SE1OYUdxa0Y2dmdmUVFaSDJIUG5GYkxDQWdHNm5Oc3lNZDVTZ3A4S19OUUtBR0Y4eVZOMHI2SQ?oc=5",
-      "source": "The Hindu",
-      "publishedAt": "2026-12-17T11:27:33.000Z",
-      "region": "IN",
-      "category": "banking_credit",
-      "relevanceScore": 33,
-      "relevanceLevel": "low",
-      "reason": "Banking / credit development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "The Hindu"
-      ]
-    },
-    {
-      "id": "news-8tinht",
-      "title": "Sensex ends 49 points higher, Nifty slips below 25,700 amid rate concerns - bfsi.economictimes.indiatimes.com",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMXU4d09wN1pwQkdZU19HNE12LS1iSGh6aVJfNkYxblplX0hIVkNVS0VqZXRfQzlEN2tpUWhUR053SHNQSi0yTVAycnVmNGpxMmtxVEhNWjlnbnpMR0dHWnJpQ01rTXc0c01CRUR6b1c0bG9TaGpKYzZaNC1KUkIxNG5WRW9zR0dxSEZySkdsS0ZlcUlIMWp2WkhweUZpNnpGS053Y19ZWndPRWttb3I2Um1SSWxVa0o4dEI3ODl6VjdOWHBLM2daWmtnMXfSAdIBQVVfeXFMTTFadmZxRzNoclE3VDFtNzNSamI0LW1NUHpMNW1va0RMeWZCclh3b1U0UnpuQ1g1bVlCeUtTaFVCMG1ZUWF2TGpRNGRFUzR4c3hDQWE2SURseWV3UERkd2JwajVXb1BxSlVJSHNoR2Q5Nkpkb0hwTEg1VzZUeFMwbHlPd1VoZVlHTG1UVDJOWlZ5Tk45TzM4V0pmRXhjS3duZkJkbEdLRDBacTdmQlRGNi14YVFGRmVMUU1VeWdJR2tHalpUdE5OUTBNVEpuM3ItYkJB?oc=5",
-      "source": "bfsi.economictimes.indiatimes.com",
-      "publishedAt": "2026-12-17T11:09:15.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 33,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "bfsi.economictimes.indiatimes.com"
-      ]
-    },
-    {
       "id": "news-9m22ud",
       "title": "S&P 500 Tests 7,000 a Fifth Time, BTIG Sees Weakness - Gotrade",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcEZROXpISFBPTFZGenBQSW5RZEh0UEtjSm1mYnlEV0IzYlphRzFhSk5GX2VLVExpM190MVVSUldZbEd5NWU3dkxwZTF1T01PODJsQUhSQy1PMEt5TjJZTUI4QzhCZ3l4b0NFUUFRdEtiWlY3NV9uVkpJdHlMUHNfTkNubUxuNVU?oc=5",
@@ -3839,171 +3239,6 @@
       "official": false,
       "corroboratingSources": [
         "Gotrade"
-      ]
-    },
-    {
-      "id": "news-1twgs7j",
-      "title": "India stocks higher at close of trade; Nifty 50 up 0.01% - Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUFd4dGRBdnZIX0JSZ1BtQUd1aTFsYkhFUnlualgxSTJsUEZFVE9rM0l3UWlyLUQxVDg0eDJSN3hGbFBHcHdPZmVlRl9aaDNWZHlidkFZeGZjd1ZUaERqRnZaeE05ekpZbGNDaDg1RWtxY3JFc1lNUzVvQVI1V1NYYlJsYk9qOXhuanR0VnlNRnlOT3o1NUZzSzBWNnNKb0pvS0FFeGp0by1YcXA0akZj?oc=5",
-      "source": "Investing.com",
-      "publishedAt": "2026-12-17T10:41:19.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 33,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Investing.com"
-      ]
-    },
-    {
-      "id": "news-gao82e",
-      "title": "Sensex Today Ends Flat | Nifty Below 25,700 | Patanjali Foods Down 5% - Equitymaster",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeDJYVWtzSWs2b20tamNUR1J0SktYWVRmY3pBelhTTTYzdmNaSEFtdE5kSVpDOWFNZmdpcUoweWxVR18ydVVqV0pRYzhhWUhNTG04dmFCcWowWl82MUFHV09SNHFfUE82SG9OcVV4aHgzUEtJWUpFckpBSmUwYW0tODlEV1hVbURlV3N3aWk4X1d1aFZfRERhaW1JZmk2TlY5LXVXNDR2cWxFQ0g3YjN2XzdkR0ZQZDJHWmpZTnZZeUpzdVdw?oc=5",
-      "source": "Equitymaster",
-      "publishedAt": "2026-12-17T10:36:05.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 33,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Equitymaster"
-      ]
-    },
-    {
-      "id": "news-8r9n5d",
-      "title": "India shares higher at close of trade; Nifty 50 up 0.01% - Investing.com India",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORHZBTjdMYnF3STh1YnVvd2U3NjNWbnBYUlNKMnJXRy1yMEdzQ0RfaU4zZEFVYmtRRGZ5b29kaFF2OG5TcU1RcnVIbFpGY3FuUjhEbVVSLXNUcWJydGNHTHIwQ0gxWEdzaVpjZExfcExrTWx0YnI1MUhNUnliUnBtZEJkOEpTa3V2eko3a3ZGOUZYcHYyb0Z3UG1VZnhvU2praXdoeFRwb2pXTWtTZGc?oc=5",
-      "source": "Investing.com India",
-      "publishedAt": "2026-12-17T10:33:51.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 33,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Investing.com India"
-      ]
-    },
-    {
-      "id": "news-3qnk1j",
-      "title": "Nifty, Sensex end flat after morning losses; pharma, banking stocks support rebound - ANI News",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQME9OYUU2WTZ3akREN25DektFQXFKNm5rWGJKSVFrc0diRlVMOHFqU3Fubk5QdnRQdEZjdzJmaEZvVjRleXk5YzB2Y1dKc2cyUGdpSElyS3JXU094cnZvVWNIR3g0Zm1iaHhMOHRXU0haQW5Jb2hySmoxVC1ka3FqZXBUZHZPMUN5Z1ZpTEhVVUdLTk5NRlZ6bDc5U3N1NWxPR2psQmo0RDVTVE1VU0NtdHpPM1JjSy12cEZHc0V4bkpsWjZ6SDl4dFNNUmk?oc=5",
-      "source": "ANI News",
-      "publishedAt": "2026-12-17T10:25:00.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 33,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "ANI News"
-      ]
-    },
-    {
-      "id": "news-ylenqk",
-      "title": "S&P 500's Year-End Slump Looks Hard to Shake: December's 5% Drop Could Mark First Four-Month Losing Streak Since 1941 - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91VWlhSV9NLTd3d2JwUFU4LVc5QUl5Qlh5bG5nV2lLXzJhU1d3N084TTlqSnpPTktBSE5XbVZTMFFwdWo0ZkpIWllyQ3dId1ZIR1JuaEY5MnU0YUI5Y2RQMFhIWENEcUJqWjJfRlF5UjdIb0RzUkE?oc=5",
-      "source": "BigGo Finance",
-      "publishedAt": "2026-12-17T08:00:14.000Z",
-      "region": "US",
-      "category": "other_market_moving",
-      "relevanceScore": 33,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "BigGo Finance"
-      ]
-    },
-    {
-      "id": "news-16qzfak",
-      "title": "Nifty PSU Bank Recovers After Falling 5% in Five Sessions; SBI, Bank of India, Union Bank Shares Rise - Kotak Neo",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQQ01aM3Bvc1dtQmk4UFdHaXllQ3czQXVGVU14Z1F6ZmdZNFlTMXZxNVJ0aWtwMHNiZjlma2dRY25vYlI1M1FCNjNOZWZmcGdxbmpHTmJha2tQOTZxUjBEaUUwOEZiVlh0VF9tcjhuYm5hTE9YQ2FaeHJZUlVYNlVWcXRZakIzUjZ4aVc2MUJ5Mk1WbWVlcU9wcFE2UFFFUldiczBCS3M2R0Y4WjJaYjR6bTRuZmlOZGI1eDdLcl9HQldFcEJQSTE5alNFdjd5dlJ0c1NpTHNoWjVBREQyaFI0MGdB?oc=5",
-      "source": "Kotak Neo",
-      "publishedAt": "2026-12-17T07:27:47.000Z",
-      "region": "IN",
-      "category": "banking_credit",
-      "relevanceScore": 33,
-      "relevanceLevel": "low",
-      "reason": "Banking / credit development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Kotak Neo"
-      ]
-    },
-    {
-      "id": "news-19m2qq",
-      "title": "Bank of India, SBI: PSU bank stocks rebound after recent sell-off; NIFTY PSU Bank index down 5% in 5 sessions - Upstox",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVnRMZjJucHNoWjRPZlhLei1DVndYRFBBSVlqUEJaeU1ZYXducmttOVFMTlp2cHFSa0ZERy1GVy1VVk5qVTN5bDAtLS1CWENqVFc5UnY3aEljRzVTOXpQb2ItcldRN3RsZ3pVQjZsRVcyTnJQQThJVXZwV3FfbzIxY0I0YWVfRGNCa0ZpaEt1Rk1qbHZ6TVZ5eEtYTVlQR3FkUTVqY2ZPajNyZXM1TzdIRUhKYkRUMmtNdGRYTl9IYl9VTDlvVFROcA?oc=5",
-      "source": "Upstox",
-      "publishedAt": "2026-12-17T05:53:45.000Z",
-      "region": "IN",
-      "category": "banking_credit",
-      "relevanceScore": 33,
-      "relevanceLevel": "low",
-      "reason": "Banking / credit development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Upstox"
-      ]
-    },
-    {
-      "id": "news-va179i",
-      "title": "Stock Market Update 17 December 2026: Sensex Slumps Over 500 Pts; Nifty 50 Below 25,500 in Early Trading - Kotak Neo",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOT21Eaml0anFWSnlBUVBwME5pZURrZGZ3LUpINVI0MkFPVEFNU0FHZG0yNHhnVHBOT3FvZEtsYjNCUVNxSjdhbmNoTVRQcHpTbm1rTGJXSjFqZWxkY0tFY1pGSzBLbDFuN3hmNXVMZlhpNHlWS3ZJNHRrcHUwVk9jYnlaR3RJdlBJVEpQZ3BRYTJmVnlYZlE4WVRJeDc2UlZOOVdQY3JRUXFFVnZNcDc1OWNTRzZLSjR0OW5SSW1YeWU0aXl4S1V3aVZNcGRJbm02cTN2Y2ZncnU2U1E?oc=5",
-      "source": "Kotak Neo",
-      "publishedAt": "2026-12-17T05:25:56.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 33,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Kotak Neo"
-      ]
-    },
-    {
-      "id": "news-1mjrn5o",
-      "title": "Sensex Today Trades Lower | Nifty Below 25,550 | HDFC Bank & Infosys Top Losers - Equitymaster",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQelZ2VXZRTEkxaHh4a2FDbXptSEFiY1VGajUxQ3d2RjV3TjhYakxmbnZUYjdlX0FyMnJFWThDMHBsNmhTX0liTGVMNlIxOHZxdDdpMHp3UnJGVjlhSVl2NDRwaW93SkpSYVkwUUNwRmVrVmh5TXJIaUxQMlFrMXo1SlVUYkszVlRDVmJHRjFuOWxGYndKdzBTdG80X0M5Rko1MUdqVkRkNnZEalR5d1c2LWd4QXFIS211Rmp0b3FRbzBSdkcwdkVfQ2psTl9nSm41RkE?oc=5",
-      "source": "Equitymaster",
-      "publishedAt": "2026-12-17T04:33:55.000Z",
-      "region": "IN",
-      "category": "banking_credit",
-      "relevanceScore": 33,
-      "relevanceLevel": "low",
-      "reason": "Banking / credit development",
-      "matchedStocks": [
-        "HDFCBANK",
-        "INFY"
-      ],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Equitymaster"
       ]
     },
     {
@@ -4025,11 +3260,11 @@
       ]
     },
     {
-      "id": "news-1opz5ei",
+      "id": "news-xscmc5",
       "title": "Inflation Replaces Fed Rate Move as Stock Traders’ Biggest Worry - Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ2dDb3NTcXVtdFFqci1KYjM2eUpabFZYa0ZVeGZieVpMUmE4TmdEeVJEVy1LMEIzcGY3RkZqTEljVWhtMWR2RkUzekNBaDVXWHVPN1J3Wi1DZnh5NDlEc3dTNFJrM1dwQXlxcXB0SlhrQjROSHN3YXc5UnhSQUtla2NCcWx5cGs0dVVKYWNSUVpJM2xVS09BR0I1QVh6T2JhMHFuaE1peEV4ODJIUDc4Ujdsdjg?oc=5",
       "source": "Bloomberg.com",
-      "publishedAt": "2026-12-09T13:54:33.000Z",
+      "publishedAt": "2026-12-09T08:00:00.000Z",
       "region": "US",
       "category": "central_bank",
       "relevanceScore": 33,
@@ -4079,24 +3314,6 @@
       ]
     },
     {
-      "id": "news-1r48g1i",
-      "title": "U.S. Stocks Add to Gains Ahead of Earnings, Fed Statement - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbXFITkNuNWUwVzRMV055bkVYaTZWMmpSZTFCSnN1MGh4dWZJb0wyQVI3c1c1c0EyZFZRZHlsbWRVajExeEJzc0lDQWtUY2VFRE1QRE1zM0ZJak93QllaNjlvQTZKaG81STFFelRWNnpDd204ZFRWYnB1T3ppdXFHT1JTTndZYV80R3N5SFUwdFJwTXJpRWtBanNCOWwxU0pC?oc=5",
-      "source": "WSJ",
-      "publishedAt": "2026-10-27T07:00:00.000Z",
-      "region": "US",
-      "category": "central_bank",
-      "relevanceScore": 33,
-      "relevanceLevel": "low",
-      "reason": "Central-bank / rates development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "WSJ"
-      ]
-    },
-    {
       "id": "news-pl4p3q",
       "title": "Stock market returns after Fed hikes, holds and cuts: What history shows ahead of the September 2026 meeting - Chase Bank",
       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZk5DYnRUeXFDbWpLeTI5QjFLdWNjdjV6YWNvRW1KZ2hCNlRKV1djZk1nb1RYMlJPeHFGUGh4MVY0OW1BblFCQlBENkhnZEtfOVVzMExORC12YVVPVHZubnRuUC1xTWNLU1YxcVJkZGY1WWNhb01BRFlSUFZNNjNrRUxCUGZtdk5SdnN6a21KVmozMy1IWk5fMVk5M2tKa3E4LVM3QVpOd2N2WWQzVmpzU1VMNmZCOGo1OHFBWllnZVp6N3ZyaDktUFZoRF9nTy00Z3pWd0dFNUtCNE9uM3IwZFdWUGFyM216Yzlnang1Zw?oc=5",
@@ -4115,189 +3332,21 @@
       ]
     },
     {
-      "id": "news-1rvhn36",
-      "title": "Kwality Wall’s India shares jump 4.5% after Go Zero acquisition announcement; key details - Upstox",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPRzBuM1JaZGE2dEdWRk9GYWlzZzV2MUpwR05DVnNuVTlPRk5tcXlGeHFvYnRNMmlBbVp2cVBJVzd1TXVnS1BuZ09tY3VhbGhHTTF1Zi1VWVVYZmFLSlc2V3NwWmdNY21tSDJxV051UlpMVDFadTM4Vks2enFpTk5pb0tBdXhIc1pjeVdmbTVGamZyTUtNRjBGQjBsOWtaYm50dDZVZHVqZHkwazhpcTQ2b21FUkJqZVRHRXVxZFVkci1kd0F3OVNrb1dKNE1najZCRERQaUpOaUZiRi1TX09GQkZhQ0M?oc=5",
-      "source": "Upstox",
-      "publishedAt": "2026-12-17T03:11:24.000Z",
-      "region": "IN",
-      "category": "corporate_actions",
-      "relevanceScore": 32,
+      "id": "news-12pyxjr",
+      "title": "Daily: Strong US jobs data likely to tip the balance for the Fed - UBS",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbVBYdk1mdEs2eUFkSWRYbDlxdGpMb0luaFAyN2swS1c5MWd6b1AyQnNKZjBBNHhFQmVrSmoyQk11RFlsZUViRk9OdzM1YUFYM2dweHFPV183Y1ZDYmFkRFdEb2ZNYm9jVkFWVkhUYkRIQmJCZUlyYTIwSHUteDEtWURPcGlwWjZJZ2ZoaVI0TmVyNnZsd3FTSkU3MXBTNmFFaWJEamYxM1BKdG9weDlpUHRFRFdkSHlJbWkycm95MA?oc=5",
+      "source": "UBS",
+      "publishedAt": "2026-09-07T07:00:00.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 33,
       "relevanceLevel": "low",
-      "reason": "Corporate action / M&A development",
+      "reason": "Central-bank / rates development",
       "matchedStocks": [],
       "corroboration": 1,
       "official": false,
       "corroboratingSources": [
-        "Upstox"
-      ]
-    },
-    {
-      "id": "news-1wz4i9i",
-      "title": "Indian tech stocks' lead over Asian peers faces Accenture earnings test - Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNU1piSWNDLVg2MTBoNEs1NUd5U2RqR0stYzNJalBXamFxcUVFS05tNzgwbkdTV3BRMWdUcGxiamxSSWtFaU55ZmRMZ3pUNjR5WkFFT3RMQmNwcXgyREQtS1lJVHVNelFVRDUxZURLSVJRYXlvc2FHcmVmcTdJd2lVTnM5ZHpZSHdsNGV4YjRyZm1yVDBrTWdXWU9QZ1A5bFEtREpKWWxvUE9rLWYtZ2dUTFk4SkFoalRCR3VtanN4V05QcTFuNlV2VUJHLW0wMDlRZ25R0gHYAUFVX3lxTFBSTy1qTDdxOHNqalE1M09YZE9oRmpnYlNLVTNuMVlPM0VkSGgwZTZVcmI3aTVFaUxaZVhPMjZ0aVNJVG9wV1N0OVZIQjlOem1sZmJIZlpFaUE1bDd1eWhrWUlmMWR4VHhOeUJVUzcwbDZSOHRaR0F0RzJ4cnlSc3lnUnR4VVVGRWhBZ1M3akN1RFhZTE9hRzg2ZUpYMko1OTB5ejI3MV9ra2drMkpGNm9YX3BoNUVrWDg0cVN5UzhkRVRNUDFEUzg2dTZLMzAzS3l4Wi1JQmp3MQ?oc=5",
-      "source": "Business Standard",
-      "publishedAt": "2026-12-17T03:01:19.000Z",
-      "region": "IN",
-      "category": "earnings_guidance",
-      "relevanceScore": 32,
-      "relevanceLevel": "low",
-      "reason": "Earnings / guidance update",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Business Standard"
-      ]
-    },
-    {
-      "id": "news-1yw1hy6",
-      "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90cUhsVlZVNm5fTEgzZjltU3piV3I3NHV3VGlQbDVXSGY0QlR1VVBORXJhcGpRYkh6OUJiYTY3dzAxSUI2NkhrU0pnd0RXaG5Rc0hQbG9NTUVHSm8?oc=5",
-      "source": "BBC",
-      "publishedAt": "2026-12-16T09:11:30.000Z",
-      "region": "GLOBAL",
-      "category": "inflation_macro",
-      "relevanceScore": 32,
-      "relevanceLevel": "low",
-      "reason": "Inflation / macro data",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "BBC"
-      ]
-    },
-    {
-      "id": "news-155soez",
-      "title": "Top stocks to watch today: Adani Ent, BSE, Paytm, Tata Motors PV, Shalimar Paints, Brigade Ent, and 8 others in focus - Livemint",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPVl9FUUhtbzFSNXYtQkUxX2hiajBqcWc1cGd3eU4ydlhkY1FvS1FZQVI3NXBoNVozUmttX3J1dkhGVVh1Ym9GRWg4aXRhcmVGLTZId1c0b01TalRSVHMtZXhnYkFXdUJGbzJrZDRPZHlzUDl4cWx3WVgwRFBBQllSMDVVZGdfay16ZUw1NWRlclR0N2tqSDFrZFg3b3BCd25tdkcweU9pY09Nc0o0aXhDZjlEamRpZHloT0xkRVVHNWNtd1I2eHpoUkRBb0o3ZWQwZHFKZkJnazdHaUg4YkZmWUl6c2p2M1RMTHltWjJvVWxINk5URXRuMGxTZEUtemtveW5DWXdGTXZjU1J1?oc=5",
-      "source": "Livemint",
-      "publishedAt": "2026-12-18T02:27:19.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 31,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [
-        "BSE"
-      ],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Livemint"
-      ]
-    },
-    {
-      "id": "news-1bod16e",
-      "title": "OYO IPO listing today: Shares to make D-Street debut after healthy subscription - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbmd3amJCdXQzRklUZEFGMDhhb3FrMWt2YUdISVQ2QVExNUR6RlFaZ0lLOW4yb3prRC1Ub2pwMEVWUkR0cTBlOFhzVllrc01NZXp4UURLQkdvaUdEWk96bU4tdzZ5NDFTcGhaQmJxQlN5dDM2QUUtelJwWGdWejdmd1RpdWVQbUlUTllxak5nMWthdkVJWjQtdXdyQmpfclB5b3g2M2RTNzdFbXJGQ0VsNC1tQVkxM3NEb0ZmMWduYjFoZ1B5Wl9hMV9CTGJUSHd6RmhTcWJvUEZPN3ZzeG9PZHhZcnFVUkHSAewBQVVfeXFMT3FubjBtY2FoLUFBM0FTekYyZXJWUGRQVlA3Qm5vM0gwSTIxWXVFZDBGWnNOcTNyWk9vVmktUVNKTTQxU29fU29VTVBEVHVEa3Q3a281cVY3VURKbEtFODBMVjhxM21iUEhFaTZpOGtTY01lMkN0S1hkS013ME4xSkVOMlJTa3BraE1ZbTVSOWk5SGt2TFl4b1Q1MVBUaElSQ3E4NGRVOWhYRy11WnphaXl0c2FkUS1vUVg1QjlrME5Cd0gyT284dEQ1MDFUQ2puZHI2MVVHTHNXXzUtSWlnVmR6aEdqTFRWNFhQQk0?oc=5",
-      "source": "The Economic Times",
-      "publishedAt": "2026-12-18T02:18:34.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 31,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "The Economic Times"
-      ]
-    },
-    {
-      "id": "news-1s5697",
-      "title": "MCX, Lupin, Eternal shares: Top 3 stocks to buy on 18 Dec; check expected returns, stop loss, target price - Livemint",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPTnpGMGx0VkFxNUkxNGM4ZWN6b1FyUUJvOF9EcFhxVWkxSlRzb1JCXzhoaDVCMEFWVzlpSGVBWjczam9pTnRNRVI1aGF2NUdfM1EyTFQ4UDh2VGkwa2p5Z1lCX2RIS19rZTdoUUJ4UERuSmVBZ2hRNXRmbVE3X1VfT2tJX1dBZnNCMndlRDhGRGEweWQ5R2w5MjE2Q1dOcVZEX0NOcXN0OG5GeWgxTldIMFI0SC0yOEx1SjZfUXh4T0xhNzllaVBIMDJzY2Rna0pJQVcxaUg4X3BYcngtc05jS2dNWVRadzJoLWdFaXl5cUZyQjhVRm1jalI0WG83eEHSAYQCQVVfeXFMUGFRZ0QyTENpcVZLeDVsVEc2UTNEVGV3OHhEWXA2UkRqTkRFc1BVazBMdWQ0eENIQV81cnJ1Z196YXlUUWh6cUFWSGFaYkF5WnFsYkxhZDFULUFzcVBfR2NZdUxEOTZvMFE5bk51d3ltZG10dFRieGFoSmRrbVBlR0tELXBCMWQ4YzhEdWJaVk0zNk9aaHlKVVowazlXU1AwV0tiY0MxdjlRdzhvc0NsXzd5XzR2TDJHVFpVMkUxdWtNUFRXSjZBVmZqNXJNbUdkN1otendoQnZ4czhsX0VCeVFRT2ZMZzhwcjMxemVnUzl6N2laNlFqai04MTdYM2YyYjYtM3o?oc=5",
-      "source": "Livemint",
-      "publishedAt": "2026-12-18T01:35:24.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 31,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [
-        "ETERNAL"
-      ],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Livemint"
-      ]
-    },
-    {
-      "id": "news-1t15rvh",
-      "title": "Samvardhana Motherson Expands Global Presence Through Acquisitions | Tata Motors Expands Manufacturing Capacity in Gujarat | Top Buzzing Stocks Today - Equitymaster",
-      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNSzVsQXhwSmJQUmtJa2pwa0NPNzRfdVNudnhWNnpZWEg1aE1HdGdRWnNYQTd6TlZwdTNtMzBTUWxBYlhVZ0xEWjlyLXJkOFJ1RFhFcUdaOFlyS2ZJazQ1bV9BbUlwNU5tZ3NyX0FKdm1lWU9lT25tZEdVaEppc0REUTR1UVBJMVdyLTgtOTE5UHdqMkxOMTF2X0tOT1lTR0ljMlhoYkU3Wjl6UXE0czVhLW9XTmYwU0lnNXpWRHA4cmUtOGszOEhScGE4dGRUZ0ZMNk5jQ2lqYWZDVTJrT1BTbFRXUDc3V0F0NDFNTUNzLVktR0NnbUdHVmxQU2tnM3JubXFmWGhvQ1VWcFRNSG1PRWpVYnA3Q0lrcmxCY3Q4RzRVZ2ZQY1VqeFhiSkJYYTdYdnc?oc=5",
-      "source": "Equitymaster",
-      "publishedAt": "2026-12-18T00:30:00.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 31,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Equitymaster"
-      ]
-    },
-    {
-      "id": "news-1rvsci6",
-      "title": "TCS share in Tata Group's market cap hits 19-year low - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNGNXYW0xekItYWg5UjlmNlJmQ3hBamxTNV9QMjJsOHVOaXV3UXNyZlMxUk9DalVGb29uRzl3QXhUQ3hEWmN2N2hMWmJOa2Vra3RtZmJRUFZnN05XTTRKU1pidllZbG9JMFR1Mi0tZWRCbzB3RmtNYlAwYUVPZ1BRS2tpaDgyMzFRUWx5a0RHMklmQS1lRDVNNmlLZl9fWUsxQWJOMVpUUXVVb1hrbnZLRks1M0FxdEM0blBXV1FFVDR5dkF60gHKAUFVX3lxTE1jUHg4QlBFOEN2V0ExQllJMU1jRVZWVHNHZVBzV2g0ei12c0RBYVVvd2Z6SmZoanBuZ2U4LXJtNjlIOU1TaThZdXdaSzNfMktjcUQyWWlldFpzWldNSHR4TVhGNTl5bmM1NDR5Q2Vnei14QnZ0U1picVl0dGFXR3d5bWRtZXAzNlFTc2JvZTRMOVVsTUJITUpreWlxdHVzWDJoMDFNVV9SUTBBSVBQN0Rxa0dpUjRId1FZQ3hBUG41Q0U0LWJFbkRSdFE?oc=5",
-      "source": "The Economic Times",
-      "publishedAt": "2026-12-18T00:22:39.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 31,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [
-        "TCS"
-      ],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "The Economic Times"
-      ]
-    },
-    {
-      "id": "news-1vo3yuo",
-      "title": "Stock recommendations for 18 December from MarketSmith India - Livemint",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSjhqeGg0MklPb21ablZTaG9JaFVhSXcwcldmV2xVRWJDLWpuUkR6eFEwelhYb05rVWxDN1RNdURyclB1dTRPbDNSRUVCd182c1pJSHBmZ2oyLWMzd3l3NllsYS1CM2dRaVphVHJSWXQ5bk5WODJqVjN0M05FaXB1cDFBZ1VuMzFDWFVUVkZYd09CcGhpNjFIZDE5M2xKbEgxSmE2b0thMG3SAa4BQVVfeXFMTXdiZkViYlBfLUFNczhaNDk4YUg3aDFPQlRUS3lENE1PNlRXNEZWdklsQmlIOUZSVXVVRkNpWkV6bnlXOWlxMXpTUFM4aENmRFB5amxETi1LV1B2MFJLUmJrR3N0NjBxRXh6Z2k2WHlGWHJfX2Q4ZEFiMU13VEFEM3RsUnB1RDFfRUt2VGczNUgzYV90Ql9BWVdWZDZLb1ZiQzdLbVh3RWdTdnJDb3ln?oc=5",
-      "source": "Livemint",
-      "publishedAt": "2026-12-18T00:15:25.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 31,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Livemint"
-      ]
-    },
-    {
-      "id": "news-k6zx2g",
-      "title": "Asian Stock Market Today: Taiwan Shares Fall 3%, Nikkei and Kospi Slide on US Rate Hike Fears - Kotak Neo",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZ3NoRTFWb3pFdFFsSmJFZWxJemJBUlIxUGdZOFBETWZKSUpUdkUwUFp1NEFuLUNoSHFwYjE2cjZ4SmdUZlJFT3VjM1RRYnRJZm9nS0d2RnZ2V1FYQTIzRWgxS1pFdXZZbGdoMU0ybUdTbkhrNWw0X3JGdWVKendSaDF2cFVUVUtiVzFfTERNMVo0TlNiU0tRVkxSNWZEYVEwRUlZZHNpLS16OTVCeVdWeHlHRkd4Z3ltLU5kdWZCdmw0YmF4dWFzb3BTNTVjM1dHYWVHZk5zMHU5NnF1?oc=5",
-      "source": "Kotak Neo",
-      "publishedAt": "2026-12-16T05:00:45.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 31,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Kotak Neo"
+        "UBS"
       ]
     },
     {
@@ -4373,12 +3422,12 @@
       ]
     },
     {
-      "id": "news-i6u16q",
-      "title": "India-EU trade deal: How ‘Mother of all Deals’ may impact Sensex, Nifty, other indices of Indian stock market? Explained - Livemint",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQM2doX3NTX3FHWVVWbnhYeVU0NkUyRmxxek5ocUtFYkthaXRuUDBHdDVoZXBzamoxTzNUaTNyMTlndnh0VHpwd0pwWENZajBBZVo3OXgxVmpSNDZHRDFxeUlNVnZMZHdNbW4zN1M2cmNadkxJeHpwbklkZmJYcDdsMkRPdEhWVk9EaElxc2cwY0J6UEVJLUhkUFJBbENoZFNVVXR0eWVyR3VQN0dLbUFrTGx1UGNqLUV4b3hhX1kwY2VvREpBZXh3RWYyZTVkZkQ3TUtVYmE4d1MzTktBY0hBbW0zRjN4MVh1UE5Pc2ZJRmpLaVl4c3RNcjFvajNUUXVaZHpxYWMtNTJPWG1UY1FUU9IBlgJBVV95cUxQd1h0U3pIT0M0Z3cyUFAxbUgxSkNrYXlUdW5LSmdzcS02S3BfbGJZX3VJMzNiNFcxeDdRNjNtUE42clZCekJtSXJZWlNrajltUmlNandWUUtNeUh1VkRZQy04Q0RMU3BzNW5aZWltelNuaVJHYmt5SnVxaUprN0dDLWxiRDk1eUdBbHdLTWVwWkZJUzJoRjFYbno0TVhtX3ZUVUJYMFRjXzd0TFdGOW9ad2RmbGVSektnR1pIQTRuREdVUW12S3hGX3JiTHhaVTZjMmhLbWJ3WFFuYlBXYzVxUmpTTk5DZDRTUW5qSDNaWjJ0elNyX0RSRzBOVEM0UEFxc0lwUWh2NTJna2FlR2JLVERMckxnUQ?oc=5",
-      "source": "Livemint",
-      "publishedAt": "2026-12-17T03:11:48.000Z",
-      "region": "IN",
+      "id": "news-ylenqk",
+      "title": "S&P 500's Year-End Slump Looks Hard to Shake: December's 5% Drop Could Mark First Four-Month Losing Streak Since 1941 - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91VWlhSV9NLTd3d2JwUFU4LVc5QUl5Qlh5bG5nV2lLXzJhU1d3N084TTlqSnpPTktBSE5XbVZTMFFwdWo0ZkpIWllyQ3dId1ZIR1JuaEY5MnU0YUI5Y2RQMFhIWENEcUJqWjJfRlF5UjdIb0RzUkE?oc=5",
+      "source": "BigGo Finance",
+      "publishedAt": "2026-12-17T08:00:14.000Z",
+      "region": "US",
       "category": "other_market_moving",
       "relevanceScore": 27,
       "relevanceLevel": "low",
@@ -4387,79 +3436,7 @@
       "corroboration": 1,
       "official": false,
       "corroboratingSources": [
-        "Livemint"
-      ]
-    },
-    {
-      "id": "news-bp38yz",
-      "title": "GIFT Nifty Falls 115 Points As Indian Stock Market Likely To Open Lower Amid Mixed Global Cues | Markets News - News18",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQNmdGYTFJZnBLOGp1RV9CNHFQSHVyb09ndU9zVkpEYmZ2VzJZeEdPa0k5T1QycEtJSGs5aFZsX1BpN0J2aFZGYUhPel9xYldKbjViZkF6Z2ZiQ3JUZVZHOFViRlRSNUlQclpJUk5pN1A4UGhsUnZqbTFIQTVYWnFqdFJlTUIyLTdqR2JhZ2ZUZHlyZmZaMWJVRmNCa0czWTh6QzhpVnlzSTNuVXhGUW94RENZWVhuVW01VC1CUEcyanZscXctZDZNY29aTEpQZFBCY0NmdlFZOFByRHVLNmN4MDZMWVBkOTJY?oc=5",
-      "source": "News18",
-      "publishedAt": "2026-12-17T02:20:36.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 27,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "News18"
-      ]
-    },
-    {
-      "id": "news-1glz53s",
-      "title": "Gift Nifty indicates a cautious beginning for Indian stocks on Thursday - BusinessLine",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPamd5ekNiVWRLU0llNGMyUGsxc2VjREN5RmY5NWo3aXRjeXlzUEs0VEF0YXdvdFBUOENKT2N0YTJfN1dsVlgzVFgxNy1wdjJ2anp1V3ZFeXhZUV8xaXdBWlNHQ0lUUVBzMU9aYjRIQVVCTFR6ZXFXMDdiYXRqcHNmV19TMVFlUFRSTEcyQ0lFZG5ybGpyb3htY3M1NUpTekNxQVotdlU2d1N5b1VJUFl3cWIxdHBlcTRfMnNoTEdfOVN3NHhrRndLQkZvd0V4SDFvSGfSAdgBQVVfeXFMTlpWMHQya05vZXY3YUswbE03ZjZzalphdTkzQUJkVG84UEdKY1lrbm54dUxYNGl5cjBDWkFFV0lMcmhjRlV5ZlB4VVo3aHVZUXZhUUp1UHBzUUREUjhVS2NIQjBmejlXZmoyTWgtMDZTZERISnN3YVBrYXljLVlnS3FnX21Kbk5FcUU1OWVLQUVkT0F0dW4yNTM3dDZVZklMUDFKcEF5R3BIbEpYdEJLYm9LcEczdUUyTmNCZ05zczVnMTVKeDdpSFk3ZGg3bEFURVhsMXQ5a0VQ?oc=5",
-      "source": "BusinessLine",
-      "publishedAt": "2026-12-17T02:09:28.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 27,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "BusinessLine"
-      ]
-    },
-    {
-      "id": "news-1a6nmon",
-      "title": "Cautious sentiment for Indian stocks? GIFT NIFTY futures hint flat opening on Dec 17; check key triggers for today - Upstox",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOT3BhOGFDYmlUVFEzUjlQVXBTNDcxendNcFMzX2daalR2cEdRLWd4VHpqV1VzMkFfcXM2T2F5V0hyRzV5WmUwNTZ6cVFvRE5oemcxNnpHQ3NaZTBueHRQcFJueWVoajhXeUxGYnRFYzNQTG92VkRvU1prckJEUzJZcm5DTTY4UmVramJMdkhZLXZnQ0RjUU0zNE1BaG90NVBwOFNnUjZfSFg4amg0djZiWHFWNV9sV3V5NER4NHNLUjBZSEwxN0MwMGFNY0FsaFQtcmJzR1JCSVpXa2JmbktvM2tVMlM0cGdLSTY3Z09yVi1udDVFVVZzanhNLUJZZkNw?oc=5",
-      "source": "Upstox",
-      "publishedAt": "2026-12-17T01:40:54.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 27,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Upstox"
-      ]
-    },
-    {
-      "id": "news-1ihl5cn",
-      "title": "Stock market outlook today, 17 Dec: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNaC0zZWJ4aXlJR0VZQ0dldVpXVjZGbnBma185TEF3Um5JTXR4RXJGVXd5V2hOaHVjOE1QZkY0NkJ3eUR5NnQyenBEOEdCQXFESVNFTktMV0diNm1VTUJ6SDFYLXB2Y09ZZXdPSXRZenZQX19xUzlJZ1ZmbV9abWw4NkJua042T0JMMjRUOWdtdFA4eXRiRWlMZTNxOU4wX1NGOWRyMzNCYW12UDRDbjEtcWRKWndBbUFQbWttTk5iY1AydmFkYXBVejJlWlpBN0Q2VGEwUjNhTkROWW1GLV80SS1TNktibnRPbzl6UHlnQ1l0YWNpTHBOR0N3YTBWTzVjdTc1WFpGRFbSAY4CQVVfeXFMUGJGM05RTDFrR3JOc0MwRHZFUkRoanFvc0pCQmwtVUhIODRtSzkwVGNwa0tDVUZFLTl4Q1NRTjBWaUYyWFNvQl9tdUFpZUZxS2xsOTExbUR0ZTZpNUdUSmU0ejlNSlVkTnRCdUVuVkU0TXVuWld0SHJZTFJlR25fWWdKZ0NKblNReVByWk8wcjZFcXpaR1dIMDl5T2duWVNCbEVISDhsaU03aWV6eFkzblp2cDh5anlkYXJpeUZHTlpNbXotMzAwRFRyUUJGRnRuYU5lZDBlajlyY3I1OXhJZ3M0R3hYU1pDX1lKbzZvenNMV2NodWpoOE9SeWt1aUxTMVYtaU8yWllqNnJmT0JB?oc=5",
-      "source": "Livemint",
-      "publishedAt": "2026-12-17T01:20:49.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 27,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Livemint"
+        "BigGo Finance"
       ]
     },
     {
@@ -4553,24 +3530,6 @@
       ]
     },
     {
-      "id": "news-1s9wyuk",
-      "title": "Will Nifty hit 29,500 level in 2027? Jefferies sees Indian stocks outperforming emerging markets - Know full details - Livemint",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPVTg2UE94RTRhRFdfUFlEWmtTcV9QNXBrTnBmXzhlNFBMUjJqanlCay1XVE9HVnI5bjhjeWRXUXZYVm0yYmhJeFJmaXQxVk05cEQ2RFVOemVBdnZGZTRYc3gwUUNSWXRNMEp6bWFpVS1QQWhMUFo4ODIxLTljY1VLdWUzMzlKTndiMVlwS2VQa1RseVdYWjhIbThjSmNlcHdUMDJFelFpR1BiZFNvMUhHcUhTRFBJYjFXY0NGUGVyMk1ZRFFhcjJQakoxdHJnR19BbERCSy0tUW1kX3cwSm1hT0dBRWtqWkxwYUtEV3E4UUotLXd2QzAzdHVDOHBlOWVwQXhsYzY2a3hBR2c0cHgwadIBlgJBVV95cUxOckQ5bjUtSlhFUkdManNpR29jc2k1aHJnQkVKRjh2T1lhM2dFTW1qWW9oYTVYdFhhZlNlRk1jNGRQY3hUeUQ2NWlVSGdTOUJsbV9UNkpCR0tCbEh0cTA0bGowazBoOUdpejkwMmdBMXlkQ3RoT04tdXZZYXUxa285X2oyR3pHSzJYbWxQS3pwZkdsVHpnNWRTQ2hVSGc0dE16M0drQmFCZGJjblgxT3IyRlJNamFYMlhjQzloTk5PVl9BcVZwdDFlbmR3VlJCMVNFMmt0VjgzeHU5VGJsdzNSaHJsSU1fM1N3Z0t1VS1pMjYxZkVjUVd0LXN5UHQzS2pzMmNzQUxNaUpGZDJ5VEVEUDNqS1JiUQ?oc=5",
-      "source": "Livemint",
-      "publishedAt": "2026-12-16T14:57:32.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 27,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Livemint"
-      ]
-    },
-    {
       "id": "news-1faqqfm",
       "title": "S&P 500 to Rise More Than 10% in 2027? ETFs in Focus - Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeU5PczFNX0FEY0VqSnY0MFhmai04cjN0cmNXU1cyRG5IeWRTVXIxZHNScjNtNUNucGZoQ012elhUYlFQTWVhNGoyb1hkZUthXzI5TWlYemJTT0FuMmlFLV9yeHUwU2R3cVdXcHNxejBjcGYtTHZnblh0T1ZScTIybVVIem9Nc2M1VkdJ?oc=5",
@@ -4586,208 +3545,6 @@
       "official": false,
       "corroboratingSources": [
         "Yahoo Finance"
-      ]
-    },
-    {
-      "id": "news-1cs1gyb",
-      "title": "Sensex Today Tanks 923 Points | Nifty Below 25,700 | 4 Reasons Why Indian Share Markets Are Falling - Equitymaster",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRFZuaHZaQTUwY2lVbDZMSkVFRDJFX0ozaUUxM0RPZmc5QUlVMjRFSHkxcmNQWUN0SkRLTGJZWF9EVHFuM1MxZk5EMHNoLVhNajlKckJ1M2phekI3Yl9tdzQ2blVTTDdaSWhEOFZ2bkdhbUhkUWxlazZwUXYwWTF1RVBQbmtwb0dRaU9aVzcwYnh2RzVWQl9WdEZqNW5acTRvWHdrVlVRdG9YRFhWOURnUEF6LS1kUlE1U1l5QzkyRVRMMnFGeFliV3VtSlF0SWhGNHVaX2dnTlJPQ1JnazRrdHh3T0xVOGhGelVfMnJ3?oc=5",
-      "source": "Equitymaster",
-      "publishedAt": "2026-12-16T10:50:39.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 27,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Equitymaster"
-      ]
-    },
-    {
-      "id": "news-my8nfx",
-      "title": "India stocks lower at close of trade; Nifty 50 down 0.97% - Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY2MzcGk2eDg5VHVlR1NkUmRWSUlNcGpEVGtKVDlTQUxWRDJyOS1xOGVlUWszd3NpWXpBU0FiaHhnWUdzdFJKZUUyTGlRYURxcmVqZDJITi0ycUk1b20ydm1EMXNhRUlUQ1pfZXRYSzFqYVpYaW5jZTVSVzU1ZjB4Y09ZZF9DdFlhZmJCVGR5STQ4S1Utd1otQ2FCS29BVkpLSUozcGdQNnFRcFpWRnZVZA?oc=5",
-      "source": "Investing.com",
-      "publishedAt": "2026-12-16T10:42:52.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 27,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Investing.com"
-      ]
-    },
-    {
-      "id": "news-c70dku",
-      "title": "S&P 500 Heads Into 2027 With CAPE Ratio at 38.3 - Gotrade",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBKQ09IUnd2MGM5SWplR1h2MTRpd25GZHFFRjhzSjV4ekVUczltQ0NTVWdub0VRZWR6NDV3dzd0YkpqX1d5Wnc4VnpSUExmWjRlbzh0X0VOT1ZSSXQ2MUFaeHQ5LXNSV191ZXQzcFpoa21YS015VS1F?oc=5",
-      "source": "Gotrade",
-      "publishedAt": "2026-12-16T10:00:00.000Z",
-      "region": "US",
-      "category": "other_market_moving",
-      "relevanceScore": 27,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Gotrade"
-      ]
-    },
-    {
-      "id": "news-iu3vue",
-      "title": "S&P 500 Forward P/E Drops to 16.6, Below 10-Year Average - Gotrade",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sZkY2aG9Mb2diR1lmSHY1TG9Kd1dsRFhsOTV4eDlDbW44ZHYxU1ludUtMZE4yaTZiNmFLeEdYZUlXZklLczl0N0Q2cG1CQk1Md24wcnJoc1NNZjJuTk5KZGVzYW9IaGZ6VEZhcFlUamdxQnI5RmJqOGFSVnNPN28?oc=5",
-      "source": "Gotrade",
-      "publishedAt": "2026-12-16T08:46:00.000Z",
-      "region": "US",
-      "category": "other_market_moving",
-      "relevanceScore": 27,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Gotrade"
-      ]
-    },
-    {
-      "id": "news-1cbja12",
-      "title": "India-US trade deal done. What's the next big trigger for Sensex, Nifty? - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcnJSdjdFUWh4cjNiQjU2RG05a2htNC1aenNKOEwtdDlsaG5yanlBZEdocm56UWdVY0xhZTRDRFpOcWk1LXVEeTE2UGREQTAyc3V5dkk0b2xlX2pjemtkSTluTm1mT1pNVjl5OXZ6dkpLajc5YnVScUc1ZFdxbjB2cjBtUGtUeExRN25KaHRIVkUxb3ppX1dTMU9oTUpvMnQxMEFzcjNRZFpweGZ4SS01NnRqMG5hR01qLWtBOS1ONjZDWmNuc3ZKMEkwMGRlUVh6cDRkWF9mRndGQdIB3wFBVV95cUxNdmd4dldSS2xIM1RVeWFTZEZnZkRKc0dnZkJfWXlqalVnblNsODB2YS01MU5RNlJkT3Z5Snhnb045TlhaSm5Wbk9hcF9QWTJSWWNDVjllZ2xXUVAtVzZqemZWbWV6RUtUTmRLOWFvWFFVQkRpLUx5YktPem54WDV5a3hmaW5naGE3WWp4VGZFNnpvZ19xWmRJQ0J1OGxkeHM1d2hRakRwYlNoYkRZbjNoVmVJajY2WVN3SU96UG80RExrSzNqUWhBeU9rc0NnNHR3Vko3ZXBvSHBhR0pVRWl3?oc=5",
-      "source": "The Economic Times",
-      "publishedAt": "2026-12-16T05:15:35.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 27,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "The Economic Times"
-      ]
-    },
-    {
-      "id": "news-7x02zu",
-      "title": "Stock market crash today: BSE Sensex plunges over 900 points, Nifty50 goes below 25,700; top reasons for - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPbWZSbC1CRGNnOGVXSS1pT1NtR0lZdXRiNzN2bGhoWFNJY05meWp1OFk5SUtpdjFpR0JiOFBtZnY0d3ZUbFI4bnptSERTX0RKS2VHeWtqVzNpaUo3MnBoQ2lqck9VX3hhVjJpcUprdVN5MlRJNWxVMGd6X2xHNl8yWk1vZC02LUZnYmxmYlcxbzJPeTkyUm9aZ1hXbGJNYVMzWTNVUk92TUZaSzd2Z3MtRUVZeGFVLXdOTzBfVzNXX0hyOUZ2a3FVNUZwTXZxRWNKWi16TkVuYWxOaGQ3SDdqYnhWT2hvQVVDV0ZYSE5zUzNIU1JsUUdyOUhfelJzNXZsdmtHTGNKV3FxQdIBjwJBVV95cUxQczBpY2pFM1VWVm9vbEg3S1EzajZXMkRzdE9aalZzNmc3ejRSWHU2ck8xbVpGelhWMUpFS241YjB0NmdYNnJZY3lkUWt0VWVaWUQ3LVdlR1RpTjJmWE9PVmd3Ujc3eEtCVFdEY0NyMndkY2FyM1Z5Wm9Na3I1VlVSa2tVN2lHamRYUlVvdElXNVJSY1NXY0E1U1BiZWhPNW8tbC1pZVgzRXNYY1BPTjVmVEdWcnhFYTRWcnFiWmtmMTVUN3Nza3ExU0dWdGQ0WS1XaXpwMlNiTnZQRGVqNENfSFhPU2VWNmtSMU8wc3dRWnFieWNKQnJWTEcxTUprXzZnNWo0VXBEcVJ4MWZWU2ZV?oc=5",
-      "source": "The Times of India",
-      "publishedAt": "2026-12-16T05:04:00.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 27,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [
-        "BSE"
-      ],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "The Times of India"
-      ]
-    },
-    {
-      "id": "news-ejnw40",
-      "title": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Steep Market Loss On Oil Plunge — SPY, NVDA, QQQ, ANT In Focus - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcWR0TDZCSGQ2RmtKTDRwRTZWZk4yY2hPZkUwWFIwWktZQWgxb0k5ZzAtSFdsUUJiWVpDV1MwZE9mNlZpSHl6bUlTdnd4VlpnUjZMV0xlT2x2aFMzMm1aTXBlbmtXR19EcXhzT1h1RWQ4RUxhZURWQzZWVnE0MVdiMkExeloweVlsenBNNVJGV19LbUE?oc=5",
-      "source": "Yahoo Finance",
-      "publishedAt": "2026-12-16T04:50:00.000Z",
-      "region": "US",
-      "category": "other_market_moving",
-      "relevanceScore": 27,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Yahoo Finance"
-      ]
-    },
-    {
-      "id": "news-1hd5oqk",
-      "title": "Sensex Today Tanks 736 points | Nifty Below 25,750 | HCL Tech & Infosys Top Losers - Equitymaster",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdXBxa0VkLXhyLVN4blVvelE1NUNfbnpLUURTUkk5TV91Z3YxbXZHYkxZMURlcTV0d1pXc29qZTRMaDN5WXdwaDBlZlE4Yi0wYlZmZHI1cjZUQmZEd1pXcFk0TGVkaTZWdmlZR2Y2elRJd25lOERVajBRN3ZLQWxWbTJLa1BSdGJQOWlCMUZaak9veWdNVWEwcVFwSENZWmlYYnRvZFdiZ3h4Z3FIeHJ2VmYySzd6al9OVlRqU3lYNlhaaHRyU0tjWjFOR2Z2MUtFMjRFS3h3?oc=5",
-      "source": "Equitymaster",
-      "publishedAt": "2026-12-16T04:43:05.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 27,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [
-        "INFY"
-      ],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Equitymaster"
-      ]
-    },
-    {
-      "id": "news-1kq2nqd",
-      "title": "Stock Market Update 16 December 2026: Sensex Fell Over 250 Points; Nifty 50 Below 25,850 in Early Trading - Kotak Neo",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOU2liNmhCcU9YbWJSTGJEQVFYYS1kb2RicHBOTTdBbDFKNGRjTVVLRFNKdF9fOXhMZl9IOGVaREs2cDMwSDhJSUd2b1o0Y1BfT3REdERPc3djZzd2MldCdTlvVHJyQ3VnclozcUNGOTlqTUlValVxLUNVanRueVU4eFNDRnJMX1JpMzNocEs4U2dnUUFTQ0xHanZvd0F4WHBHNlZwcFNVdEY0VU42YUNLcXlSWS1tblBIYzNVdW83T3p4cG1yTnB6cVJ4U2RXeE9fRFZET0FBZldlM1ZQTVE?oc=5",
-      "source": "Kotak Neo",
-      "publishedAt": "2026-12-16T04:38:22.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 27,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Kotak Neo"
-      ]
-    },
-    {
-      "id": "news-q17xm2",
-      "title": "Indian investors pull out from domestic stock market as foreign capital makes record comeback - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1hakNxOUc4alJpRldyOHFHVDZlMktCNlM1SnNLME14YTVSRFhtbktRYnljUzNGVTQwNmIwdkw1Y0twaW1PTTdmTmRrTVFKZUJKakh6S2Y2RW9Ob0xJV1lmbTlaa3R1WlVIQ1VGZk43UV95cDRSMUJfSHJ30gF_QVVfeXFMTW8zY05sOVRhdV9UTlZXcHgwZm51NnBaOURzZGtNS1FwSmd4aGF2OHBBcFZXalBFVXdGVnc3cEFIellkQXBmODFCYUEwVFlYQlFOODFiM0ZBN1FiTWhudXFGc2h0S00wQXhDeVVoRTZIZEdvT2d5TXdWSUVjb2VuOA?oc=5",
-      "source": "CNBC",
-      "publishedAt": "2026-12-11T07:02:01.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 27,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "CNBC"
-      ]
-    },
-    {
-      "id": "news-1aqah0o",
-      "title": "Watch India's Stock Market Bulls Retain Upper Hand After Rate Hike - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcHB1OFRBQnFmRHgyYWpYMlc4ZVpMWnpHd09YcFRVSGZXRUs2aEhnaFJ2ZjRJcThiWlp2V3VvclB6ZXd5UVBzNXRiZnQ1M3dnUUtWTGl6OTgtSUNKZzNfTFZvOGJRZnNfYTktazRsRUVUUkxSRUhtTTRvZnZ2bEhtcUxiYXNJNkxLaXNSdGpCTVR6VFRoWGh3eHBRS1g2M3VzcnA0NmdqRzRjMlFt?oc=5",
-      "source": "Bloomberg.com",
-      "publishedAt": "2026-12-07T08:00:00.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 27,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Bloomberg.com"
       ]
     },
     {
@@ -4809,303 +3566,11 @@
       ]
     },
     {
-      "id": "news-8ebeaq",
-      "title": "Hyundai Motor India shares: Can upcoming SUV and EV launches restore lost market share? Here's what Motilal Oswal says - Livemint",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQcDVtYlhnZUNVVndoejlmb29xRGx0SWJxSmNlNHJJeWJkWTN0RmJpWnNRajRhcHdGbjlRbkM4QmEyMnJVSHhvZ05Ic3hMemM1SlZmRUpBMElvYWNVVXVaQThMbFJtMENsanZpR1JOcnBfUmxZR01YNUppUS1KMExodGV1WjhITmcyRjlxU2dVTDVOY1ZoeHpFODF5RTFEbFQ5Tk50dlBDV0NaaTlLczdEcV9OdjBvMXNWM0RSR1NMbF9md3FlbnFKZHNrdkJiM3Vmdy1lNEdUc3g3ZGJ2NkhFaWZJNngyclN0VHh2RS1VT0RJWGNWOTVSa0FIY9IBgAJBVV95cUxQSm14LU14N3JvOXEwN1dyNWpKbEUwYjhCRER6WWdqb1lfX3luNTQ3bm04Y3RyRVBFYTg1V2FZUS1ReWtwVEFEVTNMYVItQmFySGVIaExfN3o2UUUxM29wWW91UTJoS2FXZTZkSWc4WDZ5UU83Rm0yTkJjQ3J2aDdrbHYwdzRpN1ZKbUtXa1dtZEdVbjZoRlk1TDg1STZwR1RyRWhEZTkzbWo5MkxoaVpIUTZ1LWZFRFdiNV9qczRDX1VQLW9RaEFFbHhFRWR1SkZhNGszNVlFQmVIVmF4ZGVUQjRDRmFzZjhjS0llTUdZQzFMbnRCWS1XOGV4SUpJc1Ez?oc=5",
-      "source": "Livemint",
-      "publishedAt": "2026-12-17T16:25:58.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 25,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Livemint"
-      ]
-    },
-    {
-      "id": "news-9c1thl",
-      "title": "Why Europe’s Central Banks Are Cooling on Rate Hikes - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORmc1RlRtSnUxNTF5WTdQdk5aNnR3ekNzb050bThoWEpsc2hGSGdZaHpoQkhOZGxsS3dlOGNRS3NuWkZtZVBUdGVsV1VBcXVOaWNtZUpWV2JDU3p0U05uZjhDRkxQakQ4VjE3QlhwYnloZGlwckYxNUpVNzZvRW53U2V6a3JtY1IxMTJFdHlFTkc?oc=5",
-      "source": "WSJ",
-      "publishedAt": "2026-12-17T14:52:00.000Z",
-      "region": "GLOBAL",
-      "category": "other_market_moving",
-      "relevanceScore": 25,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "WSJ"
-      ]
-    },
-    {
-      "id": "news-18vkn09",
-      "title": "The Stock Market’s Biggest Problem Hasn’t Changed - Investing.com India",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNb2JkdkNsTF9qXzVwQ2p2c2RKYUpZWm5fb0c0SmNGNkVpR0lCQjlXMmRRelYtUUVjYkJWaWhlcmt2Vmp6NHVVQ3VHLXp3LUFDdXlFYWMxSXhoVzdFS0NveWQ1MGpTUlBRQ0pwWV83ZGctX0pQNU5xWFFTa05HVlc5blF4WTlVMGVFNDl6a081aWpKNjdGVFE?oc=5",
-      "source": "Investing.com India",
-      "publishedAt": "2026-12-17T14:51:30.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 25,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Investing.com India"
-      ]
-    },
-    {
-      "id": "news-1rl0omc",
-      "title": "Can 10 years in the stock market protect you from losses? | Investment | Stock market - Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcExxZGFOVFkydjhzVkdQQzVLSWdpdmZPS0M1dGFyN04zcXRGNzBGNkJvRk9Nd3U5VmpjVWxHdWR1MUNDVW9TZFQtOVVKbzJxXzAtUzYtSExKd0JCTlB1Y0haMHdiNVBVaXRsU1d5SzNXUXBGbkgyb01tWjUwcTJlOF9uUzJXbWl5QUZfOHd5MW5CU05GcGJ4QUJCSVRJZE1OMGdpT2tjY0VFaUFlYkVOZUVpeUhMRmRlYUl0UlFSM0s4RmFxX0Q1Tm1Icnh1S25EbTZ0clVaVlpEUHFhS0HSAeMBQVVfeXFMTTAwWlotel9xQ3hBR2FGY3dkaC1IT0xsR1JIaXBQUHFtbXdzSjMyWHVNZGZzdldHZ2hwY0JiWjFnQjBqNEozdWhhb1AzTHdoazVyeVVEZ0thQTZFVHF0NzY1aGxwY210Y19oeHY4eXAtQXRPY1VGOU5jTHdMWTdzTldFM3dIY1ZVdjVBS0l2clpsYWZ0MnpxRXJHcmVWbWVnR0EzRlp3MlVqSUtZdXQtQXFENzI2RzBvNDhEc1lkd1h1a1VYcDBEQlNIWVJ2Q0pKejF3aXRZTFZPVE14NDk4LWk5aFE?oc=5",
-      "source": "Business Standard",
-      "publishedAt": "2026-12-17T13:23:00.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 25,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Business Standard"
-      ]
-    },
-    {
-      "id": "news-1fu3pvv",
-      "title": "US equities offer Indian investors sector diversification: Putnam's Wadera - Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZUZydmZwaWc0c2dPMEZaMFZKdk9fMmNNQU1SOHE2Zlk3X1lLZmZIZDAyaW1hNHgzNTE0ZFJRMmNXNmk0V1U5RzdVTVRGWTVHa3Q4THplSFVLUzFLN1YwUlJ1SzBSMGZyb0hFMk1IVVJKUUtlaXJFem15RjF6UmRIOWNjczktQ3k5aTVJMFNHeklsUXNwSzBNU05YRUJQWHdFMk9DajByQnpGbHdzaXhmREhhQk44b2FTOExwekFYem4zbWJXSkpSalVPX1VTSTk2SkNQQW1MVdIB3AFBVV95cUxQczFEbFUtM1RDY2hrMHFIZ05rSTRsdXJueGtwZ2tNU1BZVUljdC1vZS15T1hXYTl0enRlTUhick1SNlhNM2Ytc0JDaUZ6RWRfNklkQXNHeXdmckVZSGRsWW80MWw2djNTNk9reFZja3RKSEhsRndHTEFocjBnT2tpbV9aT2U1dHhkcWdXeFhxNVNFdmRuQXd2M245NU13N3Faa0F6dkpjS2oxUEpxc2x4VWN0ZGIzd3JKcThCUzB0bFR3VXloNnQ5MGhqQkRuM3ZNTjliUmVTVlRGYkpk?oc=5",
-      "source": "Business Standard",
-      "publishedAt": "2026-12-17T13:07:28.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 25,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Business Standard"
-      ]
-    },
-    {
-      "id": "news-w2nmdm",
-      "title": "Asian Paints (India) slides Thursday, underperforms market - MarketWatch",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYjFVM0p5WkhEa2lvXzU2X0RWRlJjYWY2b0FlZmpadnNtQUkxWnFqajh3dTVvdldObmJHc21jcF9Cd0VUYW1JUDRqVFZ2Vlo1RmMwekVHUGxNejlRWUtyMUJZSVpyQWl6ZEp0bW10b2E3cmQxTXhyeFBucFlpMUdxVWhwOEdCaXJjUC04M1pSYUstaVJZNWp3Q1Y5Q09panVmZFlTLWRZMDNmN0laeUo3eg?oc=5",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-17T10:32:00.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 25,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [
-        "ASIANPAINT"
-      ],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "MarketWatch"
-      ]
-    },
-    {
-      "id": "news-1zptxc",
-      "title": "Carlsberg IPO Review: Date, Price Band, Issue Size and Key Details - Kotak Neo",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPR2V4cnl6TmdwWDJDMERaemZseXJlazN5b21OZnhxbDktOVo4YUZ1TEhtbmo1ZzBDNHpyaGNQd1NJMFVwZWxQWjUwVHMtdGxaZDZMQTRQMFRYQ0NPaWZEZEhDY1pjVm4xb01oeldManQ4cXdHNGF2UGU3M2FCdmtOc2l1RldTdUgyanpaeldEYkRLanBtOUtiLUViYUZWeFBs?oc=5",
-      "source": "Kotak Neo",
-      "publishedAt": "2026-12-17T10:26:22.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 25,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Kotak Neo"
-      ]
-    },
-    {
-      "id": "news-dp5xf",
-      "title": "Willing to pick a Tata Group stock? Tata Motors vs Tata Steel: Which stock to buy amid Indian stock market's rebound? - Livemint",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNRlZxLWVyeFBwdVl0bDZRTTBkc2ZPUFJVSHlYaFJQOFZ5MnZHc1o4V19PSGdTQ3FBT1A5RFczdEJoc0VYTzJQcjdUeG0wUVIzRzMxamtBQnpoSnpvRTd5XzdVN01QNzFBdnB3c2s4dHg4U3AweXpVWnlEc1hCb3A5QVNmWFp1dFBUQTZnVmdMV0ZVTXYwaUd4ZDlDV0YxM0h6U19Lazd2NFl5d0g0WmMtNlJaS0txa0FjTC1ZdmpkWW9yalpxMGk3LVdRMy1ka0hTa3NjMXNkLXZhU2Q2ZXNjM0hUbFc0d3k1TEE5LUJjNkU3UjdqRjdQNGdIMXpZVGRnbmswQlN3cUxiQlpfQ0ZMd9IBlgJBVV95cUxQcmlYR1o5RW1tZjZzNVJDMnB5QzFoMmNYdWZNYTRlblp5RnZJd1ZyRGJjc0RYY2NqZm9vZUxwM3pVczZOaHduc3BpWG1Kb2JaQnlvTWxNdFB2bEZhTFBDLTFtN2drTXdabElEam9ES3VOVGZVRUZEMmJQcTlKTW13TnlCSDRDbEtUdGlJUm5MU2dDUDI5WWdUcFRPOVJfZ0tLMzNDeUdEYmhXTzZDM0N5cGc1blE3M0NOOW9Bby1pQkRyV1I4OUdrdGw5YjFOSW44VWpkNEJHSHktOE85UWRtUVdIckJwRzFFYmhzd1dBUFNqRXZNNUE0d2tJeGxVM3FaMjlDQVE3VU84dHd6dTVKZUdJU1ltUQ?oc=5",
-      "source": "Livemint",
-      "publishedAt": "2026-12-17T10:17:58.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 25,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [
-        "TATASTEEL"
-      ],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Livemint"
-      ]
-    },
-    {
-      "id": "news-suo5sg",
-      "title": "INOX India Limited Share Price Jumps 13%, Hits 52-Week High After Credit Rating Upgrade and ₹500 Crore Investment Plan - Kotak Neo",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdkdUd0Y4QVhqd3dQLXY4VWRtc29rQzYtMnhvZXVnNFRZMEQ3SDl1QjhHQXM3ZFpXbDdQNkxXdWJtTGVfM1pyUEt5bmpjTl96Z0p5YXpoVWc0c1VxeXd4ZU9oMERKQmRDeHJxaUxyRHZtMGM1VmlLdl9uQzlSUzFhUHJuUVhZNThRTUNDZllETzd0dFJGdkt0SW9iQWpkckV5MkpTNlpUSUdoLW5EeFhFX21QeGlGR3RPRjVkQnQ4QzZlQlZES2JiY0ZXQ3R1endlWGk2SzVBeU1mREY2Z05adUl4M2tadVkz?oc=5",
-      "source": "Kotak Neo",
-      "publishedAt": "2026-12-17T09:57:46.000Z",
-      "region": "IN",
-      "category": "banking_credit",
-      "relevanceScore": 25,
-      "relevanceLevel": "low",
-      "reason": "Banking / credit development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Kotak Neo"
-      ]
-    },
-    {
-      "id": "news-ro8tdm",
-      "title": "Carlsberg India IPO: what’s actually brewing for investors - Livemint",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcHRFZHkzU1dnN3drRTc2TFo5cHg5MXVXYm04R1BCN0txVDBNZW1zMldWeEhhLXBtMGFvazJud0FJLTVrVlpFN082dTMtTWVvV0stNy15bFlqM1dCRGdYUV8yWmFVQjN0cjJpbGlyTGJablJLY0tuZnBPamFTZ2tUZUdoQVJ1b1dLbmVfZGM3UF8tU0xVV25Ndll6TkJJVlZIRXJSSDVBM0RENGM2VXlhVWw0TXY5Q1pmSW5NQWt6dnBlVDFFcVVOd1p1Z2lQUdIB0wFBVV95cUxQMERsaGM4LUNQTDhlbkJHYlZKVzZYZ3VHVHZvX29wTGl3UTJ4OXNxWUdLTkV3VzJnS3MwdEpJazRzN3hvcFhkTTBnTnF4dWRJV3hOOEJjMUhRV3pPSVJZTUNMUmt4QW9nbGs2ajVjZ3BCcFJHc0xhVE9oY0hxelBoQWVpZ3U3LV8yUU1qUWg4bjlEaXlJTWNtTWZmWWlYcElNT1RJZUE5TEV4dnR3SG5JOWJnNXhSY1VLSTZQYkFSSGZPelFVQ3ZkRERoMVdjeTJFZzNB?oc=5",
-      "source": "Livemint",
-      "publishedAt": "2026-12-17T09:09:49.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 25,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Livemint"
-      ]
-    },
-    {
-      "id": "news-1o6egp8",
-      "title": "Why Stock Market is Down Today? Key Reasons Behind the Fall of Benchmarks in Today’s Trade - Kotak Neo",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByWE04WVJrYm56SnV5ZjhHRjU5ZnE1SmNmVXpnenQ4V0FPODFLR3ZyNEJOVXdFdVVPVUs0V3pVT3ROdVhkRFNlRUVNeFVvYjEzZVhkbVBnTm1XNGRpRDhUNFhJejRoQWllQmVDWTFtQjA2WlMzLS1xTDA5ZHg5UQ?oc=5",
-      "source": "Kotak Neo",
-      "publishedAt": "2026-12-17T07:52:47.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 25,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Kotak Neo"
-      ]
-    },
-    {
-      "id": "news-2p6ogi",
-      "title": "INOX India soars 12%, stock hits new high on healthy business outlook - Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVXo0aE9kdDIxRHpZZC1aSk1fbDRha05LUG02LS1CYXpPdm1iTFlrbHZMYW03QjB6Y3YxSkZ6dV9semRXQ1FwQzJFOFJndTVLMk1ZY3NTX2dBVVJaeW5RX2MyVHh1dE5hbERFWDlVdzk3a2ZFTEkzbExHUVZhRWhoX3FJei1nVDJKS2RITERjWlFhc2RpcHo0Tjc1YUY5NThBVjREVUFEclJnOER2amsycFlXVjZVTmtmNVZCQ3psaEJBRGozdElRY0VUSDFtSkHSAdQBQVVfeXFMTTc1TDhwckJTa0R0eEJhdG5ENW5YN0JUWl9kX1ZCdnhNT3RCdHkzNU9Fd3hUSl85R0I2eHNhbFdvS3FTQjgtWjZtNXZOc2pwOVg5YU92Mmo4cGRrNndkMXpjQzlzYkN6NUozN09hS0pGN2ZfbEpIXzdIaXlLT1ByZ252LVYxeTk1aHQxdF9NQnFvdnMyM205RjVQdGxkaFRVS1pDOGJYckN3QkpZZFVNWVBRbzdkdWtscVhmbms3NGhvRlhVVlVtSVZTa0FEVlQ4ekVTNHI?oc=5",
-      "source": "Business Standard",
-      "publishedAt": "2026-12-17T06:27:11.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 25,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Business Standard"
-      ]
-    },
-    {
-      "id": "news-17l7lxd",
-      "title": "Carlsberg India IPO vs listed alco-bev stocks: Which is a better play? - Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYVJQODZFVDJQWXlHR21fUDZqMWNLSXBwZDlUMzU0ck1NcmtLMVBrMENrd29uV09oSDFoTE56X2hlWVEwOU5SYmZKLXNucnMtOTVzZDdTZF9WQUx2SzFFbThqb3FmUWU1QWlGS1V0UlJlVm45UmRaVTA5SVdUQTFEbndILWhPX2J2U1c3UTVWTzg1WGw4MzN1eThhNk1VeGE5eFNVTklWRmNVbkFoa1JFOU9SUGFyQjlWVlVCbVo2ZXZKSmJDQ0ZSMnVYMHJjT0Zt0gHWAUFVX3lxTE5ISDNndlczV2JCM2JCZlVjV3J1SlZwaU5ReUxaZjB2bGswYkV2TDNQTXBieERFZGRFbm1TQVpLdnFLYjVEZm1ocEpfMy1aaDYxZVM1bWV5UTJOa19zZDVnMGNYcktjdjZDRWlndEJkeExiSWE0RjF6Z2t6YXRNUEZMUjhoUTBucEZSU0h2SGVOa0gzME5Ec1A3NThJOTVSS1IxWk81S1VUbm1LcXlZZUl0SWVpdl9HaEM3YWZxcUI5dVFWcEtRaWVxemxaY01pY0x1VTBGeVE?oc=5",
-      "source": "Business Standard",
-      "publishedAt": "2026-12-17T05:56:04.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 25,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Business Standard"
-      ]
-    },
-    {
-      "id": "news-1doc3bh",
-      "title": "Stock market's biggest risk in 2027, Wall Street rally, Carlsberg India IPO, mutual funds in November and more - LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWlEwUUt1aVBEU285Y3VLNzVlcWZSaC1VczduYW9zQlJhaTYwbGpVM0tjbFQycWktNTJBbnNKZUxRZ2dra0FKSWtNWjRXQnJlbXI0OXJzbnYwdDBDdmtGWjIyT0daM2E1Y0V0V1lGZnExYVZvYUw1X0VPWDlYZUpicjlMZjR4TjNUWFA5V01sbXhLSjU5UENlWGRxc1c?oc=5",
-      "source": "LinkedIn",
-      "publishedAt": "2026-12-17T05:27:37.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 25,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "LinkedIn"
-      ]
-    },
-    {
-      "id": "news-ipluir",
-      "title": "India Inc Likely to Raise Over $60 Billion in 2027 Through IPOs, Secondary Sales and QIPs, Says Goldman Sachs - Kotak Neo",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVmtMRHBNT0JhZTBaQk0xWTFpQTJDaEs1OHJ4ekVuUTNRTk1QbXhoS0dVdUREc3d3Njdsa3NpeV9jSDJKcjB0NUhxWk9zaXk0YXJId19oZXFudFlWMDNrMjFiN2ZBOTc0RUdaUW9qYXhXSkVnVmFIRFpJQ1JFVXQ2SHRjdFY4Mm5ZNVEzQ2JNdGlTUFFGa2FXaExzU21uQUFSVjgxSVo1Yk5hWDVUTHZmS3ZYZGpYTDVuU2hLRlZaaDAzdVlCNmZ6a2lySWhWeG4tUTZKaGFUbGRhT3VxVVN6SDBzaw?oc=5",
-      "source": "Kotak Neo",
-      "publishedAt": "2026-12-17T04:13:17.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 25,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Kotak Neo"
-      ]
-    },
-    {
-      "id": "news-z1uewz",
-      "title": "Weakness ahead for Indian stocks? GIFT NIFTY futures hint at subdued opening on Dec 16; key things to track - Upstox",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQeExuSWpoN1dEWjlEcHZnNjN5a051U2JHanZ4UlBpV0poRUtKOTRxNWR4OTktcTdOaHFsSm1DUGdZTHhraXBPVmxpV2dmcjNKSDJleVVESGJzWk1lUHhOTzE1a3gyWk5hSHA4Ql93cGdvWnVhT1Rja3JCTVdKdnZ1ZzVfWFZhSm43WU40aXZuR2xFU3BfckdfSnV0VHV3X2ZiaUdQUm53bk1rSGlOTUxwMm1KOUFfZS1QYnVnN3J5NzNRVGphMms0czlERExvZUFZakFvWk9UdjBGUXRBUkhYN2k2SzZ3UGNUakZ0czFKVml4UFBiSldF?oc=5",
-      "source": "Upstox",
-      "publishedAt": "2026-12-16T01:34:20.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 23,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Upstox"
-      ]
-    },
-    {
-      "id": "news-46dc95",
-      "title": "Short-Term Treasuries Advance as S&P 500 Slide Spurs Haven Bids - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcHUycTdlenNydmVzcG9IMGVHMkFYMTA4VVVMOFkyd1VReE9SeTRWTFN3c3BzSzhDcXc3Sm03Szh1TDlfeEswdW9Jdzh2WUlGRHRCSGVjdlp4d2o1MDZEVUZUdWprRGY2M3VrTXlHQURqQnVEbTBaMUhvUUxCTzJaY1VvdzlmSkNnNzJuUlNqLWluRjJzNFRONnlpOEU5Rm5YQTk2bFZKR3VldUFEMUFmZ3ZBUlA?oc=5",
-      "source": "Bloomberg.com",
-      "publishedAt": "2026-12-15T19:31:05.000Z",
+      "id": "news-c70dku",
+      "title": "S&P 500 Heads Into 2027 With CAPE Ratio at 38.3 - Gotrade",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBKQ09IUnd2MGM5SWplR1h2MTRpd25GZHFFRjhzSjV4ekVUczltQ0NTVWdub0VRZWR6NDV3dzd0YkpqX1d5Wnc4VnpSUExmWjRlbzh0X0VOT1ZSSXQ2MUFaeHQ5LXNSV191ZXQzcFpoa21YS015VS1F?oc=5",
+      "source": "Gotrade",
+      "publishedAt": "2026-12-16T10:00:00.000Z",
       "region": "US",
       "category": "other_market_moving",
       "relevanceScore": 23,
@@ -5115,16 +3580,16 @@
       "corroboration": 1,
       "official": false,
       "corroboratingSources": [
-        "Bloomberg.com"
+        "Gotrade"
       ]
     },
     {
-      "id": "news-1cb7zxk",
-      "title": "Sensex, Nifty fall for second straight session as banking, realty stocks weigh; India-US trade deal in focus - DD News",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORDVPNnRuUDJ6cU1CRUJLLUc4OXBFTGMxOFFhNnN1MndGc1dxTWlDdndYY19MeDQ4b296QmhnME8zaHFjbG1ZSVZHT1J5RVJicVQzY0NCekxndk5VTVdtdElabG9ZdkF0UjRjeVRndld5ZUR3V05vMXhNWnpHeENENFpERVN3TXpLRzg0cXN4VFgxNkpwV0x1dG9SaDQyOHZheTYzZG12cjFTVjdULUdabEJBdVIyaGQ5ZTRudl9wWUlmeXNGOUFLUV9MWQ?oc=5",
-      "source": "DD News",
-      "publishedAt": "2026-12-15T10:43:00.000Z",
-      "region": "IN",
+      "id": "news-iu3vue",
+      "title": "S&P 500 Forward P/E Drops to 16.6, Below 10-Year Average - Gotrade",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sZkY2aG9Mb2diR1lmSHY1TG9Kd1dsRFhsOTV4eDlDbW44ZHYxU1ludUtMZE4yaTZiNmFLeEdYZUlXZklLczl0N0Q2cG1CQk1Md24wcnJoc1NNZjJuTk5KZGVzYW9IaGZ6VEZhcFlUamdxQnI5RmJqOGFSVnNPN28?oc=5",
+      "source": "Gotrade",
+      "publishedAt": "2026-12-16T08:46:00.000Z",
+      "region": "US",
       "category": "other_market_moving",
       "relevanceScore": 23,
       "relevanceLevel": "low",
@@ -5133,7 +3598,25 @@
       "corroboration": 1,
       "official": false,
       "corroboratingSources": [
-        "DD News"
+        "Gotrade"
+      ]
+    },
+    {
+      "id": "news-ejnw40",
+      "title": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Steep Market Loss On Oil Plunge — SPY, NVDA, QQQ, ANT In Focus - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcWR0TDZCSGQ2RmtKTDRwRTZWZk4yY2hPZkUwWFIwWktZQWgxb0k5ZzAtSFdsUUJiWVpDV1MwZE9mNlZpSHl6bUlTdnd4VlpnUjZMV0xlT2x2aFMzMm1aTXBlbmtXR19EcXhzT1h1RWQ4RUxhZURWQzZWVnE0MVdiMkExeloweVlsenBNNVJGV19LbUE?oc=5",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-16T04:50:00.000Z",
+      "region": "US",
+      "category": "other_market_moving",
+      "relevanceScore": 23,
+      "relevanceLevel": "low",
+      "reason": "Broader market-moving development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Yahoo Finance"
       ]
     },
     {
@@ -5155,83 +3638,11 @@
       ]
     },
     {
-      "id": "news-17o0gmk",
-      "title": "Nifty In Red, IPOs In Green: India's Stock Market Has A New Winner - NDTV",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVlpPNDBPck1jaXcyRTZBR3ZqU1p4M0lrOUxrQmNWNlZvQjBGeGFPNDBRNjFXcHhseW9fbWotTFdSM1p2di1oTU5SVW5VQzE2OUxxbktFSjJORk9qQ0JPb19yVEd0emdzTnJNLW1UN09DWUF1czZWcURpOW1CNGNpbGRVelF4VFRGNGlBUTNfUmQ5dFJqMU1vU0FhTi0yaW5UX0VQc0dGZmRtUdIBsgFBVV95cUxOekc4Qnh2RVF5aUZ1VDZsQ01wZW5zVlBjbDJsNEQ0TUl6cTVYZDVUeUFlS3RBcVhsTWhvOFhpaUx0OHhBZmtkMGZmenVFQms1X0JualBncFVLRXZrNGg5eVN4YU92QThTRVZMS0dXVGZsWU1uOEgxd3NPdVg5YjZyUlhwTTRmdlBid1lKUUlSQ2gza1NrSGF4NXlKdU9IN2hZTTR4QXdjc3VRLVYwdTNGV3pR?oc=5",
-      "source": "NDTV",
-      "publishedAt": "2026-12-15T05:38:30.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 23,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "NDTV"
-      ]
-    },
-    {
-      "id": "news-s4xion",
-      "title": "Indian markets open higher as Nifty crosses 26,000 on India-US trade deal optimism - bfsi.economictimes.indiatimes.com",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOclNGeVVJNVhuS2ltbUI0cTU1RFRzU0JaSVk5VFZFdWJ3MEI3U3p0ZXFNSUtxVW9oaGdnOXRISjZGWDFkak9iUzZacHBHVUdac0JmRnRGbmNPUDFZN1BfZjV1X01iRFMtUEVNNjNNM0p0bDROZjJjclRzZ2hXNFREQzJFcGJ4RVlKQktGSTYySERkT0tPdEFrNkV6dzlnVUtkTEowT1pOXy00Zm8tbW9TaWJMTWZoenBvMjk5UUhoZ2cwS2VDLVpFYkJUV2c2MnhteExMektxc05md9IB3wFBVV95cUxNaVlEcDViallmRFZkQXJoUWo4TmJhTlRFOHlYTEZZSGNyVEpVU19Oa3pMZmE1VlNDMTA1QzdEMWtYRHIwSXBadUpQT1RnNEw5N28xVThJbGEzd1lxanNrZDZvYXdEY3gzcXFRakRWWTZGS0JHaExIOFRfYlZRZ3h0a1lRNVdURTRjeHNnUktYN0JLNXdFWmxHQkdhaVI2QWJaYzdIYWowYWV6OS0ycVJaM2JEWGtXeDhqUnlhZ3hGdDNpTkJTSkdjOHpITFYyS1pfLTBvdkM5VWsxcWZ3TmJv?oc=5",
-      "source": "bfsi.economictimes.indiatimes.com",
-      "publishedAt": "2026-12-15T05:08:43.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 23,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "bfsi.economictimes.indiatimes.com"
-      ]
-    },
-    {
-      "id": "news-13hwz9r",
-      "title": "Stock Market Update 15 December 2026: Sensex Gains Over 200 Pts; Nifty 50 Above 26,000 in Early Trading - Kotak Neo",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNU3lSd1Q5NTZ0bWNwVU5mVmxqM18yNHlPeHY2b01DZXAwdDhRUHQxd1Z3S0R0XzRLMjRiTDJlVkZTaTZDelhQMEp5RE04V01DTld1SVliWUpRVktWVGJQclNSRzRSVU1TRTlTZW02QWVVelRxa3JJaVM4clJRRUZ4MFhsQmplVzlKTWxWa0x2RXYzYm9rSlRDY1hVc0tQNGFTci1IeHJHbTliM2VaRkxqQUJwYWRnREJyY2NpZjJscng0dDA5cXR6SVJJWFozLVVCY280VDg5cnlmVzA?oc=5",
-      "source": "Kotak Neo",
-      "publishedAt": "2026-12-15T04:31:52.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 23,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Kotak Neo"
-      ]
-    },
-    {
-      "id": "news-115f94r",
-      "title": "Indian stock markets cheer interim US trade deal, Sensex jumps 300 points in early trade - DD News",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaHJiSGxvWGZKU2FhYm5OWDV1NEpNMXBHZk9EelV0bFlWcGlRUjhGS3ZzbGpZYTVfMDItZGF1UDl3UGZQWDhlZmFlVlAtNmtFTlZBa0YwVVZyazNYN1dPSFlLeEc3QXZSVzFsNEcxd1ZPdFNDZ0RIejZWS1ZteDFnYlBGNGhaRm9qbEJuNlRfMDh6VzU0S1RudExCOFh5eUtXRm5mNFAtbEFfbzA2VGd5VUtXZw?oc=5",
-      "source": "DD News",
-      "publishedAt": "2026-12-15T04:21:00.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 23,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "DD News"
-      ]
-    },
-    {
-      "id": "news-gbq531",
-      "title": "S&P 500 drops 1.2% after an early gain for stocks quickly evaporates - Los Angeles Times",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc0VwUjdqOG1fUGxCczJ3ZzdsOGlWMGdOemJuN1BwOUlyUjM2b21TQnZCU2duRUpBbndzaF9MeVREN2ZjMmZQTmRYSjBBbUo0RnRYcFFlTzhWQ3pvNWxBcDg1bS1sUElmb2NkUmZ2TFRkNUJvMGY4LU0tb1dwaXp4UEZxTWZNejNwWV80QVNOa0xHdTMySTZCWldOSmlHLTExaV8zRzZTSHExZ3lMWkF6bHRLcGVKR2I3?oc=5",
-      "source": "Los Angeles Times",
-      "publishedAt": "2026-12-14T21:34:44.000Z",
+      "id": "news-75348g",
+      "title": "S&P 500 drops 1.2% after an early gain for US stocks quickly evaporates - WHEC.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQkN0dUw2Tzl0bExrQW5RWVhYVl9zSXN5Mk1tNWl6NUhjaFFVenNKUjN5aUE5VWJjWGg0NVBvbW95Vi1mWTNPV2RmYk8zaUdGRTQxZjZDNEhjbXRvR3g1bWhOdDVWMkJEcEgzRk5wUFFKOF9ORXRCQkZURG9tQ3B1UzdzTkN3YVZTclVlWUNGLXNfRFFOMUdnaTREdVBZVEJYYnV6OExn?oc=5",
+      "source": "WHEC.com",
+      "publishedAt": "2026-12-14T22:30:21.000Z",
       "region": "US",
       "category": "other_market_moving",
       "relevanceScore": 23,
@@ -5241,7 +3652,7 @@
       "corroboration": 1,
       "official": false,
       "corroboratingSources": [
-        "Los Angeles Times"
+        "WHEC.com"
       ]
     },
     {
@@ -5263,24 +3674,6 @@
       ]
     },
     {
-      "id": "news-cqh3fm",
-      "title": "E-mini S&P 500 Futures - CME Group",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xWEJSUmxNNlg4ZmpIdzM0eUZFVzNWbDJHOU5RQkU4cnR0VkI4TkFZaWZUMGU4a3hDNXJnZ2pMTUpSWHB2RHJSLTNyR25sVzJnLUJVX1V6cTF3aFQzWmJvX3lXcXljZWNvV3NLdA?oc=5",
-      "source": "CME Group",
-      "publishedAt": "2026-12-12T18:35:53.000Z",
-      "region": "US",
-      "category": "other_market_moving",
-      "relevanceScore": 23,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "CME Group"
-      ]
-    },
-    {
       "id": "news-1vc61pd",
       "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil - The Detroit News",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdy1Ra1NZNk0yNWlya2VTQmVzcDl4LXVyYUNJMWQ2WVg2b2Y3LWdsYXNuaHJNUzNDY0xBckluYmE3V2M1ci1OLTBvWFlkcER0X2xrOXFnVkR3UU9RTGpLWXJGNG1VVlRyZ3piUEpiSEVXQURKTFhHbHRmVTNjdkIxNGlwN0p0cVZ4OGxMOXB0bGEtWF94ZWtsd1VtR0xXeDRVTlVKcnhXVVZRS3lPN2ZXREF2TWdYSk1JY2ZsaGZuaTlNYk5KNE10N3hFcG5SMkNZOGJV?oc=5",
@@ -5296,42 +3689,6 @@
       "official": false,
       "corroboratingSources": [
         "The Detroit News"
-      ]
-    },
-    {
-      "id": "news-qm2x6u",
-      "title": "Sensex Jumps Above 700 Points, Nifty Surges Above 25, 900: Key Reasons Why the Stock Market is Up Today - Kotak Neo",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSFhuSkJiQ1p6aHRjNlNGeERnd1dVTlB1S1V3YTE1aDFLdjl0VHBSVkRneGdaVzUtVjZzSzRIVVB0OXhsVlFhbDY5dW54cTdjRTk2SlhJbUhYcDZtcDFobzNXZGl1S3FUMlFzZ2RmRmZKZjNhajRrUkdIV0ViNnI0Nw?oc=5",
-      "source": "Kotak Neo",
-      "publishedAt": "2026-12-11T08:00:00.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 23,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Kotak Neo"
-      ]
-    },
-    {
-      "id": "news-1rkl00t",
-      "title": "US Stock Market Timings in India Change From December 7 as Nasdaq Introduces 23-Hour Trading - Kotak Neo",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeE5PRVlRWnJpbERCb0txWDBNel9IbW5iTkxuNUFEODB6enJ5ZG4xMW9kdE5tWWtGc3FKWXliSWsyRHpTSUEzbEZtdWN3MWpmc1A2NS11WFBlelBqaG8yQUFIZ1lVOWJLX1ZkUW00MHpoMERYSWVYZWdJMFA2UGdPdE1wWXJ6U3luaEVRbU5aZHBxRmx2aHYzdG00bWF4bS1kTHcxX1RJNmJHSXFTakFXUjkyWk91X3hoVDlJ?oc=5",
-      "source": "Kotak Neo",
-      "publishedAt": "2026-12-07T08:00:00.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 23,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Kotak Neo"
       ]
     },
     {
@@ -5407,45 +3764,6 @@
       ]
     },
     {
-      "id": "news-ex7dpx",
-      "title": "Stock Market Today: Sensex Surges 1188 Points, Nifty Nears 26,000; Infosys and Adani Enterprises Lead Gains - India Infoline",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWnVhSUNvcl9tYmlmVU9VSDRzY0cxdFRHRFE2SnI4LUk1dEhsMm9UNHEyVlpra1VmQUZaWnFpQmJRREJfbGNGS0UxNWZqV296RC0wbmtzd0lseG01OFNHU3RHdXMxaEhXaWRseWJkN1Uzb3ZCeUFUd3BiTUhnY2JkdEEzaVRqVTRYUlpNLTRzNnNtaTh6ekRLbUVDRGZqSE53a05IVlYyRUktVHZtN243Q2g5cUZVVTBuc05uNGdvUEVnY1p6U1FkYzE3ZjJ1dXdmdERSdENxLWdlamxnaFc0?oc=5",
-      "source": "India Infoline",
-      "publishedAt": "2026-11-30T08:00:00.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 23,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [
-        "ADANIENT",
-        "INFY"
-      ],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "India Infoline"
-      ]
-    },
-    {
-      "id": "news-5v1ai0",
-      "title": "Indian Stock Market Extends 4-Week Rally as Sensex and Nifty Hit 9-Month Highs on Record FII Buying - Kotak Neo",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdHRLUWlWUGExQUVQdm41Q3RTXzVkdzhBNVY1ckc2X2VmRHQ5ZGdESlV2Z290X0lWVXdCcHh2MkZkZE9rcWRfUVBzVTFiWHZEZTZXV0R2VjVaZlh5dXFBQUw2WE0wcHF1ZnBlWWR2REFwS3F4dXlCR3FoLXNBZDBHYmxva3NhLWt3eHV4ZGxoSjBQc3RPQ1pNVXl5c2pVaGIzYU54Ni1TUHh1bzI3dG9UYWR4NTR0QUxjalFCV3pvTXV6MzJacy1ORmxHZU1FcDVrLWpSUjNwYjEzSVFOejc5N0hn?oc=5",
-      "source": "Kotak Neo",
-      "publishedAt": "2026-11-21T08:00:00.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 23,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Kotak Neo"
-      ]
-    },
-    {
       "id": "news-m15blg",
       "title": "Can the S&P 500 Rally as Treasury Yields Rise? - Goldman Sachs",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS3FOVkFqcl9uTDhxTmIxcFJMS0c3Zy1wMGNRRGs4MFBzWlZacEZEVjk3V0UxazdjdnNEaHYyZnVkMkxiYTNtV29WRGR0d2JRRlRpLXJ1RWozTzR2RVZsSHRPVnB2T3NBSVBsRWdGRW5kM3hrdk1XdTg3aFMxdGhzZF9ZeW41S1RWdmxvc1lDcjRkQjFjRjduRWJiemQ?oc=5",
@@ -5461,42 +3779,6 @@
       "official": false,
       "corroboratingSources": [
         "Goldman Sachs"
-      ]
-    },
-    {
-      "id": "news-sjh8dz",
-      "title": "India-EU trade deal: ‘Mother of all deals’ opens $6.5 trillion market for 50 stocks across 6 sectors - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNcWdMU19MZnp0RkRSWkVYTnExZ2NfS1NybUZPcEdRN0hsRmg3YXA3YXBubFllQnhmUk5wc2wtaEs4Q2FfNGFMQVVpakZQaWdsemR3cmI0UUprbGVBbGdOM0RqQzgwTnduM3NBZlJnQnJ0MllYTFN1ZDA4SU40ZDBrd29QbmQ0S1BUSkE4Z3NnejV4WFYySldBZzFMZGtXMFZiV01YZlQ5dFhJUDd1MEpZMU1YYTBpbEJvTTNHaDRKYks2WVZMU1JDTWlwbU5PWVpJdUZVN1BPYkJVb2paM0lRMEc3YzF2WFVNNXdZUFY5cGpfcFJUSlo0VUhaUmd3amfSAYQCQVVfeXFMUEU3Nk5oT1JOTzhtNEktblBUYXQ1SEJGajNoQWoyUnU0NWwxdGpGVk1RTGJBcFlOS1JlbWF6eDVPQkM4MUNxaHJOXzJDT2NBNFNTRklNeUZIcm41OXZqcnFRUWI5cDFJelhWSzNaRjRkQjFTYmZRdFZjS1ZBT2lzWGJiODFHcWZQTWFFVGFlUUNwTWRWSVZHcGoyZUZTRE9GQzBXMXR6Y19aeDJDcHF4bVNIZHRpNlpEUzhoVnhIZm9HVlVSYkxJcmZOOWZFa0pDM1J4d3FBQkVKeTVDYnFta1NCejI0T0EzX1liSGdVOFZMV0ZRS191Wk9yb2U0NVI2Y2VLTGY?oc=5",
-      "source": "The Economic Times",
-      "publishedAt": "2026-12-17T03:23:30.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 19,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "The Economic Times"
-      ]
-    },
-    {
-      "id": "news-c6ef32",
-      "title": "Stock recommendations for 17 December from MarketSmith India - Livemint",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOTEzN2J4ekxfbmVHVUVoYV85Y0k5X1prTlpZM3F4TENTT21yTnc1cmY0TVlqOW5NdVB5NXg2Mm14Z0ZfUUgzanlteTlEZ3hISExtRU5HVW9haUNYWF9nMXYtMlFOWTV4TFc0STlUTjE2OGlTV1hmZENzb1lOeTFjRFBKMVdNZm8zTVRLYkM5UC1LZTJKcGZOUXFOYS1OZXdqVXFrM0g0MVVvd3Myby1zbDVKVkQ3WGF3RTcwaTZpbkhwY3NjNHVUQ2hn0gHPAUFVX3lxTE9fS21XVTBvT3ExNnFjeV9EX3I5c3dDNGRUUUhWbW8ycHl3TWNDUFNsR3NqSUpoSTFvem5rZDBtUXAzVHI4cFFyNjFmUnltWVlEWlRrdG5KeEE1RlVMQVpLNnpBNTdKYzZNbkNfRDJCc0NXTFdxM2hEbk52RGhEMHNrWHc5TG9MaTZrbTI5UVMxbDBwbGhlMk45WWVFQThQdGxBWGUzWHhWbm05QlRUS3hwdkxBTkVaNVBFb1FhX0VlUFN3Q0lpMldoa0pVRWZ5TQ?oc=5",
-      "source": "Livemint",
-      "publishedAt": "2026-12-17T00:35:45.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 19,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Livemint"
       ]
     },
     {
@@ -5561,7 +3843,7 @@
       "publishedAt": "2026-12-16T04:31:00.000Z",
       "region": "US",
       "category": "other_market_moving",
-      "relevanceScore": 19,
+      "relevanceScore": 15,
       "relevanceLevel": "low",
       "reason": "Broader market-moving development",
       "matchedStocks": [],
@@ -5590,24 +3872,6 @@
       ]
     },
     {
-      "id": "news-14dvr76",
-      "title": "India-Canada Trade Deal Impact on Stock Market: Textile, Leather and Jewellery Shares Rally Up to 15% as Tariffs Ease - Kotak Neo",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNaVFzWlhxd1pWeWNJQXJEZGRKOVBhanlLcnE0cDJtOS1SVnBkdTZrU2hLQm1LZVVyWVpIbXktaGtYZmE1SzNvWlhoTVhfZHBDb3JiXzRZLUVpcUdwUGVtYzVySTZIdDMxSXNjbnM4dkJYdUhfQlJpOU1mNjVIUFVLMUxWWHd2VDVOci03dEVkbFc4Y1pGdHdLdkZieHVncHJuZ3ZMRGw1c1NYTUZYblEwbTl1Qnp2YTZqeWZDTVBybHlYVjBvbHVBRzhEbExPWEJ1NGpIV3hiTnc2MWVDU2FGWHo0ZHNyUkJnTVRjaU9n?oc=5",
-      "source": "Kotak Neo",
-      "publishedAt": "2026-12-14T09:37:10.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 15,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Kotak Neo"
-      ]
-    },
-    {
       "id": "news-1b1cu57",
       "title": "Weekly market commentary - BlackRock",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORkJPa3I0ekJyVEI0RFJhY210TmplVHJZQ0xJNy1qenNkc0lMMHk0TmZwdDV1TEVZNmJoV3dfVlNTT3UyZHE5Q01SdmQ4eDd4WjAzZVhFMFB3VUd5QjlYXzZ5MWFRYzdIQVRVM1JMZXNyQ05aTExrejM4cHdBSktKSlJOOWxkY0V4YkNRRDZZTzlDZUYzZHlUWXdhTFUxNXJSNXc?oc=5",
@@ -5623,60 +3887,6 @@
       "official": false,
       "corroboratingSources": [
         "BlackRock"
-      ]
-    },
-    {
-      "id": "news-1j06iks",
-      "title": "Foreign investors return to India but its economy faces fresh challenges - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SR1FIckk2T1V1Z3RsYktMdlhOblRMcThzMW5GUXF2ZGVNZUZZY1Z5ZTdid3BDdWVkcjVoQjh3UDA3d3RCeEQ2QXpBQ1lCaVViYV9xQXVaM3ROT2s?oc=5",
-      "source": "BBC",
-      "publishedAt": "2026-12-08T08:00:00.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 15,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "BBC"
-      ]
-    },
-    {
-      "id": "news-s0i56r",
-      "title": "Why Indian Stocks May Help Diversify Global Portfolios in 2027 - Goldman Sachs",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQclFiSFRyOUJfVDZ6TnJXSl83VUJGcmZCWkM4TmszNFlMcDFrRWJ6aEpKU05UdWtOQlEzcnZ2eTFOa1V0MUVpd3VSZ1RXQm9qV1MtelpuSXRPNEVvLWJtS3lYT19LV0s1N3JRZ21Gc2NZeGhzTzBMSzMzd0xQRXB5Z2dmaGVpeXhOT0VMXzEtLS1CQnZuckw4SXk4dnB2OFRpY0Q3OHNDSGoxWmo4WHc?oc=5",
-      "source": "Goldman Sachs",
-      "publishedAt": "2026-12-03T08:00:00.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 15,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Goldman Sachs"
-      ]
-    },
-    {
-      "id": "news-1yby7wi",
-      "title": "Stock Market Timing to Change From December 7: What Is CAS and How Will It Affect Equity and F&O Traders? - Kotak Neo",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVmFSXzFOb2M0M2lKU093RlJvSGMxZm1qdDBWX0JDNjJMbFNWX3NqRkdjQ0pwTTNiOGFyNzkyYUlDbVhfWnZoUk5iZm5jZWI5c21nbU5ZclY5VVZXZl9GNkNjY3hMX1lkSXliM1NtLXdhYWd6dk1KS0VIRzRidDdZYlNvY2lYRVp6MVpNdHNCeDY5dDFhemNuaWUyei1MQ2V1MVh5U21CZVl1XzBPbEpkQjNMZ3ZOZEZNdnkyV2IzdnRPaW9tTUNsNGFrUQ?oc=5",
-      "source": "Kotak Neo",
-      "publishedAt": "2026-12-03T08:00:00.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 15,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Kotak Neo"
       ]
     },
     {
@@ -5749,42 +3959,6 @@
       "official": false,
       "corroboratingSources": [
         "WSJ"
-      ]
-    },
-    {
-      "id": "news-1j7gr7s",
-      "title": "Oil, gas, and diesel prices are declining — but not all for the same reason - Marketplace.org",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMWQzMEVWc3h3b1RRc0hScjE3QTZTOGNjemItbS1nejZwT0JwbDZMd2I0ckZTOHptV00wbzBiMVlDWDd5by1WOTVaZjhDNkRLdnpvdHNWam1MVG1LOTBWTUdDVXRicDlDUGFnUXlreGFWZzJ2UkhZeXRsQ1VJVFJsbUpJa3M1a3JEd3JCem5HYnB2R0ZuNWIteVBLd092Y2tMSGtITDBuMFRZdw?oc=5",
-      "source": "Marketplace.org",
-      "publishedAt": "2026-11-10T08:00:00.000Z",
-      "region": "GLOBAL",
-      "category": "other_market_moving",
-      "relevanceScore": 15,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Marketplace.org"
-      ]
-    },
-    {
-      "id": "news-1qolwr1",
-      "title": "Interest rates hiked to 4% in first increase in over three years - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jT1Z0bWhyd0xuUUt4WmhxUl9vdjZfaEo4WVJpZm5tMTRhTUpvQUZxaTVGQXozT1pyQXppckZ2RlFkV05nMTg1WnFSSkZtbXk3SGZieXhVcTc0akE?oc=5",
-      "source": "BBC",
-      "publishedAt": "2026-11-05T08:00:00.000Z",
-      "region": "GLOBAL",
-      "category": "other_market_moving",
-      "relevanceScore": 15,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "BBC"
       ]
     },
     {
