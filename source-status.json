@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T20:42:20Z",
-  "eventCount": 544,
+  "updatedAt": "2026-12-18T08:40:09Z",
+  "eventCount": 542,
   "sources": {
     "manual_fallback": {
       "status": "ok",
@@ -20,16 +20,15 @@
     },
     "ecb": {
       "status": "ok",
-      "events": 17
+      "events": 16
     },
     "bank_of_england": {
       "status": "ok",
       "events": 24
     },
     "rbi": {
-      "status": "error",
-      "events": 0,
-      "error": "HTTP Error 418: Unknown Code"
+      "status": "ok",
+      "events": 6
     }
   }
 }
