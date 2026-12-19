@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-19T01:59:07Z",
+  "updatedAt": "2026-12-19T07:44:30Z",
   "instruments": [
     {
       "key": "nifty",
       "label": "NIFTY 50",
       "price": 25728.5508,
-      "change": 61.8508,
-      "changePct": 0.241,
+      "change": 68.3508,
+      "changePct": 0.266,
       "sourceTimestamp": "2026-12-18T10:00:00Z",
       "sourceName": "Yahoo Finance",
       "status": "Delayed"
@@ -15,8 +15,8 @@
       "key": "banknifty",
       "label": "Bank NIFTY",
       "price": 63909.6016,
-      "change": 658.7016,
-      "changePct": 1.041,
+      "change": 329.8016,
+      "changePct": 0.519,
       "sourceTimestamp": "2026-12-18T10:00:00Z",
       "sourceName": "Yahoo Finance",
       "status": "Delayed"
@@ -24,9 +24,9 @@
     {
       "key": "sensex",
       "label": "Sensex",
-      "price": 83912.1172,
-      "change": 374.8172,
-      "changePct": 0.449,
+      "price": 83654.3984,
+      "change": 117.0984,
+      "changePct": 0.14,
       "sourceTimestamp": "2026-12-18T10:00:00Z",
       "sourceName": "Yahoo Finance",
       "status": "Delayed"
@@ -54,20 +54,20 @@
     {
       "key": "gold",
       "label": "Gold",
-      "price": 3675.1001,
-      "change": -59.4999,
-      "changePct": -1.593,
-      "sourceTimestamp": "2026-12-18T21:59:56Z",
+      "price": 3677.8999,
+      "change": -56.7001,
+      "changePct": -1.518,
+      "sourceTimestamp": "2026-12-18T21:55:00Z",
       "sourceName": "Yahoo Finance",
       "status": "Delayed"
     },
     {
       "key": "crude",
       "label": "WTI Crude Oil",
-      "price": 81.05,
-      "change": 0.14,
-      "changePct": 0.173,
-      "sourceTimestamp": "2026-12-18T21:59:53Z",
+      "price": 80.69,
+      "change": -0.22,
+      "changePct": -0.272,
+      "sourceTimestamp": "2026-12-18T21:55:00Z",
       "sourceName": "Yahoo Finance",
       "status": "Delayed"
     },
@@ -84,10 +84,10 @@
     {
       "key": "bitcoin",
       "label": "Bitcoin",
-      "price": 47007.7109,
-      "change": 1304.9809,
-      "changePct": 2.855,
-      "sourceTimestamp": "2026-12-19T01:59:07Z",
+      "price": 47082.7695,
+      "change": 1380.0395,
+      "changePct": 3.02,
+      "sourceTimestamp": "2026-12-19T07:44:28Z",
       "sourceName": "Yahoo Finance",
       "status": "Live"
     }
