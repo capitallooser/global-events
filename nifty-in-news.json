@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-19T04:35:17.844Z",
-  "source": "https://archives.nseindia.com/content/indices/ind_nifty50list.csv",
-  "status": "ok",
-  "error": null,
+  "updatedAt": "2026-12-19T10:19:10.528Z",
+  "source": "https://capitallooser.github.io/global-events/nifty50.json",
+  "status": "fallback",
+  "error": "Error: official 403",
   "items": [
     {
       "symbol": "CIPLA",
@@ -72,7 +72,7 @@
       "company": "BSE Ltd.",
       "industry": "Financial Services",
       "relevanceLevel": "low",
-      "relevanceScore": 39,
+      "relevanceScore": 33,
       "reason": "Company-specific development",
       "latestHeadline": "Sensex Today | Stock Market Live: Nifty around 25,750, Sensex rises 100 pts; BSE, Sun Pharma, Hindal - IndiaIPO",
       "relatedStoryCount": 4,
@@ -80,17 +80,62 @@
       "sources": [
         "IndiaIPO",
         "Equitymaster",
-        "Livemint",
+        "The Economic Times",
         "Kotak Neo"
       ],
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQ2lCanRxMVBmTG8yRVdLdE1mU2k1c1UxTUVUVzBkRk04U2tFWHc5MXRRZW5GckUxUGgtVE9TQV9nVFktMEZ1VV9YV3dSTHpMa0twMURLeXRJcnpqWHh0VkNMVUt0RWk4YlZNOWJYUk9KNEZOYVZiOEw1UGhUNDZlbDQzbWx0NG9yX09Ub2F0OElLdTFYd21wQlhKRzR1ZEhLRjFvMkZCUWFxQUtUbnMxZGk1Nk1DcTBuZGh0emxDd0RJUGNfM29N?oc=5"
+    },
+    {
+      "symbol": "INDIGO",
+      "company": "InterGlobe Aviation Ltd.",
+      "industry": "Services",
+      "relevanceLevel": "low",
+      "relevanceScore": 27,
+      "reason": "Company-specific development",
+      "latestHeadline": "Sensex ends slightly higher, Nifty closes above 25,700; IndiGo slips 2.30% - India Today",
+      "relatedStoryCount": 1,
+      "publishedAt": "2026-12-18T10:07:27.000Z",
+      "sources": [
+        "India Today"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdzRINUE1NXM5ME83LTdTNF93Ri14eHg5dWE1b09Pb0lWVC1SMWJrUU9KOGdwMWNUeV9OXzBadXE1ZFRxdGNQckgyNWNuOGtDZjhSb3VJMmI4T3dnYkdNM0dXWTFEdzJYZ0ZQNnpKVF9wWERfMHk2WXV4UVNBYWI0RUFDSF9iaGFKNUlZa1NBVElET2plcUtyS2JiektqYVlKMHJyS2hWZEtTWkwzeEpKNldjNDVMcGtLdldGS2NXZXVpT2hKWEttTEFzWnE1cldmREE3LTJUYTJ3c2Nic3fSAeMBQVVfeXFMT2tBV1VaQWxEQnZaWGtjUWw2ZEhHRFo4YXBlTTcxVFFja0h2SDBIU0VRd3FiUnJlVFhPTTYycEJwZlBYbnlBVnFVemQ4N0cxOUVYdEppQWVibGdEdHNTcG5IcjI5UHlKZVE4SDZtSnlOMThlUzRrR2pDNTlvWkhzUE9WbEVKdDh4YnRyc3R3ZG1oYmpZMTZtdzFLVXAyMkZVdzV0YmhpQTBRNEpoUTRjSnVKTjV3LUE4YWZtMXJoSVNpdEhpY2ZFUVY5RFVpaS1IakdpOEtrSzBqSmZXUWZBaURHUGc?oc=5"
+    },
+    {
+      "symbol": "TCS",
+      "company": "Tata Consultancy Services Ltd.",
+      "industry": "Information Technology",
+      "relevanceLevel": "low",
+      "relevanceScore": 27,
+      "reason": "Earnings / guidance",
+      "latestHeadline": "Infosys Share Price, TCS Share Price Rise as Nifty IT Gains After Accenture Results; HAL Share Price Under Pressure - Kotak Neo",
+      "relatedStoryCount": 1,
+      "publishedAt": "2026-12-18T06:51:20.000Z",
+      "sources": [
+        "Kotak Neo"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVng3S1BpbWY4VHBiOHVkZGZ3eFV4ZUk2bWVHT3NvZFVPc2tlTXM5aURhdllheW9BN1F0VEViZXpCQkFUMU9acllUMHNWOUk3V3pGU2hJdUIwbUJpWmNINlN5cVVNMTBVZ2MycUV6WHk0cktRNXZZbnowR25mZmVHN1RJTUQ5czBnSlF3eEE4di1fSm42c1ZQSzZVbWhaODlPekQ5ZGo3WmZjMkU5UVZQRHUxcDFRZTI3bExKNk5GenNJUFVESU05Z0tHMk44SEtJUGZYUEVtTlNBZktIVnhBNjVXUGxEUQ?oc=5"
+    },
+    {
+      "symbol": "ASIANPAINT",
+      "company": "Asian Paints Ltd.",
+      "industry": "Consumer Durables",
+      "relevanceLevel": "low",
+      "relevanceScore": 27,
+      "reason": "Company-specific development",
+      "latestHeadline": "Sensex Today Trades Lower | Nifty Below 25,600 | Asian Paints & HCL Tech Top Losers - Equitymaster",
+      "relatedStoryCount": 1,
+      "publishedAt": "2026-12-18T04:56:06.000Z",
+      "sources": [
+        "Equitymaster"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNExsTlI0RW9ERWw0WDJKaVlod0hrVVp6WXo4bG5SREpMMFhJR0xQRXhrZUh0S1c2RWtYZXRYSmxnZ2NucEc5RDVmUTd4ZlVGQTR3eTN5bmxnYmVHbnZjeGRvb040SG8yemVuSGg3d3JuRzJUUzdnaUMyYmlXUE94anE4WVUxVGh4NnR4M0ZlNjFTaXoycVp4VWNXQWdNYjI5eW0tSmw5UVpsZDd0cmZTNC1nRDlrNHd4clNVdDVVdGVJaGU2WHV6UG14X28zSThQTnc4cVpPaw?oc=5"
     },
     {
       "symbol": "LT",
       "company": "Larsen & Toubro Ltd.",
       "industry": "Construction",
       "relevanceLevel": "low",
-      "relevanceScore": 37,
+      "relevanceScore": 25,
       "reason": "Company-specific development",
       "latestHeadline": "Best 3 stocks to buy: Nestle India, Tech Mahindra, LT by Sumeet Bagadia | Target price, stop-loss, market outlook - Livemint",
       "relatedStoryCount": 1,
@@ -105,7 +150,7 @@
       "company": "Nestle India Ltd.",
       "industry": "Fast Moving Consumer Goods",
       "relevanceLevel": "low",
-      "relevanceScore": 37,
+      "relevanceScore": 25,
       "reason": "Company-specific development",
       "latestHeadline": "Best 3 stocks to buy: Nestle India, Tech Mahindra, LT by Sumeet Bagadia | Target price, stop-loss, market outlook - Livemint",
       "relatedStoryCount": 1,
@@ -120,7 +165,7 @@
       "company": "Tech Mahindra Ltd.",
       "industry": "Information Technology",
       "relevanceLevel": "low",
-      "relevanceScore": 37,
+      "relevanceScore": 25,
       "reason": "Company-specific development",
       "latestHeadline": "Best 3 stocks to buy: Nestle India, Tech Mahindra, LT by Sumeet Bagadia | Target price, stop-loss, market outlook - Livemint",
       "relatedStoryCount": 1,
@@ -131,38 +176,6 @@
       "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPWUlGelBwOHkyYWZiMlE3QzNJangtc2ZuMThCSHNPR211WFVveWhBRmllOWdhNkZKT194ZEhQUzloUkFBenMyTmwzaW55TVVhdWZ4QWpsSENqcWNrMnlCM0dDUC1zNVFicWhWZGx5T1NCc3BIeE4xYkhHWnpmNGN2VVdzVk4yX1lQaVB4TEdJcWpWdlVCZGt4Q1M4ajFLRUhrZGpfVXZmUTlGRTJGN1gzekFTRVQ1M1dyY3ZNUjRFbkZZMDdaSjhIOGhwa3V2WTlneFRSdmJ1Y1JweXlaRk5FTFMtTmlkZVdLbldyWk1lQnRpZEFxbFYyRTVjT2FBUWhjZVNjWUFfUdIBjAJBVV95cUxNSGlZZmJRb1NqZEg4OTVYa2ZWU1BETVZYQnhsTGVsQy1ma0hnNnFFRHQzeHlCLU5IU01vRG91Y3I4NTQtMkRqYTJ6UnpHek9EYlJ6Y05ZX01pVnhrS1dodkZSN3ZEYkoteDJQYnNfOEdRYzVIQlRKUko2Z2kyMnE4UkNWR295QnVQc1V1UjNzYl9tY3BES1ZjMm1zZUhZV2F5ZUpSRnVDU1Myel9JaUZNSmRtb1ItS081VDVFVFVMb3NjRGhUaXp0aE5TbU5iRXBmWVBHSE9lT3pIVzRwc3Q4bzRJZk1ob3RkVG11ZHlSMFJTUjhoaElzNllDQV9tZkk2RDlaVE1aaXVUZlp0?oc=5"
     },
     {
-      "symbol": "TCS",
-      "company": "Tata Consultancy Services Ltd.",
-      "industry": "Information Technology",
-      "relevanceLevel": "low",
-      "relevanceScore": 33,
-      "reason": "Multiple related developments",
-      "latestHeadline": "Your Weekend Brew: Brussels signed, Miami moved closer, Rs 1 lk cr feud & TCS’ big AI move - The Financial Express",
-      "relatedStoryCount": 2,
-      "publishedAt": "2026-12-19T00:30:00.000Z",
-      "sources": [
-        "The Financial Express",
-        "Kotak Neo"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSy1IQUNQMUZmYi11eTZyWEd6WEtGR0YtN0dJeHVnd0ZWdndaM3V3UW0tYmI0bVMyaWNJT1BwZmtHM3RDUEE4NG1QTG1YdERKSXpiekZ5SFByLUtydWtfZVVPZ1pkTzQ1Nm9hMFE4TkU0dTVVWFIyeUdSa05ERU01eGx3Zkk3TEFRRkVfSmsxdXp4aVhtU2lqdzhKZnFmZXNFSFRlNE5BVEJIMjdndzRSWEN5TEtCQ0c0QTlfaVhSM0F1T0hacmVkbGJsdWVaOU1oS2Vv0gHaAUFVX3lxTE16TXNKOHF5ejdDWnVfQ0pZRWNvS1FRUHNVaDRxVlRYLXZYZGt3OXdEWWNCTGR0S3JkOHlLY1phaVNSQ010MzRuQm91cGxnazRnUmNLYkFoVWFTRHItU1lDM1ZzRVZoeEt5SEl2a0hvYUdDeloxNjRDMzlDYnY2QXZ6V0ZoTXdLdGdoOGNIXzdaR3R5V3F0V0lCeHcyRXYyOVJXRVo5eFFMR0pWV1EzTDl2ZjNnXzJiRXdTMFplWkdUQklqSEpvR0Myc1dOTzQwVUpiUVVWcHhYMTR3?oc=5"
-    },
-    {
-      "symbol": "ASIANPAINT",
-      "company": "Asian Paints Ltd.",
-      "industry": "Consumer Durables",
-      "relevanceLevel": "low",
-      "relevanceScore": 33,
-      "reason": "Company-specific development",
-      "latestHeadline": "Asian Paints (India) falls Friday, underperforms market - MarketWatch",
-      "relatedStoryCount": 2,
-      "publishedAt": "2026-12-18T10:32:00.000Z",
-      "sources": [
-        "MarketWatch",
-        "Equitymaster"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdEZJTllqZm95eE5LR1ZfcTJOcDdET2ZLbHpldGFnY1RHdDB4UVQwS2JfckdEVUVSWEZkS1FaRHFnY3FTY0ZBOEo1bVlkLVJCTTRhOVFxMUl1amNpcTEzSDgtTnVSZEJ0ZlV0MktaRFFZcVRIUzd1RElTNGlOWm1GMjNHUnBpUG0xalJ0OUNta29kOGtBTGd6Z0ZyZXBzdThvRTRpbTdWVjhUalVa?oc=5"
-    },
-    {
       "symbol": "HDFCBANK",
       "company": "HDFC Bank Ltd.",
       "industry": "Financial Services",
@@ -170,10 +183,11 @@
       "relevanceScore": 23,
       "reason": "Company-specific development",
       "latestHeadline": "Sensex Today Trades Lower | Nifty Below 25,550 | HDFC Bank & Infosys Top Losers - Equitymaster",
-      "relatedStoryCount": 1,
+      "relatedStoryCount": 2,
       "publishedAt": "2026-12-17T04:33:55.000Z",
       "sources": [
-        "Equitymaster"
+        "Equitymaster",
+        "India Infoline"
       ],
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQelZ2VXZRTEkxaHh4a2FDbXptSEFiY1VGajUxQ3d2RjV3TjhYakxmbnZUYjdlX0FyMnJFWThDMHBsNmhTX0liTGVMNlIxOHZxdDdpMHp3UnJGVjlhSVl2NDRwaW93SkpSYVkwUUNwRmVrVmh5TXJIaUxQMlFrMXo1SlVUYkszVlRDVmJHRjFuOWxGYndKdzBTdG80X0M5Rko1MUdqVkRkNnZEalR5d1c2LWd4QXFIS211Rmp0b3FRbzBSdkcwdkVfQ2psTl9nSm41RkE?oc=5"
     },
@@ -191,6 +205,36 @@
         "India Infoline"
       ],
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWnVhSUNvcl9tYmlmVU9VSDRzY0cxdFRHRFE2SnI4LUk1dEhsMm9UNHEyVlpra1VmQUZaWnFpQmJRREJfbGNGS0UxNWZqV296RC0wbmtzd0lseG01OFNHU3RHdXMxaEhXaWRseWJkN1Uzb3ZCeUFUd3BiTUhnY2JkdEEzaVRqVTRYUlpNLTRzNnNtaTh6ekRLbUVDRGZqSE53a05IVlYyRUktVHZtN243Q2g5cUZVVTBuc05uNGdvUEVnY1p6U1FkYzE3ZjJ1dXdmdERSdENxLWdlamxnaFc0?oc=5"
+    },
+    {
+      "symbol": "ICICIBANK",
+      "company": "ICICI Bank Ltd.",
+      "industry": "Financial Services",
+      "relevanceLevel": "low",
+      "relevanceScore": 23,
+      "reason": "Company-specific development",
+      "latestHeadline": "ICICI Bank, HDFC Bank, Reliance, and Airtel lead Nifty to 45% rally - India Infoline",
+      "relatedStoryCount": 1,
+      "publishedAt": "2026-11-25T08:00:00.000Z",
+      "sources": [
+        "India Infoline"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOGtrWkdCU0tIc052YVRMWVVNNHF6Q01kU21kblczTnJlRENpNmhGUXJlX1NXSTFGdjVXTDhjS2JQdk5PeVFiOFM5V0xnN1pZYUVxVzFNaThkRW1vVzZrR0JmSHhZdjN4bXdsbGhKbVhoSVBJY0NTdWkwY1YwNnRUWmhwOS0wTDRrSTI4X3JSSDNOYnUyR3huTzM5UHZlbG5pOEo2WVFROFhkY1hz?oc=5"
+    },
+    {
+      "symbol": "RELIANCE",
+      "company": "Reliance Industries Ltd.",
+      "industry": "Oil Gas & Consumable Fuels",
+      "relevanceLevel": "low",
+      "relevanceScore": 23,
+      "reason": "Company-specific development",
+      "latestHeadline": "ICICI Bank, HDFC Bank, Reliance, and Airtel lead Nifty to 45% rally - India Infoline",
+      "relatedStoryCount": 1,
+      "publishedAt": "2026-11-25T08:00:00.000Z",
+      "sources": [
+        "India Infoline"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOGtrWkdCU0tIc052YVRMWVVNNHF6Q01kU21kblczTnJlRENpNmhGUXJlX1NXSTFGdjVXTDhjS2JQdk5PeVFiOFM5V0xnN1pZYUVxVzFNaThkRW1vVzZrR0JmSHhZdjN4bXdsbGhKbVhoSVBJY0NTdWkwY1YwNnRUWmhwOS0wTDRrSTI4X3JSSDNOYnUyR3huTzM5UHZlbG5pOEo2WVFROFhkY1hz?oc=5"
     },
     {
       "symbol": "ONGC",
