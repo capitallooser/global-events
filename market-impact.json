@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T20:49:34Z",
+  "updatedAt": "2026-12-19T19:57:46Z",
   "methodology": {
     "minimumDirectionalSample": 8,
     "oneDayDefinition": "Close-to-close first reaction session",
@@ -11,17 +11,17 @@
     "nifty": {
       "label": "NIFTY 50",
       "priceSource": "Yahoo Finance chart",
-      "points": 2208
+      "points": 2209
     },
     "banknifty": {
       "label": "Bank NIFTY",
       "priceSource": "Yahoo Finance chart",
-      "points": 2209
+      "points": 2210
     },
     "sensex": {
       "label": "Sensex",
       "priceSource": "Yahoo Finance chart",
-      "points": 2205
+      "points": 2206
     },
     "sp500": {
       "label": "S&P 500",
@@ -46,12 +46,12 @@
     "usdinr": {
       "label": "USD/INR",
       "priceSource": "Yahoo Finance chart",
-      "points": 2334
+      "points": 2335
     },
     "bitcoin": {
       "label": "Bitcoin",
       "priceSource": "Yahoo Finance chart",
-      "points": 3274
+      "points": 3275
     }
   },
   "eventTypes": {
@@ -809,13 +809,13 @@
             "maxAbsMovePct": 3.81
           },
           "threeDay": {
-            "sample": 106,
+            "sample": 107,
             "directionReady": true,
-            "upPct": 47.2,
-            "downPct": 52.8,
+            "upPct": 46.7,
+            "downPct": 53.3,
             "flatPct": 0.0,
             "avgReturnPct": -0.14,
-            "avgAbsMovePct": 1.32,
+            "avgAbsMovePct": 1.31,
             "medianAbsMovePct": 1.1,
             "maxAbsMovePct": 6.5
           },
@@ -835,13 +835,13 @@
             "maxAbsMovePct": 5.1
           },
           "threeDay": {
-            "sample": 106,
+            "sample": 107,
             "directionReady": true,
-            "upPct": 49.1,
-            "downPct": 50.9,
+            "upPct": 48.6,
+            "downPct": 51.4,
             "flatPct": 0.0,
             "avgReturnPct": -0.25,
-            "avgAbsMovePct": 1.67,
+            "avgAbsMovePct": 1.66,
             "medianAbsMovePct": 1.22,
             "maxAbsMovePct": 10.5
           },
@@ -861,14 +861,14 @@
             "maxAbsMovePct": 4.04
           },
           "threeDay": {
-            "sample": 106,
+            "sample": 107,
             "directionReady": true,
-            "upPct": 48.1,
-            "downPct": 51.9,
+            "upPct": 47.7,
+            "downPct": 52.3,
             "flatPct": 0.0,
-            "avgReturnPct": -0.11,
-            "avgAbsMovePct": 1.34,
-            "medianAbsMovePct": 1.06,
+            "avgReturnPct": -0.12,
+            "avgAbsMovePct": 1.33,
+            "medianAbsMovePct": 1.05,
             "maxAbsMovePct": 6.71
           },
           "bias": "Mixed / neutral"
@@ -3131,17 +3131,17 @@
       "nifty": {
         "status": "ok",
         "source": "Yahoo Finance chart",
-        "points": 2208
+        "points": 2209
       },
       "banknifty": {
         "status": "ok",
         "source": "Yahoo Finance chart",
-        "points": 2209
+        "points": 2210
       },
       "sensex": {
         "status": "ok",
         "source": "Yahoo Finance chart",
-        "points": 2205
+        "points": 2206
       },
       "sp500": {
         "status": "ok",
@@ -3166,12 +3166,12 @@
       "usdinr": {
         "status": "ok",
         "source": "Yahoo Finance chart",
-        "points": 2334
+        "points": 2335
       },
       "bitcoin": {
         "status": "ok",
         "source": "Yahoo Finance chart",
-        "points": 3274
+        "points": 3275
       }
     }
   }
