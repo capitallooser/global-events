@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-19T19:16:07.533Z",
+  "updatedAt": "2026-12-19T22:21:21.786Z",
   "sourceHealth": {
     "India Market News": {
       "status": "ok",
       "items": 100
     },
     "US Market News": {
-      "status": "error",
-      "error": "Error: 429 Too Many Requests"
+      "status": "ok",
+      "items": 100
     },
     "Global Market News": {
       "status": "ok",
@@ -27,7 +27,7 @@
       "publishedAt": "2026-12-17T20:30:00.000Z",
       "region": "US",
       "category": "central_bank",
-      "relevanceScore": 90,
+      "relevanceScore": 86,
       "relevanceLevel": "very_high",
       "reason": "Central-bank / rates development",
       "matchedStocks": [],
@@ -578,6 +578,24 @@
       ]
     },
     {
+      "id": "news-8kr2v6",
+      "title": "RBI removes investment caps for NRIs and OCIs in Indian corporate bonds: Tax rules and how to invest - CNBC TV18",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPaXg5eVNCeDBsdktRLW5CV01pWllmaHRxR3M0U2p3RUJHTzVZb3A3bUU1VzZ6UUhXUDRqYXFFQ2pfMUUtQWJvd1dId2NGMHV4eGo0VkpZdnFPR1EzdDRQdEM2emN0Zy1PWVF2b1ZMMUd1WEk1eHJSZjhIVkF5b1I1aUdGam9yMUFmdDFrZ1VnMlZkckJOU1l2ZFJRTGlLUXI4cmthWjQ1V0NkczZQNXFEcF9rUnVjZzhNakI0dlB6UFNzZHE5SmhjbWY3YUZabGFXMjVzVVVfQ1RMaHh0ZTQ4eHJYYm15UVlNUHfSAe8BQVVfeXFMTnVUVjdqSlEwUkNJT2ROa1dnWU50enZSeC0wWnpldkJDQnIzQmVPVzJJT21RWDBUN3FodXo4N0E1RG1pSjk1Q2lNSGpCeWVIV3FCYnBNRmQ2azhqLThfUUE1MjFDQXNYdVpwLXBKNDkyUG1UTVVRT3dlSjVlSTRzRk13alF4WkJwTi1aTDVnYVowRUJuR0lYTUkyVmtHdmNPVTktN3pkUXNHWkJOc3dTUlNLUmJudFlRNFBZd2NFNWZzUWVHM1FpSEE2VnRDS0ZiUnk1UEhSZkFsODlQT2VKeVJkMWhwUkk1NEVMQUYycGM?oc=5",
+      "source": "CNBC TV18",
+      "publishedAt": "2026-12-19T16:34:45.000Z",
+      "region": "IN",
+      "category": "central_bank",
+      "relevanceScore": 57,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "CNBC TV18"
+      ]
+    },
+    {
       "id": "news-1m0wimp",
       "title": "U.S. Dollar Gets No Lift from a Bank of England Surprise - Forex.com",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOVo0TjFKRkx1b3lRaEVNRDZhM0hBU09GaVhSbDhIdW5qVHVfSi1kUHpJTHM3ZThZaklPOEpmdFR5OFo1WHhiRUN2WDkteWpSWEZicTZSUlRTLURCRDZreFdLV3I2SDdLT19qUVhPVmpJcG1fZWNwNDVka24wZXlicHNSX0RhcHg0MTVKQ3dVS3pVbWlmdmNzeFpUNC1tRUhETGZmUA?oc=5",
@@ -1028,24 +1046,6 @@
       ]
     },
     {
-      "id": "news-1hseyrp",
-      "title": "Bank of England's Breeden says cost-cutting by firms helping central bank - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTlRqOEp1TktZM3ZxOUZ4ZU9jUHJCX1JkRjJFS2Z6T0NwT00zSk8weGswQ3ZJWmVIdGxveko1ZUg0SU9kQ1Z6RXlMYUltaDZMSlRiRE9YeFlBbDVxRXlxOThrYTFsejg3ZEJjWkNLM3ZqaXpuMmZqTlo2aW4wUEdjS1pibTNEb0RQc09SNzNNQTRfUUVsUWFYMTNZRHN4T29EZFExX0RRUVgzcUhLeTl1T2xWWTA?oc=5",
-      "source": "Reuters",
-      "publishedAt": "2026-10-15T07:00:00.000Z",
-      "region": "GLOBAL",
-      "category": "central_bank",
-      "relevanceScore": 57,
-      "relevanceLevel": "medium",
-      "reason": "Central-bank / rates development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Reuters"
-      ]
-    },
-    {
       "id": "news-p5eqt3",
       "title": "Bank of England's Bailey says credible budget policy is needed more than ever - Reuters",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNk1RYlNDZ21IREhLOGNzblo5dW9wNVMyMzdMMXltM1hUWXJmLXY4OXFISWtCUzczR2JSWXdkbnU2Tk41QlZyRDVYLUpVYVJQaXFTN3U1NUlraVlvZkloaGc1ZVF1bnVQU2NKb21fU0p2aHlKVmZZSUEwRGtTT3ljUnJRWWNWeWJkcW1fRW1WOHRsdmlsZ1NtNThWMDBya2UxWHg2elZMMy1BZTEwZTIxTGlHc0pOejBtdDEydk5QTVc4dHlB?oc=5",
@@ -1172,6 +1172,24 @@
       ]
     },
     {
+      "id": "news-174f36l",
+      "title": "EXCLUSIVE: Banks rush to swap higher-risk credit assets for Bank of England cash - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbXFTWjN4dFA4aDRQaVhsQ0ZqTjVQS3E4RnpOM3hYOUdzMmR6U2FkbTViaVlSczNzRi1xSU03am95RjBjMEs2WFI5U1lUaFN4OHNVMjlfTTJzeHRoTnhzd0tmWWNNRkpod2V4a0huNmVxWHh2aEp5d2FhNUdBeXNBbWdxcV8xWUpyS05CX0NyalZrY29aR2h0RU9NVnVkYWM2Uk5lQmNR?oc=5",
+      "source": "Reuters",
+      "publishedAt": "2026-09-02T07:00:00.000Z",
+      "region": "GLOBAL",
+      "category": "central_bank",
+      "relevanceScore": 57,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Reuters"
+      ]
+    },
+    {
       "id": "news-6nfox8",
       "title": "Bank of England's Mann sees signs of stronger economic growth - Reuters",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQlE3NkhRckFhY21pdG9zVERKUkVIamVENXB1eWkwcGlBMWFUbUZDaWhrREQ1bnk1VHdkUE1OMDlOUVp2clhWSHRhRXVrODJXODE5WmY3b2ZtbEhyT1pYOTBiWjdtN1l3NDQxYkxldWY5a0dLN1VrbkFDUVJpalVyOVBMTEE0aGJZWXBpQlZYSWZsTGJGMUsyN3lvNE9kdGpy?oc=5",
@@ -1205,6 +1223,24 @@
       "official": false,
       "corroboratingSources": [
         "Financial Times"
+      ]
+    },
+    {
+      "id": "news-z7afr0",
+      "title": "Bank of England: Final rate hike expected in February - Rabobank - www.tmgm.com",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMVFfQnpkVWV2ZkVWaXFuUGVFa05jQnRzZEU3OGRIaVdIMmtpcDl0dEFnWFpuZTdwSHRiOHFLbndVMW9SMEpWa0VyLWs3VmxqVTlZd3hPblJmMWlRZFkyTXJTQWR3OFNiX0hmQTZoMVYyWWVuRlJCdURYeDN0QWNReXdxS0ZLd01hdjhqS0hXcFVhVWZMbFBFSGpWUjNUcU1QMmdHejQ3UHhwejRQSWpObmFiY1RXT1N1LTNjVUh0NHFUaVFFQTR3RWl3?oc=5",
+      "source": "www.tmgm.com",
+      "publishedAt": "2026-12-17T19:28:49.000Z",
+      "region": "GLOBAL",
+      "category": "central_bank",
+      "relevanceScore": 53,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "www.tmgm.com"
       ]
     },
     {
@@ -1280,24 +1316,6 @@
       ]
     },
     {
-      "id": "news-b6l9um",
-      "title": "Bank of England: Final rate hike expected in February - ING - www.tmgm.com",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSFFZelVHMWFKVXBKSTYwbWdqd0hfLTQwWjN1RllTeENvT3JYRWpBWlRFV2ppTTZCaDhJUTkxcElLRFVWS3diX1JaS0FfOW5DUGV5enIweFpkVzhDUFVSS2NSUTNNdjM0ZXlPSFVjMlpaXzVTWmt1VnZXVm1DN19zN2VXNTB4OVVkLVJhZHlGMVJhTWgyR01WSzk0bjdmLWx2WElWMGNQaDVjTjJON21SRzVyaXJrSXJBMGt5eHNFVQ?oc=5",
-      "source": "www.tmgm.com",
-      "publishedAt": "2026-12-17T13:52:21.000Z",
-      "region": "GLOBAL",
-      "category": "central_bank",
-      "relevanceScore": 53,
-      "relevanceLevel": "medium",
-      "reason": "Central-bank / rates development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "www.tmgm.com"
-      ]
-    },
-    {
       "id": "news-m784lz",
       "title": "UK interest rates held by Bank of England in surprise move - The Times",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNay1BbVpUQjlpQmJtRmE5R19tSmFXUDcwNWRFdDZ4Nk5ocVY0MDFaQWdVeWpaNGk1UXhadnNIZGEtSHZ3Ml9LcEYyUkxMRXFjcnd2SzJvT1Y3Z0ZROFRpdzYyTXhaMW1IYzI2bEFEcTlNTnR3bmNsQkVnNmcyMWhPdkF2WEw0RkFFRGdHUkNNeVRUMXdSNDVqeUlid0FRYkxxYXJUR083TDE4TDFsd2V4RmdkdXlkaDg?oc=5",
@@ -1313,6 +1331,60 @@
       "official": false,
       "corroboratingSources": [
         "The Times"
+      ]
+    },
+    {
+      "id": "news-166cqi2",
+      "title": "US Stocks Split Sharply After Fed Rate Hike as S&P 500 Closes Flat, Micron Surges 11% - NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQd1ZYUWFRRi1qU2hkTVlIa1ZPendIYUJtUGZmZXJaVUttZEplZjJqWHVtZmdMbGYwa0VHOE56eGpGQmxqOUlkVXduMFBrVWNjOHNQV3NZVldFRTJLV0V0dXR3M2xiUlBtU3ZTRTV6Nk5zT2tjbUNWdk1JMzVBaHJuYWwtWG1tVm93R2V6Y0JmcjZOVjA2SU5EaXRXWjItS2xYVTE0YnQ4WVFVNGlyWGJoaHQtRzFYeVVyVXVvVlFja1R2bFpyMEhuWFh1Um5GYm5IdkNFWm1ZSkFPbGsz?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "publishedAt": "2026-12-09T22:02:57.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 53,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "NewsBreak: Local News & Alerts"
+      ]
+    },
+    {
+      "id": "news-1cx1zmj",
+      "title": "The Chances of a Federal Reserve December Rate Hike Are Climbing. Here’s What History Says About Stocks After the Fed Starts Raising Again. - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQN2RfTnNBMmdzMVZyOFFSTDM3YjZXOVRmRWVCdGtQTFpGT1ZnbDdZTW1Sb3JnNnYwNjhobE0za3RlY2EwVjhZd2t3YkhSakRwRXZaV1hNbFdxLVJrOWtJWlk2YzJieTJUSnNtWjdyNy1sS1NhNmZKTEllQlpneUhWTE5ZelBaMnhSOXhBMmE2THRra3lxVWx0SnNoMF8yNFRzYlhKZnVrdGF6SmlXTDdkVDVvaW9SZw?oc=5",
+      "source": "The Motley Fool",
+      "publishedAt": "2026-11-13T08:00:00.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 53,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "The Motley Fool"
+      ]
+    },
+    {
+      "id": "news-1wrl1n5",
+      "title": "Will a Federal Reserve Interest Rate Hike Trigger a Recession? Here's What History Says. - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeTRORk0zUF91ZmpmczJXTXZTM1dsN291ZEluSFBBWXZwcjlvM0d2NHQzZGhVQnVYQWtCSFVQMFg3V1FhUGtqOFMwY0c0RzlMNzdpZ1R6TkRfS2JCV0FSb1JyaHA0TUJSdUN3ekJEcTRaYVhEVkV5RmYtOE1INmNxQkRoQWlwZUt5VzhjN1ctbFBNRDBtOEE?oc=5",
+      "source": "The Motley Fool",
+      "publishedAt": "2026-11-09T08:00:00.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 53,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "The Motley Fool"
       ]
     },
     {
@@ -1367,6 +1439,150 @@
       "official": false,
       "corroboratingSources": [
         "Morningstar"
+      ]
+    },
+    {
+      "id": "news-11lgrop",
+      "title": "The stronger the \"Santa Claus rally\" in U.S. stocks, the more likely the Federal Reserve is to raise rates in January? Goldman Sachs warns: four major pillars supporting the market surge will withdraw simultaneously in early January. - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMHpYaGZ2YzhwcUpRVlRmV0w4VjZTcnZ6SHZ0WVpnd1lPbE50aTdXZlNSeGNzYnI2WXlWME1XMVVpWllIbEJyMVZIcU9sM2JuYkhNV1k1OHIwT2RnNnJ6NGg1ME9zbmpQSzhlLWdzLUt2aEo2M0xVa044NzFMRzh4X3JDSWlyQmVYT1RqZS0tbUtYV1pLWGl2eGRB?oc=5",
+      "source": "富途牛牛",
+      "publishedAt": "2026-12-19T06:18:16.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 51,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "富途牛牛"
+      ]
+    },
+    {
+      "id": "news-cg6a6h",
+      "title": "The Fed Just Raised Rates During a December Sell-Off. History Says What Could Happen in 2027. - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPaW5TM3hhZy1hdEFITHdNcVJUcVpjMjJ1Ylk5dVE1WTIyWGFFMUVaU1MtM0VhRkNUT1I2YldtVkdnSWxmVHJSQ2NYcEMyU2FqUFdXWkticHI3d3AxT3NmUUdGNTVMUFRmOXhBbWc0cUdxMWdZSE1fdDcycXBoanBOdWtRNnZqTThiTHpPMGlJTEgxQ19SQlJIRnhYV2NmelRINDRYQjhsNDRwUEx6ODFNRW1GMENSZ1FFTmhfeXRmNnFHaGg3blVzdnFUXzZlXzh6b2dYb091a3liQzRqRi02eVVIajdwZnp6VTFJbEx5SWNTNVFXcTdRS3plLWpXMXhEWTNvVXF5Yw?oc=5",
+      "source": "The Globe and Mail",
+      "publishedAt": "2026-12-19T18:22:10.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 49,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "The Globe and Mail"
+      ]
+    },
+    {
+      "id": "news-1qp955q",
+      "title": "The Fed Just Defied President Trump With Its 2nd Rate Hike of 2026. History Says This Is What Comes Next for Stocks. - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPd0hGQmM0OWtLelpFX0FUNEFRVml6alYzdzNEb3RFRXNCR2x0N1lheGpLTHFqbmt5X2ZybmtWTlhIbmpZZ1U0LXdoRVN5QWQ3WEJJdXRkX212YjBkanBNUUE0UTJGb1JITXQ1Q3hrNVRkbi04U1FTaHBQanhXMzB3bDh0eFEwdjRkVFJZUzNvN25tU241OE5fTnM5amZZeHpza2Q5a3g1WjBGeTh6SWxnX1VjS0loeVFWd010UzVEc2JNU2wwVWVOMW9SaVd5VjFrWWVZTXZyOTIzNHdkZll2aHl4OXpJWFRSUzRrSXh3?oc=5",
+      "source": "The Motley Fool",
+      "publishedAt": "2026-12-18T16:15:01.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 49,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "The Motley Fool"
+      ]
+    },
+    {
+      "id": "news-aq885o",
+      "title": "Inflation Replaces Fed Rate Move as Stock Traders’ Biggest Worry - Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ2dDb3NTcXVtdFFqci1KYjM2eUpabFZYa0ZVeGZieVpMUmE4TmdEeVJEVy1LMEIzcGY3RkZqTEljVWhtMWR2RkUzekNBaDVXWHVPN1J3Wi1DZnh5NDlEc3dTNFJrM1dwQXlxcXB0SlhrQjROSHN3YXc5UnhSQUtla2NCcWx5cGs0dVVKYWNSUVpJM2xVS09BR0I1QVh6T2JhMHFuaE1peEV4ODJIUDc4Ujdsdjg?oc=5",
+      "source": "Bloomberg",
+      "publishedAt": "2026-12-09T08:00:00.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 49,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Bloomberg"
+      ]
+    },
+    {
+      "id": "news-u389v5",
+      "title": "Stocks Fall as Fed Hikes and Signals More to Come: Markets Wrap - Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcVg1NDdHUlE5TlFVZ3VmbFIySHQycGUwN2ZEdlRrNEVjZEpmNUhqbFRWeUlCQWZMU3RCNC1uM0IxdTVGNzF5X1dybGJNNWhiVURDODdSMzVDbHQtSHRjczF3WG5pdkVDUGV4cUJRa05ONllLZDB3RVNOdHpSLTdLelEtN3ZyMFQ2cV84Z1VIWHo5U0JT?oc=5",
+      "source": "Bloomberg",
+      "publishedAt": "2026-12-09T08:00:00.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 49,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Bloomberg"
+      ]
+    },
+    {
+      "id": "news-155j41z",
+      "title": "Wall St Week Ahead Fed interest rate outlook set to test US stocks' fragile rebound - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMHNFaXh0S0JlOFJXZkVGbnIxeDd4T2pJMmpocnhjLW9hcU5ELVBrWWtLMV93WlY5TjFITmxHSTh1THdCT0c4anFNUGsxMVBNOFkzaHh3MTdjWGdLcm1hcS11N3Jmb2U3QlBROUQtc2ZkaGtLMGVlWDBwdUsydF92ZTNGbldMeHFhYVdGVjVsSmxxcTNUTUFrSkUxQnRqUGplN3B2Y0xEN1VqaUw1c1ZxNUVhNUZkMDFvU2dwTGpubkkwSE9KaVhSMU5JNA?oc=5",
+      "source": "Reuters",
+      "publishedAt": "2026-12-06T08:00:00.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 49,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Reuters"
+      ]
+    },
+    {
+      "id": "news-g94onk",
+      "title": "Wall Street ends higher as Fed holds key rate steady, focus turns to earnings - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQVNrQUVwN1c3SjBCODU1TXUwRy1hQ2lIQUxFZkJ3dGhXa0NZalhVTFFoeTU4MlB3VDRwWE1QRktITG5FZnd1eUVDTjRUankwRGgzRkRKTGdwZDVDbWUyTWVKNlRKVld5RVdaTllzZkVhdXUzNkZUOU5RWWNOQVJTY2xuaDJZZXlybC05LXRmTmpPb2RvVlliLWxBUXZVRldXU3kyY2pWb1ZmZlFNUU1KMmN4aV9wMk9Lai01YXcza0JqdDQ?oc=5",
+      "source": "Reuters",
+      "publishedAt": "2026-10-28T07:00:00.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 49,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Reuters"
+      ]
+    },
+    {
+      "id": "news-fo32ot",
+      "title": "Wall St Week Ahead: Inflation data headlines holiday-shortened week as investors hope for Santa rally - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0RiNWJzV0d5OTNlMF9sUGdnb0ppcEhNS2Jad0FOS2VTbUM4WjJUOWNzSWh5bmRkRW5vWFBnbjNzc1hsUTVKeEFieXVTalAwOHg5MkJvVUZXNmJtUERRMWh5R21KaWpMOFJfckp6TXVoeld5RklER1U1eExNTWtmN2FvZFFPblE0TWlqdnJrS2hDcGl4TVFUek5td0tKUWxCYUY5a1NQS0JWUF9mcURKNHo2SXE3dG9KSWVVazVR?oc=5",
+      "source": "Reuters",
+      "publishedAt": "2026-12-18T10:04:00.000Z",
+      "region": "US",
+      "category": "inflation_macro",
+      "relevanceScore": 48,
+      "relevanceLevel": "medium",
+      "reason": "Inflation / macro data",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Reuters"
       ]
     },
     {
@@ -1460,6 +1676,24 @@
       ]
     },
     {
+      "id": "news-o24jz8",
+      "title": "Wars, Fed Hikes, and 3 Negative Jobs Reports Couldn't Stop S&P 500 Earnings Estimates From Rising - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUUo2TFgtVGNyNUNjZzRqVkRIQU5PSWJYcjRHT1FtT28ySUptWGhDMnlVSWJkX3lLc0tmX1U5OHlPZzVBcG9MbENoMV9SRGw0YmZlTUIxWmVkaXUtdXRVVm9tRjF6SzUwakYwRHBIRHoydmVFZ3NuWGFiNzVDd3ZPZS04cVhZaHk2dGhBbkE2c3pramRLZVB4S2VRNmRac253cmhmeXpOd3ZNOXN1aThscHhRZXNUSHFEWXFsSDZHak9vSjFsclhRUldsVjRwQVdPUWdTMlROUGMyUQ?oc=5",
+      "source": "The Motley Fool",
+      "publishedAt": "2026-12-18T04:30:00.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 45,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "The Motley Fool"
+      ]
+    },
+    {
       "id": "news-sy84tx",
       "title": "Bank of England holds rates, says February hike ‘possible’ - The Economic Times",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdVJtdXFXdjVqdEYxelU0eXE5dmxBWlhqLUYyaGtzNHFWU0tUMDRDZlI0SVVBbm5tdWpGYWhfS1k5RW1fTllZbkpUUlVkSC1FNnRkcWlaYlFXM0t3S3JlVzJZbTkzVTNoaUtMaUxhR0lvZld6WGZaOV9yUWtOX0FCOWFQLVJZLVBvaUpvWFllWjBwQTlUVGFBYWMxZ20zM0JyWGtuUGEwWFpIY18zMmwwaUtyXzFqakFDR3Y3SkE5cVU5RTFmREFDcjZzUXnSAdIBQVVfeXFMUFlMZ0IxelVtdURlU0FCWFYxdXAwTDd3MnduNC1CVzJrUFF3MXRMbm9rdTA5MkRveWo2bXlkNkFYRGd3Zi1YY1FSU0JEU2JWc1R5OUlkaXQ0N1I0YnJ6MUhjdFZuT1h5YlNlWEhFd2RFT3BtdEN4OHFsdGxoOTRRVWthMFl0SGdCdVVfVHM2eVRqcWhiaDZjemJvYUFubFpVNV9ENHFXem9GUDdrTVZtRXdVY2FCSGhFVlFKbHg2MDhDTVlyS3pSdmRXQ0pZWnNpR29R?oc=5",
@@ -1475,6 +1709,78 @@
       "official": false,
       "corroboratingSources": [
         "The Economic Times"
+      ]
+    },
+    {
+      "id": "news-qgvhyt",
+      "title": "Wall Street swings sharply after Fed rate hike but ends flat - CommBank",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNV2VYUEhUNEZjTkhiMDR2cUk4VFlDRmpkVE82Wjk1aGcxM2pCeXVLaGt0NEhLVGU0b2ItWGRVbWJHVmRuTmZ1ZXQtRzFlN3dNdHowRmN4TnRQM0wtZUZSdDNaZ3drdXRuSGxQd3BGbEZ4RXlwdF9DbUlBVTk4VGc5VzlhM0pJVUlhb0E5WWdpSTU0WEtHczlkeHVDMzlOZ2FOTzBVazV3eXJoV1U?oc=5",
+      "source": "CommBank",
+      "publishedAt": "2026-12-10T00:27:38.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 45,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "CommBank"
+      ]
+    },
+    {
+      "id": "news-1t88bs5",
+      "title": "What’s Next for US Stocks After the Fed Rate Hike - Morningstar",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZko0WU1kUWFDbVBBaXdJT09qeTFSY000SVlCd3diMHFVMjNodUtGWFlBMUtkdmZSRmlmTnRmWXBYaGlpbHVpOTdyZHN2QjNMampxSTM3czM0VE5MMlk4OU1kVUFsUkZhMHBxYXJhbFlpNnQzLVgteXNySXplRkFDVVRHUHNha182TmJNUDRB?oc=5",
+      "source": "Morningstar",
+      "publishedAt": "2026-09-22T07:00:00.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 45,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Morningstar"
+      ]
+    },
+    {
+      "id": "news-1830u7j",
+      "title": "What a Fed Rate Hike Could Mean for US Stocks - Goldman Sachs",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWTBLZmZzeFJtcjY1dVRma3NsTVBuTU1JSjFNbTdVdDUyWFFLNWcxaVV6QkJ1OVd2NWFfal8waFRBdHpnNl9VQXpybzBjU1h3eG9NSjAzWVo1dUNybDZyVHRnWjEyYVc2a21KdEdHaWFVWF9RTkMtNmJPanlLam8zMHp3SjBVZ29tZG04NGdxZnlHWjB2TzFoQ2Ftaw?oc=5",
+      "source": "Goldman Sachs",
+      "publishedAt": "2026-09-11T07:00:00.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 45,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Goldman Sachs"
+      ]
+    },
+    {
+      "id": "news-1bwe4ck",
+      "title": "Stocks surge, Nasdaq leaps more than 4% as tech powers rally - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5",
+      "source": "Reuters",
+      "publishedAt": "2026-12-18T11:11:53.000Z",
+      "region": "US",
+      "category": "other_market_moving",
+      "relevanceScore": 43,
+      "relevanceLevel": "medium",
+      "reason": "Broader market-moving development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Reuters"
       ]
     },
     {
@@ -1856,6 +2162,96 @@
       ]
     },
     {
+      "id": "news-1noc6ps",
+      "title": "US Stock Market Today: S&P 500 Futures Rebound On Fed Tightening And Retail Test - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQREh2WDNEbkQ2U09qM0JwUlVfRm9YZ3ZVbk1MT3JiZnYtcHUxR3dkLW9iQ0tfVkNabi01MjJ5TzdtTWoyUmliMGE1bU5LTkR5ZzF4NWViVXNlTmVCbWVrYlQ0dEZtbU96d2dpOFo2c1VzUmFIVHFwUWd0ZG0wR0hiSVNwbWhaVnM2RzBjaERTdURjUQ?oc=5",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-16T13:12:47.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 41,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Yahoo Finance"
+      ]
+    },
+    {
+      "id": "news-nq55re",
+      "title": "The Federal Reserve Keeps Hiking Interest Rates: Will It Crash the Stock Market? - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNREljX28yQmFUMDB1Nm9ydzZ6QmF5enVTcExKeS1mWjM5ZTRETmlSX3RZUDNkRlBmSEFVN3ZxR2llbHZ1SkZnRExvX2lXQms4Wi1pSkFVSW5xWkpZVnZvV1BLQ29VUW1wUEl5MG1mX2xMcWNVUHctdS05eGxRWVE0R05RNXQ1TDl2LU9PZ3BqZmlWR3ZzVU5zTXBtcGRHZ3pucnl4Z3EwSXRjb3RHLXBrS2NfV0tvaG94ZW9ZWUpn?oc=5",
+      "source": "The Motley Fool",
+      "publishedAt": "2026-12-16T01:00:00.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 41,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "The Motley Fool"
+      ]
+    },
+    {
+      "id": "news-11ojzvk",
+      "title": "Federal Reserve Vice Chair Williams stated that further interest rate hikes may be necessary next year, while JPMorgan lowered its S&P 500 target to 7,700 points. - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOem54TUFGb1lkZTBfdm5MTzZfb3N4Z2xNbm1Wb0d1Uk8yM2E2QmpkTkVEQnhNUlhGaFNldjlMSnJBNG9oTFA5dDVQa0pvWDlnREZSN1NORzExV3Q4NmZmM01zSmFjQ3NLN1RHcENDcFZtZTdfbG1ZMmhxRzBGSWpJWjRiOTZsclNWTDBwYmFPM2h4WVNOeEptS2hURDJzN3Bmak5ZZHc5WTJkQ1doZFlBd2xhbw?oc=5",
+      "source": "Moomoo",
+      "publishedAt": "2026-12-15T22:00:00.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 41,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Moomoo"
+      ]
+    },
+    {
+      "id": "news-x8a1ei",
+      "title": "Should You Sell Your Stocks in December Now That the Federal Reserve Is Hiking Rates? History Says There's a Clear Answer. - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQYjFWTUVMNmtkNXZ4cVJWdmtmUEd3QlVhdDlreEc3aFBtb1JxaThMa1lSVGg3VmJ4aERDUkdETUhKUWVBc1IwbVhzbFRjZ192dnNmT01MM1JBa1hMVVFOeW1ibHozeHI3NHFhVFkxeGRsVE5aLWVyOGJZNEdhak1CVzc0VnZVN2hRS3J6VG43Tk9rWUhnVkQ2R01WLTBaTnAtTnJ5NllPYlJ4b1ZCYVhoYlc4aW1FUFlXR0NJNHdvU2JteGtFNEVIVDc1cTg2M2ZDVGc1bVFoeWt3ZHFCdmhLNzJ2MXVWazZLWUFXaF85anBqRlp4cUE?oc=5",
+      "source": "The Motley Fool",
+      "publishedAt": "2026-12-15T19:45:02.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 41,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "The Motley Fool"
+      ]
+    },
+    {
+      "id": "news-1qyg4o",
+      "title": "The Federal Reserve Just Raised Rates For the Second Time in 2026, and It Expects 2 More Hikes in 2027. Here’s What History Says Happens Next. - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYjJ2NlRhMEQxcUhmODZGMm4xZ216OTFtbDVuZUJYX1pFVU1lcVdjV05BRGFXYXoxbFJGS0RSbUpkVHNRZTFKSElzdWdiT2JnT2dWM1doSjdwN0dDamJkand2Si1scURpQVdiRWNVcE9OeldmMXlEQTk4SXBwMmdwM205SVlJNFZ6U3pWUTFtLUJNbC02bHBWeG5PMS1hVFlSWmpoMVpXdFFxSFcyQnE1UG9YSHRFNUQ1QXdoZWt3?oc=5",
+      "source": "Nasdaq",
+      "publishedAt": "2026-12-15T09:55:00.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 41,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Nasdaq"
+      ]
+    },
+    {
       "id": "news-1qqy4k2",
       "title": "India-US Trade Deal Fails to Lift Sensex and Nifty Despite Tariff Relief and $500 Billion Trade Target - Kotak Neo",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNOWlheWJiODUwQXE4a0hoUV94aGZRRGJ5SkduN2I2OU1FbmtwUUZhZVUwYzNtenhfUGlCemZlWEJMWVNvT2RGWlJ3NmlqRE15NExUQXBCNE9fLWc2bUZVdE5qWVJIb1VhVXBXeG9JMGZ4NDdocmFVY3B5aXZfbVpzMUE1Y1ZFTl9fblVWcXUwTTVmYWZFR1JlZFFMS0QxNG9tTmZNVFhrZkNBSTA1ZGw2b2hwS0xkYk1McTZOZTJUTHlfTGx0QjMyd1BtenBadW1pY1JfVkV1MWRpdUNI?oc=5",
@@ -1871,6 +2267,24 @@
       "official": false,
       "corroboratingSources": [
         "Kotak Neo"
+      ]
+    },
+    {
+      "id": "news-vtzdqu",
+      "title": "S&P 500 Falls As Fed Hikes Interest Rates And Signals More Are Coming - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWF9ud1RVV0UySUdsSXNQNDlvQmhiNDAyTkZGMHZfUHdOSE9va1R2RTMyRWFoZUhwU2ZraVlEZVVEeTRUSmtoNjNSblc1TGhnNnV4MDVWdFlMcTZoa2ZhbFdSeldsVDFpbGNJRDFjZUdkTmdoYkFDSm5aa2tlSzJMQjBzel9zXzhxVU5DOHZ0VUlQemNqTkJrZUI0VWV1QQ?oc=5",
+      "source": "Seeking Alpha",
+      "publishedAt": "2026-12-14T12:41:00.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 41,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Seeking Alpha"
       ]
     },
     {
@@ -1892,6 +2306,24 @@
       ]
     },
     {
+      "id": "news-c77coy",
+      "title": "Federal Reserve Hikes Again by a Quarter Point; S&P 500 Falls 3.19% for the Week as Wall Street Fears a Repeat of the 2018 Christmas Crash - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBnMGpqckJFa3BPenJfV1RGY3FFYjg0akExajZldkdwU1NPVGFfdFdhYmtReGVLWHQ0UmRVMm5pZWxtdC03VFRwNm03ajVnTHBSZUFhRmtkakplRnRyNE81OGpQZWhxTmd1R1BrLUVvVmhkTzlWeVE?oc=5",
+      "source": "BigGo Finance",
+      "publishedAt": "2026-12-14T09:35:00.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 41,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "BigGo Finance"
+      ]
+    },
+    {
       "id": "news-r8c9qy",
       "title": "Bank of England expected to raise interest rates for second month in row - The Guardian",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTlVtb2VnYW5sYW1ZR1R5bGRlM3lFcVJxNUJTeEpqQ0JOd2dfRXlwWjIwUDM1bzR6STUxdlAxU043eGNpbmFuY0RMYzYzQzNmX0REZG1WSzlWSHh3YTNYNGNXMFpiaDZBUm5zUURMRDlQNVFUR1pBdEwxb3htMEdyTnZqdksyQVhsdDVrYWs3UXRkc2R1ajFzTWQ3ZDFERXJTbm9VRG1NaE5kakpoVXZhVnBaT0xPMWlteS1BMGRR?oc=5",
@@ -1907,6 +2339,294 @@
       "official": false,
       "corroboratingSources": [
         "The Guardian"
+      ]
+    },
+    {
+      "id": "news-vyxzsu",
+      "title": "E-mini S&P 500 futures close at 7,085 after 25 bps Fed hike. - CME Group",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOd2Q1bjA5c0M1cEFUWURUcl9TdjJtdUctdm5yNGxNRWlsa21ZMmZFR1RwV2ozamt0LVJ2ZjFQZXNTTF9yb3k1UVY0cl9QNzMtZTIyLXBsSVpkVzZ0QWpWYlFWOXlEQzY1M1VYZHQ4M0FncUJDY2pwQlN5ZVFWR1dQTF9QV2I0WGhEZnAwSU9PWEFLOFBhVnVwUGxHc1FjbjlMSFBHRk9SdDdjTy0zZDZzMQ?oc=5",
+      "source": "CME Group",
+      "publishedAt": "2026-12-12T08:31:30.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 41,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "CME Group"
+      ]
+    },
+    {
+      "id": "news-1kjygo7",
+      "title": "The Federal Reserve Just Crushed the Stock Market. Here's Why I'm Not Worried About 2027 - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYTdmNDV6TFhKUWlzYVV0clhLTUtFY2pQSnI0Y2ZndDh2S09aRnRXLXNNVzU1Q18xTlcyN2dMX3dENVV2ZUpFWThuUUw2MXJRcU1NSWhsekJMQU1Zc2toeU4zZkZYR3RLaU5UVWhJYTdmR3oxdnFnZEJLZUhCY1BRYUFLUjFXcGhETXFSN0FjMFN1X0o1OVZMeEZTckpOdE9YVk5BUlNQUVhEblQ5T0ptbXVSekVvME92UXliWUlmbXBJS2ZCY2NLV1F3?oc=5",
+      "source": "The Motley Fool",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 41,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "The Motley Fool"
+      ]
+    },
+    {
+      "id": "news-12go1er",
+      "title": "S&P 500 Forecast: SPX falls after inflation data post- Fed decision - Forex.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOazRqeE1RZ2t5Ujg1ZlJJenI5dmlUZzVqSmZiYURELW9UQm9MZTJJbEVxVkhaZ3dNWjFVU1VyZ3lia0dVYkNlLXFLNWpVNkZkZFpHbTJoX25pOWh0b0N3bXlKZVp5Zm9HbS1Oc1Z1S0oyTEc5QUpEcmxCTE9RTVFyek80RzZTMXdhbm9kRF9ZUGRtMEJSR1p1WnhSQUJUSlpJVnNjSnpvT0pPbGJXYXB2NA?oc=5",
+      "source": "Forex.com",
+      "publishedAt": "2026-12-10T16:34:03.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 41,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Forex.com"
+      ]
+    },
+    {
+      "id": "news-ydxrmx",
+      "title": "CPI Keeps The Fed And S&P 500 On Collision Course - Investor's Business Daily",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZmVRQWdFS2hMN0ZpdmFuT0ZwS1JFS3Rlc0NGMWpVdTlSbV9jS2RJb0IyeVdMQ0Z4WW9aQ0dHN2FIVVBIS3hPbFM5V2dIVVlBbUg3NzdsNjAxWjNkN2tqWGZJaFEzQW9YdnlROVRBVVJsbTNpcGFST1RELVc0MkJKTlZn?oc=5",
+      "source": "Investor's Business Daily",
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 41,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Investor's Business Daily"
+      ]
+    },
+    {
+      "id": "news-10f28wd",
+      "title": "The Fed Just Raised Rates for the Second Time This Year. History Says the S&P 500 Will Do This in 2027. - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVTVhbzdaaFBIVktrbkxSd01jeGZVUnpfS3BaSzR4c0M0Q2RPVXg1MXRBQ1pTbUR0RXlHbmI4NV9VajZsWG94NllPLXhnMklIOVdIcFEwSVRoUkEyRjhJcFp4cW1OaURNbWZqc0w0d3ZYX003ZXgyeEdvN0pfZDkzOE95YW1sUFhhLTVNMGFteE9mbG5JZEJMa3E3ZWZHeEZjS0M2N3J3?oc=5",
+      "source": "Nasdaq",
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 41,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Nasdaq"
+      ]
+    },
+    {
+      "id": "news-n3u8vu",
+      "title": "The Fed Just Raised Rates for the Second Time This Year. History Says the S&P 500 Will Do This in 2027. - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNUF94azRQMUJ6eHY4d25pdjIxa09PMUFScl9jV3JtV2lQbHFIMHhxbTZWeERrRENjOFAyQXVQOWd6cU1PQzVPdDA3WGs5TFM2aEI4aEhpMlpXYW9kM1hlNU41SWoxZUxGQ29NT0lkWjBxMExTUEhRNHFmZi14YWFqRVU4N2NGMWk3T2wzTEV1aVFkY196bXV3cjM3Y3dMXzhnLXp2WDFsdl81b2lHLWc1Z29ERlJCTmlwMWRycDFkOFI4dGlOVmRGVnRXRXZFejJkbTlQS0RqRjRscDNpOFczakp3?oc=5",
+      "source": "The Motley Fool",
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 41,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "The Motley Fool"
+      ]
+    },
+    {
+      "id": "news-178vtut",
+      "title": "S&P 500 finishes near flat after Fed raises rates, flags more hikes - Raleigh News & Observer",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9McVdhcDVxd08zR2hCcXFTS2wxcTVlZGtMTHFwck5ZeFQ3N2hzZ1doYWJRVi1GT1pjVGhCX0hxeTY3b0ZFSmEyWFUzcUVKU0Q4RndFLU5RNFliRVZVanNtSlRzY3ZGU05YQzlrWTdBX2FQQQ?oc=5",
+      "source": "Raleigh News & Observer",
+      "publishedAt": "2026-12-10T01:44:06.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 41,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Raleigh News & Observer"
+      ]
+    },
+    {
+      "id": "news-1sjnnoe",
+      "title": "Update: S&P 500 Flat After Fed Signals Additional Hikes Next Year - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdnNyd1RIR2JrdzVvZzdTWGNyY0NkTWxFR09aUEJOMnl2aE1oT3d3OW5jQlh6bWotWldvS1ZhUHhKMk01NGptNklPMzBFSGtTR3VVazBiZUVVTWJmTl92VmxHaWt6eElNZndzMGFsdlhmUFM0UTZ2RGJKX3NBUXBiUHVTVWo3cmRUSkxOQnQ3NFhwZEJJbVdVZkhCaFRhTFU?oc=5",
+      "source": "Moomoo",
+      "publishedAt": "2026-12-09T21:46:58.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 41,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Moomoo"
+      ]
+    },
+    {
+      "id": "news-1nb7956",
+      "title": "S&P 500 finishes about flat after Fed raises rates, flags more hikes - Virginia Business",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcUM2Z3FPYjgzWjFTYUpJeEhKdmM1V1RvZ3VYbVB2VkJkTUx5MmZQU2dmS3loY1RLeHpHSmdiMFFCUHVrWXNSTHNkeW94MWFYWElNYk5HeTZyanpaYXRzTlJub2UxdHJjY0x6M2lvQ1VCam95LWJob0pLYWh1aE5GZUp5NVhVM04wU29uQkozN2FVdnI0SEExd19fcjc?oc=5",
+      "source": "Virginia Business",
+      "publishedAt": "2026-12-09T08:00:00.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 41,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Virginia Business"
+      ]
+    },
+    {
+      "id": "news-1hjlmb5",
+      "title": "S&P 500 finishes about flat after Fed raises rates, flags more hikes - The Detroit News",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNazdyVEE1MEp2ZGFSWHBvb2FvUXg0aUVaenV5blhDaFhDSURLd0JfeHJwNG8wWFVuSnRBeTVKT3hMa1lEMmEyWXY2TTl2U21KTFZSdVgzU1JZLVA1anZ3N3FjazZpVmU2ZmhrNnBrYS1Mazk0cGhha0VOb25zdE13WDFMbTByY2ZYeDRkSGlPVl9PNGxjZDZuLVFOSVBMeEdvSzEzX0pGZ1ZnZmNKRF9UNUxVa1U3dlJHb1IyY2MwZUhCRC1sSmR3TTlNdkRGLTVzU3hBa1k2dHVSY3FkMjYwZ3lRZnE?oc=5",
+      "source": "The Detroit News",
+      "publishedAt": "2026-12-09T08:00:00.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 41,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "The Detroit News"
+      ]
+    },
+    {
+      "id": "news-1f8z2om",
+      "title": "S&P 500 churns before Fed decision as Nvidia gains - Yahoo Finance Singapore",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXSnRMc0Qtbjg5UktBTmplUXd4TzM3QUotalhheGduSkhtX3lQQmhoalhTY25fclh6Rjg3dzdIU0pLWUctb3Y0bXU5VTFrenlKNnF3c1lZamNoaXFTQU5sREpXZGVvYTBJLXVoRi1FNDR5WnZuZk5Wd1ZwVkE5MVE?oc=5",
+      "source": "Yahoo Finance Singapore",
+      "publishedAt": "2026-12-09T08:00:00.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 41,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Yahoo Finance Singapore"
+      ]
+    },
+    {
+      "id": "news-1nfss5h",
+      "title": "The S&P 500 slips 0.5% and the Nasdaq 0.4% after the Fed's second hike of 2026 - Quartz",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5faVRpRlN4dW51STRzZTdDUE5ZNGhndE1LaGY5V3daek9KbHhIaEdCNF96QlVqMzRlX1habHZqWk1RSmhNQ3h3b1E1czNSTDFLR0w4cmVCODJKcnhQSW94ODQ4azJTMEJ4aDZJcjJR?oc=5",
+      "source": "Quartz",
+      "publishedAt": "2026-12-09T08:00:00.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 41,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Quartz"
+      ]
+    },
+    {
+      "id": "news-zf23hg",
+      "title": "Dow, S&P 500, Nasdaq Futures Slip Ahead Of Fed Rate Decision — Trump Demands ‘Lowest Interest Rate Of Any Country’ - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNLXJvWWdrdnEzWVRmU0ZkQTRQSFpONkNKU2ZpdFRFNkZ6aU9NZVdKX3NyM2NKb1V0anJPNm8yZEx0dGl4VHQxWGtSZjRRRW80aVFQUWRTSWhTWXBhVlhlcGI4NEVvRzMtbW5UNll2aDE3Y0NrUW9ad3pJZjdJVXA4cFNLT1JiU3RYV0dpaGQ0VzREZHFqWGdEbzhqajFTdU85RVhsM0JTRG85b2JDSFE2NzBsa3JISGlOdEJIeDU0S3R4TWFJMjVNbkhhQTB5UkZ1NVNZMUJLZlZaQWpYeGFocENfdV93cTVOZS1faVZ3ODBldFFLb19ocDdWUmowbURhQUpjaUQ4NnZQbzN6a0JHNUdpelk5dw?oc=5",
+      "source": "TradingView",
+      "publishedAt": "2026-12-09T03:52:53.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 41,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "TradingView"
+      ]
+    },
+    {
+      "id": "news-fu8j9p",
+      "title": "Jay Hatfield on S&P 500 9,000, the Fed and stock picks - Opening Bell Daily",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNak1JUXJJR3lEV19oNERFMGVCM1pqNjdBNW9ETmZGWmZFS1RpYjdKNFZKUm1BbnM3RDdiSGdiYkd4VVZhRTZtaTdRdEYxQmhpR2ZPOTdBMFpqRVJrZXpRUlhhQVBoam1lWjdCOHhaOGVRV1VIdmxPS3p4djNvSkhmWTNsOUF4V29SZi05RFp3UGF6Si1Ed2h4ak5HaVpnbWZ0NlJRSENjb0VabzQwc2lHbW9IYw?oc=5",
+      "source": "Opening Bell Daily",
+      "publishedAt": "2026-12-08T16:12:17.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 41,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Opening Bell Daily"
+      ]
+    },
+    {
+      "id": "news-1xdt5ug",
+      "title": "ES: S&P 500 Futures Slip as Wall Street Braces for Fed Rate Decision. Priced In? - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWlZPQzJpc1ZiUGNtZ1hJSU04aUxSb24xSFNlVm16RmVuVlRaZGZVWFlSUzVCdkFvei1zNE43UWZ0cHNnbU5nZ1hPZ2xLbVVfaTZqWWJ2NDlLeEZibjhFbUtPQ0JQRWliLVRIaFhWSE9uRFpnblBvS1dCWkhYSEREelBjOGx0NUlvUFJiVXBjRXIyaS1PUk9MbTVCSENjS2QyWDFUdkxLc2ZGZTRXTHNrRmZfRV9acHFwZUE1T1lXbVB5VDJ5dHFrdnh2eTRoNldzODh5VUh3?oc=5",
+      "source": "TradingView",
+      "publishedAt": "2026-12-08T08:00:00.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 41,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "TradingView"
+      ]
+    },
+    {
+      "id": "news-1v30ei8",
+      "title": "S&P 500, Nasdaq edge higher as hyperscalers lead recovery ahead of Fed meeting - Kitco",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVEp3ZTJ3OWQ1N0h4V0FTcVpUMjlZaFFoQ1ZVTzZMU1ZqZHd3cUU1dDlWWmwtSDEzdWV6WHVPbVpRbkxlWXRZM0tmSzhJMTltek5ia2hnQzFVWmxlbXZVTElSTnRpb3hDQTltVmprRDBXQlE0dHE3M2daNDcxN25qdmpCY3E4Sm5SakRTY3VQZkU4NGp3LWVlTFgyaDVVNjBqalh0TG80N3dIQ1RzQ3pPRm5OVkdBYXR0Mk5WdWZR?oc=5",
+      "source": "Kitco",
+      "publishedAt": "2026-12-08T08:00:00.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 41,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Kitco"
       ]
     },
     {
@@ -1928,6 +2648,42 @@
       ]
     },
     {
+      "id": "news-mv7q90",
+      "title": "S&P 500 Forecast: SPX falls as AI worries weigh ahead of Fed rate decisions. - Forex.com",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRGNiQ3p5NTQwNVpFcmRDb0V5c0g3MDFkRjRIWDFGUDY1d2VSNldwZ013amxzOXVpWG1SdFdiZmsyYklDQmxkb2xQcHBod25NUE9KM1hpcU40VGxaN0R6OVlGa29zZ2RSZjlCakVzQjRfVXZzOHBjaFFoNUVrNXpLMVQ0YW9FVVppU2ZmUEdQNVk4amQzaTVUaW9lNUZhY2ZSVklVZzBBZHVKSTJ2c0Y5VEZoYS0zVXFCQmRia0NzM28?oc=5",
+      "source": "Forex.com",
+      "publishedAt": "2026-12-07T14:54:03.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 41,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Forex.com"
+      ]
+    },
+    {
+      "id": "news-18ypn9b",
+      "title": "The Federal Reserve Looks Certain to Hike Interest Rates Next Week, and Here's What It Means for the Stock Market (Hint: It's Not Good News) - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLWlpTGNTbjAtMjNrdFI1Q1JaY1FYdTc3QmRZVzdGekh0ckZQY0lFdFJ2cU13N0tydWh3M2xSTEUwNWlvMjROYTJCc0I4RWNYXzhqdURuZ1ZwOV80RHN5eHFLdmRlMTNxaFhCZTBJTzRPWWp3N3Q4YWl3QkpIRXhtcnpGcFNoSnhvLWRTcTE2QzBDczcwNE9zWFBMMWJsX08zM1Vob01Fc3duaHNYZlFaWkdFLVJ0V19WaWpPbWV4bGp4U1k?oc=5",
+      "source": "The Motley Fool",
+      "publishedAt": "2026-12-04T08:00:00.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 41,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "The Motley Fool"
+      ]
+    },
+    {
       "id": "news-zpmzxn",
       "title": "Bank of England Sets Record £154.23bn in Weekly Repo Operation - Global Banking & Finance Review",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOR01CNWZHaGRWYzktMktjSzNzcmg5aXFfUlRRWEYzcTBiTUMwRTRWT3AyNHB2Y3FocU1STjEyaC1OUy1DQW5QUndpQ2VJZG0tRV9HSTVZR3ZUbU83VDNGd2NFdXlVTUlDa0xyYTdkSElPSHZjQ1pSYWYtcXVBeDE5ZEMtbXFCTEQxLUpXZ1AwNHI1SGRNaTR4VjViVUFCTXc?oc=5",
@@ -1943,6 +2699,42 @@
       "official": false,
       "corroboratingSources": [
         "Global Banking & Finance Review"
+      ]
+    },
+    {
+      "id": "news-13w3lt0",
+      "title": "S&P 500 Grinds Higher as Markets Look Ahead to the Fed - www.stonex.com",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPU25YZksyWUt3ZHJoY1dPbFRSakJZWXJvbF9KMG9ud1MxSzVKMVpjVkNYc0UwZ2dKTVAzdUNia0l5SkVhSkdDQ01TTk9pWUFjb29uUmNrRWdoeGVlNUM1U3R5QmpGdnpxa2Zzd0ZSTmVsVHVmRXZ4NE9rX0RJRk9xZ1MyRTZObU5wMUVJSHZwMkhRc2VhZFBfZ0FwRzNDcEhsYVYzUXk2RQ?oc=5",
+      "source": "www.stonex.com",
+      "publishedAt": "2026-12-02T20:37:17.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 41,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "www.stonex.com"
+      ]
+    },
+    {
+      "id": "news-1kkfqwr",
+      "title": "S&P 500, Nasdaq open lower as AI rebound fizzles, Fed in focus - Macon Telegraph",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1UcDJjaXNyeUxUNUFHMzZvbFBUUlFLcVJQLTZfMzlyc3hGOUFySGtHT0RaLWhvUDdJRmVNS0hFRXl4Q0hlUXZnZzhDQ25wNmZPSFlweF8tU2pFTjAtYWlHdlNGeTJXbXhpZ09IbXVKN29VRlp5RHBCVWtR?oc=5",
+      "source": "Macon Telegraph",
+      "publishedAt": "2026-12-02T14:34:00.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 41,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Macon Telegraph"
       ]
     },
     {
@@ -1964,6 +2756,42 @@
       ]
     },
     {
+      "id": "news-lhown3",
+      "title": "Stocks are caught in a ‘Fed put’ trap. Why the S&P 500’s rally may stall at 7,500. - MarketWatch",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUUNzc0RtNkg3N2JHbl9heTZDUmQ3NkxWbWtVRzFzQVV4VEJhSmR5UlNsWHJfMlVobDBpVUVGM3JIcjZGa2dJMlM3M3lwcWVuVnd6dk4wNFM2a0RfdGcxLWZsUmFuaVhuZGZmelF6UWw1RkNOX0R2azY4VW9jdGk0TDFsckw4YlZGZmdpSTl5ZFBfZEN1QWs1dnZGME9vM1FaSkFzXzM3a2ZRMmxiMk01ay1WRjBhNFV5NEYxYg?oc=5",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 41,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "MarketWatch"
+      ]
+    },
+    {
+      "id": "news-1v7yf26",
+      "title": "Stocks Are Caught in a 'Fed Put' Trap. Why the S&P 500's Rally May Stall at 7,500. - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNN1hTWnBjenAxTDIyZVQ1MmNySFpnWTg4TWNRd1pxNFZ3Y3M5Tlkxc1h2d1V4ME8td1RHT0tESDVIakwyblFDYnZhdUNQOXN0UzFHcTdiVjNmQ0NPa3A1V2RHWDR4RU5TSWVsSGFMZkhpQlN6ZmlsMnp3bVJsb0p0MDd5bC1uNFN6NXZXMG1FVjI?oc=5",
+      "source": "Moomoo",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 41,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Moomoo"
+      ]
+    },
+    {
       "id": "news-qs5swj",
       "title": "Watch RBI’s Rate Decision Key Test for Indian Stock Market and Rupee - Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYkVBQUpIZGNGVW9TWUdUQS1KZDJ6ZDlYeTAza2FOOHpXaWxOOWxyQkkzZFdoN2tWbUpySnZCYUxHUkd6UDQ4OW1SWU43MWRQdXNsN2kzQldUaFlZbmRRNmpRWHR6MXlSbVlEQ1YwR0N3dEpkNTU3QmRaTjdtYXFNSldiYTRMd3NjQWtncVdMZTBDbFI4SFdSbkUwNm9vdEM2VDBkR3JvTl83bUNrdXVlVw?oc=5",
@@ -1982,6 +2810,42 @@
       ]
     },
     {
+      "id": "news-dp79ic",
+      "title": "The Federal Reserve sends a troubling signal to S&P 500 investors - TheStreet",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPb2FLbERjWkMxNnVsSDRLQ0g5YnYwamhNUjhiM1pqbkxxd2xuRUxpbHMyQ2piXzlmdzl4TFFxQXhJMDF0NkdPZ3I0anU5UFd1QlpsakFCSFU1Q0V2ZGxvRno0NXBRVWplX28xT2t1aVk0VVJ1YktIeW1DcDRfbVI2VTg2NkRpY21SWnFTUFhUMXhaM2pvTjJNakkwbUhZMV9VakdRYVJMXy1KYms?oc=5",
+      "source": "TheStreet",
+      "publishedAt": "2026-11-27T08:00:00.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 41,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "TheStreet"
+      ]
+    },
+    {
+      "id": "news-1qp15bo",
+      "title": "Hawkish Fed sentiment coincides with sharp drop in S&P 500 valuation (SP500:) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQa0pSOUtVX1oySWp3eUViMzN2TE5IM0pWbW1SdFRjVXQ0TU1weHpQRmVuTEJWdVFwbXZWUV9PWGFmUWgtbkR6SHlmME5INUdBWXQ2ZXVSVVdwcjFwSExDYjNqblRQeXg2Y0RldFljVXU2ckRhSnkxYlBET0pxRUNNYWRDM1B4NjY4UFhuZ2FwUDZZRXVaT0E5T2UwbVhLeU91dzAtdDNXMU4?oc=5",
+      "source": "Seeking Alpha",
+      "publishedAt": "2026-11-26T08:00:00.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 41,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Seeking Alpha"
+      ]
+    },
+    {
       "id": "news-tsavvg",
       "title": "Bank of England to cut capital requirements for UK-focused lenders - Global Banking & Finance Review",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWTF4MEliaHZydWlidUpVQUJlOG5fMDNtQk4zWExoa0lGSDR3WUt5MXRZby1JMlZMYTFnVEFqa2RoU3p1NDV1XzZDRDh5MmpCNlNfU18zMlhVVl9YeTdjLVRzS1VNaEZyb19GWFBTZWRSSTdOZ21iekVocjJhWXRkdnlmLU1VU1dRUkN5VXVMVTVDT1dITVBxQXQ3XzlKZw?oc=5",
@@ -1997,6 +2861,60 @@
       "official": false,
       "corroboratingSources": [
         "Global Banking & Finance Review"
+      ]
+    },
+    {
+      "id": "news-bj7npa",
+      "title": "The Last Time the Fed Kept Raising Rates, the S&P 500 Fell 25%. History Says Long-Term Investors Still Came Out Ahead. - Webull",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1fZi1SdjRnLXNVaWJ1UERIbTdZUmVvLXFteHZHa2RMc1hCazRKLTNUV2FYOF81OHpLYnV6dVJpX1U1clg5SWc1UkV0cmg5VmVKTXVENEJtaTc?oc=5",
+      "source": "Webull",
+      "publishedAt": "2026-11-24T03:53:34.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 41,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Webull"
+      ]
+    },
+    {
+      "id": "news-1sqyezt",
+      "title": "S&P 500 Update: Nvidia Fuels SPX Recovery but Fed Risks Remain - Forex.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZW8zNUpZLWhWeHpLdmZPSWlINlZaYi1mamZ6SHhLZnRuRGVSSGFGQmhDMlYtNDFPMjNpMm5wM1c3TlVLajFsRGJJb0JIQms1Y2k1Y3lEOEUyNlpQOFgzT2l4WXd5RllOazhLQWZHV09xR3pwM1B1NW9PN0I5T2NMYk9pbzNGVkx3UkR1dV9idmJSa3BNTEN1Qnp0WkF6ak8xWXhtNDlBVEdhemtLZHZv?oc=5",
+      "source": "Forex.com",
+      "publishedAt": "2026-11-23T23:30:43.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 41,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Forex.com"
+      ]
+    },
+    {
+      "id": "news-2uegk9",
+      "title": "The Last Time the Fed Kept Raising Rates, the S&P 500 Fell 25%. History Says Long-Term Investors Still Came Out Ahead. - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRUZCbjZNS2NMWjhiM3ZGdmxTYkQyWEZVMnEza1kyQWFhVGMyT25RWGlkV1lJUDI4UE4tbGZwb1BrYWhRd1JCTWpaNkVQVWlWY3U0eEd2Q1R0OUhIZ1RTLTl5bDVrSm1WRk5zVGp4VE1jYi1IUHY2MzhpWGlNZ2JxTnFVV3hnalJSaGFONmdWVERxZEl4WFFGMWZNV1ZnWEhMcV9TV0NMYWdsZTAta2FFYmxRd09iUk5oMlRKYllVaVg1YVUzRTNDYzVqUktHRF9GQ0p3eEZXeDFNMlpS?oc=5",
+      "source": "The Motley Fool",
+      "publishedAt": "2026-11-23T08:00:00.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 41,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "The Motley Fool"
       ]
     },
     {
@@ -2051,6 +2969,24 @@
       "official": false,
       "corroboratingSources": [
         "Morningstar"
+      ]
+    },
+    {
+      "id": "news-1iiinb8",
+      "title": "The Fed - Government Bonds’ Safe-Haven Property and Inflationary Pressures - Federal Reserve (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTVNyY3RMRG44SkpzZ0k0ZEV0N3IzRzVadDJZeVgteTRUMjdwcXRKdGY0YVF4SDMwRDNGdnprNENiYnExbUk1X2dMZ2Y0dW0xZmZzdzI5SXlHc1lWeTB4RUhKdjRmbkpLTnJQdGt4VGRTdXctbGZnN2RfdHY4cDdrdEp4eEdFakVhOF9iWFVGRWpjZGxmUV9keUk3a3E4d0s1a0RPSzlUMlpvR2MtbXdKd1k2dnpXai10ekV1RWZxWmVFM25lTE1tSHUwaWlEQQ?oc=5",
+      "source": "Federal Reserve (.gov)",
+      "publishedAt": "2026-10-16T07:00:00.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 41,
+      "relevanceLevel": "medium",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Federal Reserve (.gov)"
       ]
     },
     {
@@ -2162,12 +3098,12 @@
       ]
     },
     {
-      "id": "news-v5dmen",
-      "title": "Stock market holiday next week: Nifty, Sensex to remain closed on Christmas Day, Dec 25 – Check MCX holiday schedule - Livemint",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQQWlUT2p1ZUdOVHp1VFpmaUR4dFJybkRJeU5XQjVFYlpxZlk1bGZFZHRBSmhoalo4T0hsZWlXMl93bnBUaUJJc2lXNDFRc3U0UVluUlVWZ2ItdlhpaFNob1NRUWdTUk9vYS1TVzM4QnpSNmE1V0s1OTY4TU1qY1paY0FVeU9kYVRObnR2RUlzbE55R3B6dDBlR2p1SnNDNWkxRUpSdzdMWEdFV1hpMWRIcHNCNEx0YVBNeXIyWmNhNHBTUVFjV3Bxbko4Q0tOaE1iWi0ybXMwQ0xoU09BeHc4N2h5eGdUbDBNU2FXZ2dmTXI0WThiVzlfcEFXUkJ0b3pkdUZ6WFZOS3VjY3JzSEHSAZMCQVVfeXFMTzczZGx3SUtDczVVdWlOZXZ4c1VFelVYV1E3Q2VPRUUyaGtvR2FfTWQzTjVuX3V0TEY2SnYzRVdlamRIMmRVdmRHWF9LRzFGRjNzY19DQWM1ZDF1WmQ1VDdSMnNkdlJGUkNVU25udk5XcjV2Vk9WcXp0b3RpVWQ1M2Jncjd3N1R1RTBSRVg2RzFLeVlsZmR5QUR3Wk5yRDVqaUFXUjhZZTYyUXBRNnQwc1JNUmo2c0t0SG1vNmFoa0lqX2QwWUZzLUozc0F2a3pTWGpnRmExNV9JRjRNTjB4amltNUxuYU9neElSaWRvaDNLOVZwbmh0c1BoTU96SzM0dUxvNjc0SThYdTB3ZUpZWnJXWHc?oc=5",
-      "source": "Livemint",
-      "publishedAt": "2026-12-19T13:32:15.000Z",
-      "region": "IN",
+      "id": "news-14pr8q4",
+      "title": "S&P 500 could post a third straight 20% gain, a first since the late 1… - Rich Picks Daily",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeXN6c0cyODM4UzktWFN3TUJmckcxRnNXeTJ2T3F1QnAwYUlQY0otczFLTnBhTGdscllxc1N0Uk9FeWJDUUdXazFneVpWbl95VU9YQldUOXN6OE94WVlIbm9zUnpEcGxSWFg3eGtDVjdYNEtJaDVMTFU1UWo5LU1HTWJMVm9Ka2p2NFBDNlNadnI5RVl4dmdTMTJB?oc=5",
+      "source": "Rich Picks Daily",
+      "publishedAt": "2026-12-19T17:00:00.000Z",
+      "region": "US",
       "category": "other_market_moving",
       "relevanceScore": 39,
       "relevanceLevel": "low",
@@ -2176,7 +3112,7 @@
       "corroboration": 1,
       "official": false,
       "corroboratingSources": [
-        "Livemint"
+        "Rich Picks Daily"
       ]
     },
     {
@@ -2198,21 +3134,57 @@
       ]
     },
     {
-      "id": "news-lrc1bg",
-      "title": "Indian Oil dividend announcement next week: Check PSU stock dividend yield, past payout-record date trends, stock return - Livemint",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQams2QllOdmp2b3ZlVEpQcGExTS10b2pESXNZb00tbVZGU2tUNUlWcEJOWmFPSjNoSF9jOUVtcEN2VGZDcHhiSmFjTzVTMnFWU01hazB5endjVUNYUjFsNngwRVMyanJCdGZ0SFdZX3VsWFpiLWhWVmNlQy1YcnBBc3hrZTY2R3ZBMFhKWTV4dm9HRXcwNUVKRWhUVWt1RDVWc19mdFFNbmgyVGt3NGVyRHF4cVVVeUFqdjUtTmljMnlEMGJPcTlNZldNR3hTNmoxMnhtRnNvdDZhVExORVZ2dnhqM2wtRlg2bzJ2dUxYR2pBMlJIQVVQMzJIbDN5Y0VuN3NEeFFkbnNzS2JpYXlNcklzTlNyd9IBmwJBVV95cUxQekFPbXROeTdiRVBya2laQ1UxQWxYRVk0bEsyN0F4ZW9Bb2hYMkhYQmhjTjJFdUxXS1VicmxOY2cwbHZ5dVdQeGpFelpobVdzMXZac2sxZmtGcklVQW1jSnpqQ1U3aEhuNi1qWGp3VVczOVVRUlpVNktWT3RDX2lWRElWS09sNXA5azAybER2NFJ3bjhzQU5oUHpCWXV0UHlSY2Q1NnBZMXI2bGtCcmxLMXVGNUdrTndEZnNGVkRhd19hWkppSXNoWmxsYXNXeEdWVGpTRXloMjV2WlhYZWZCZGo5QzQ2R1QtYzRsZTZWQUx4X09wNDBWM1VQRHB4QkVWR21wUW5yMnZBTHNaZVAyTW1NdEIwcXkyeFRN?oc=5",
-      "source": "Livemint",
-      "publishedAt": "2026-12-19T09:38:14.000Z",
-      "region": "IN",
-      "category": "corporate_actions",
-      "relevanceScore": 38,
+      "id": "news-idi7kr",
+      "title": "J.P.Morgan, Jefferies lower S&P 500 targets as market rally loses steam - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaFZWSGZtNk92bkZrQ1B2Ujk2aUxCT0d5S3VLZGJwU1MtVk5SaHFmdUFNVV9wdVpLOWNqSDNGQWhBOXk4c053WGJJYm9YZXdfWWFoMjVxdEdjVnJWa2tYNUd5dDFRMkNmSVJZSkVRRlFIdDlmMWVzVWo2bERkN1Z3MG9CQUdfbVpoc2xYR05fMUYyekdkSjZvTDhoakpnUQ?oc=5",
+      "source": "Reuters",
+      "publishedAt": "2026-12-15T10:47:37.000Z",
+      "region": "US",
+      "category": "other_market_moving",
+      "relevanceScore": 39,
       "relevanceLevel": "low",
-      "reason": "Corporate action / M&A development",
+      "reason": "Broader market-moving development",
       "matchedStocks": [],
       "corroboration": 1,
       "official": false,
       "corroboratingSources": [
-        "Livemint"
+        "Reuters"
+      ]
+    },
+    {
+      "id": "news-14tr0v7",
+      "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdGNzSlREWnRJWEl1RjIwUi1MYVlBQ0dOaXlpX3YzbEJpcTBJNzBOX3BCSUNEbUEwY0NuM053UG1R?oc=5",
+      "source": "Reuters",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "region": "US",
+      "category": "other_market_moving",
+      "relevanceScore": 39,
+      "relevanceLevel": "low",
+      "reason": "Broader market-moving development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Reuters"
+      ]
+    },
+    {
+      "id": "news-wn9r9f",
+      "title": "Citigroup Says S&P 500 to Climb 12% by End of Next Year to 8,300 - Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOREZaX3JNRE82eDF2Nk92Y3F2TmlrNzF0WmZhYk14bzJkMXU2R0Y1SDhCZEtwREdzbk13Vzk3VlNEbVprMjFLdHdheTBiWVVpdndlelAwbTdCcHR4Ujk3WTBjM3VJMllzN0tEQXJBZXZRM1AyZ0szNzNpcjNaRGgzN01kZTNpWHNUUlVobnVIb3VJdmdvemR5MUFBNHlVZmVhZXdiSlNDQmpFaWV2MXB3UzhXZEU?oc=5",
+      "source": "Bloomberg",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "region": "US",
+      "category": "other_market_moving",
+      "relevanceScore": 39,
+      "relevanceLevel": "low",
+      "reason": "Broader market-moving development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Bloomberg"
       ]
     },
     {
@@ -2249,6 +3221,42 @@
       "official": false,
       "corroboratingSources": [
         "www.theconnectmoney.com"
+      ]
+    },
+    {
+      "id": "news-vmoclh",
+      "title": "NY Fed's Williams says rates need to go 'somewhat higher' as stocks extend rally - CEO Economy",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOT3FjM05YdklhbFpXWVJHd3Y3TGhHMmVDMHN0Ul9lR1Jjb2gzMS01aS1xelBwcVgyemw1cUNEQTBwS2RZaF9YbFpMRzUzZEI5WFFZLS1ub3RSUnpZZkZJOGxqR3RsM1kwRF9qM2lFNEpIZUgzaHhreF9KNzhMMFkwT095TW80NmZ2UlV0SXVBdDU3SVN0YUxuY2Ftb3k2Tk92cUhz?oc=5",
+      "source": "CEO Economy",
+      "publishedAt": "2026-12-18T20:24:55.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 37,
+      "relevanceLevel": "low",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "CEO Economy"
+      ]
+    },
+    {
+      "id": "news-zg6rsg",
+      "title": "The Fed’s Hammack Sees “a Few More” Rate Hikes in 2027 - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNajdxYk1LeG1pVFZyUUR1bUs4ajd6WXRGQjNyODk5cC14d2xhNWU2bUVIeUZURVEzV3VMeFpmYWlBSl9aYjFIdHNHSFJzZmZKeDMydml2LS1HRlFvSTMweS1aTkVCS0FBVkdaNF9iMFZmRkl4dkFFUU44a3VtSllYSkhLTVFBTHhVNXY4NTNwNDI1UHltdzNCVUVpYw?oc=5",
+      "source": "24/7 Wall St.",
+      "publishedAt": "2026-12-18T17:43:00.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 37,
+      "relevanceLevel": "low",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "24/7 Wall St."
       ]
     },
     {
@@ -2330,6 +3338,24 @@
       ]
     },
     {
+      "id": "news-15dqf6d",
+      "title": "Stock Market Live Today: Sensex & Nifty Live Updates, Share Market News And Latest Trends - NDTV Profit",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5zSUlXeWQtdS1ndHkyZjQtbkIxQ05yUjkwXzJqZnZxd2xIUUQxVlZmU1FzOUJnRlpYMWZ0QUpaNmRXaWp4alNkM19n?oc=5",
+      "source": "NDTV Profit",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "region": "IN",
+      "category": "earnings_guidance",
+      "relevanceScore": 36,
+      "relevanceLevel": "low",
+      "reason": "Earnings / guidance update",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "NDTV Profit"
+      ]
+    },
+    {
       "id": "news-w3o4p8",
       "title": "Stock Market Today: Gift Nifty, India-EU Trade Deal To Gold Rates; Five Key Factors That May Drive Sensex, Nifty 50 On December 17 - NDTV Profit",
       "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeElFcjJCa2x4TTlzTG1GOXZPcjBlQXRYVElvb1Zpdko0aGZQUTloTXJzLUhjMERRYk9kSE9KV3FIQVFYRVd6dTE1bU85UjhmRFZtRkI3X2p0MFNlVEs2QnQzTlcyOXF0UDZqYWxCcmRIdHo2ME5uOW10SE1sMERqMTJKcHFXb3Z6N19CV25ZRXkyOEVaN2otTk9fMDNDU3lDNmZ1S2FOdHMtLWVBZXJEd0pjTHVhUGJHLS1IelB1MHBzenpkcmVWb002aHE4ekRxWUkxOUlvdU9fVTd3ZmV6dEc0MGpFVElJSzVDbW1WZGVZOV80VHpzZEU4UlVOQdIBhgJBVV95cUxQaWNreE12R0E1U0xkYmM1dHE3SmRheXI2T1YydzNwbVNlenVWTE5TcnRUYTJYT3NDeGFyVF9XSjJFM3E0Q0UxMk1JZXdIZEM1XzAzell6MGlWOUZDX3p2ekRqWVI5UnBDdzM5Y0pManE2LVdHUTM1SlJRVHViaDRWRmltT3dnYkFkX0tUY2FUeEFZUGFrMVZITnRKSndFY0ZfVlVWOTVzM1RuZHFxeElMX0YwVE5WWmh5SjFIcjY1NHVfc3FteEUyRHdmWnpydGlhMzRqNzJ4SzM1dU51WTdtS2xsTXRmUVdBbExpQWxYcHN3TDVhUDRQTWNXdk1GeERUMkoySjRR?oc=5",
@@ -2384,6 +3410,96 @@
       ]
     },
     {
+      "id": "news-be7u4j",
+      "title": "THE CLOSING BELL: The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - WPTF",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBrdC1lTTFfVk43bjAwQ0kzZDB1dTZLdFIxbXZQaUUtOUZfV3JFSDBZSFBPNThhdmhZNS1XZmFxM3FVanlhSG1jTjNhX1Y4Z28?oc=5",
+      "source": "WPTF",
+      "publishedAt": "2026-12-10T22:11:58.000Z",
+      "region": "US",
+      "category": "inflation_macro",
+      "relevanceScore": 36,
+      "relevanceLevel": "low",
+      "reason": "Inflation / macro data",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "WPTF"
+      ]
+    },
+    {
+      "id": "news-e14l5i",
+      "title": "The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - AP News",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYktIUm56NkhtckVsbk5fRUZqSHo1d1dXMjZ0dUxSdDMzNkJZNGdqU2xYRjV0dlRWMW5OVS1CcjVwT2E1Z0hyWkdyOHRTNVJQWUJkdGw4WTI5ZFhZbzQ1dDVqU19lazgwSjl6VmljbEFrN0tJUW0zeUtKdDB6aG5lelFoSFNvb0tZWUtQS2szOHZYZw?oc=5",
+      "source": "AP News",
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "region": "US",
+      "category": "inflation_macro",
+      "relevanceScore": 36,
+      "relevanceLevel": "low",
+      "reason": "Inflation / macro data",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "AP News"
+      ]
+    },
+    {
+      "id": "news-dnfhvn",
+      "title": "The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - Hartford Courant",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FOVA2MGQzUmVXSEVQUHlVWmRvZU0wbjcxcjV2SW96bUtBekpsLVJTN2FXVHlKQnNSaTlUWmx6ZVZwZ0hUVUVKbWZQRVZNSXJySEh6c2FYSldDMXRLS2l3SXRELTBnX1RkUlFZdQ?oc=5",
+      "source": "Hartford Courant",
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "region": "US",
+      "category": "inflation_macro",
+      "relevanceScore": 36,
+      "relevanceLevel": "low",
+      "reason": "Inflation / macro data",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Hartford Courant"
+      ]
+    },
+    {
+      "id": "news-zl8e2z",
+      "title": "S&P 500 drops as much as 2% following the latest reminder that inflation remains high - Audacy",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWHM2MWNCaGhrTWtyN3dETWNpUnl1WkdxYUhjVkdzdnBLZXh1SmhpaTNyRzVQRXVBczZzTmdhMlJkR3VJVnZSTlUwNngzVC14dGlFcWVlSE5kVU5kQVJlVzlYQ3hSdUh2WklYX19OWGhVREhud3haUXJOaTRJS2xpVTNqSi0xVWNqdHZ0TE80OTRfNTB6dDN1WWNiVGk2NXZWUWttQ1VUVm8wUnZMb3AtRQ?oc=5",
+      "source": "Audacy",
+      "publishedAt": "2026-12-10T04:29:00.000Z",
+      "region": "US",
+      "category": "inflation_macro",
+      "relevanceScore": 36,
+      "relevanceLevel": "low",
+      "reason": "Inflation / macro data",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Audacy"
+      ]
+    },
+    {
+      "id": "news-fbu9qe",
+      "title": "The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - KSAT",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOWJjVVdhdDRwTGN4Nlp2YVNlNmFxaDNOSVAyTEt6S3cwZUN1bDM5R2o1MWRiUUtMQUhVejN0MmF0TU1neEtaOUlzMW9KUnBsUnl3LTV2Z3l5dzBBWm1IWWN2OTFlV3hxb3p0Ty1QR3VZdWQ4U1lJbVFUYXBiTGl0RjVjdXR0QkxfTkcxbzdsWEdTYzdUY3I5MDdRV3d2VkJOZXN6VmpNN21LQQ?oc=5",
+      "source": "KSAT",
+      "publishedAt": "2026-12-09T08:00:00.000Z",
+      "region": "US",
+      "category": "inflation_macro",
+      "relevanceScore": 36,
+      "relevanceLevel": "low",
+      "reason": "Inflation / macro data",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "KSAT"
+      ]
+    },
+    {
       "id": "news-t92srb",
       "title": "JPMorgan Sees Nifty at 29,000 by December 2027, Cites Foreign Buying and Earnings Recovery - Kotak Neo",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaFNpUUtwZFZtOGJfeWpnWmFqTVRMbnFJaXFOOVh2QUVaLV9DS08zRWZmNWN0RnVXenVacGMwR3NuNFBrRGxsZG02QjRHU3hMY1Z4b3JMMWlqd2x6MWhRYW9FVDBGWWx3R2ktV2FtZVpvWUl6eHMyeVNiOUlORHg1LVNVWlNLSmIzTUs2VFQ2YkZpR1F4ZS1udklTWWZSdjlONnRYREk3QXdQYUZkTUtrRFZZYThldw?oc=5",
@@ -2402,21 +3518,21 @@
       ]
     },
     {
-      "id": "news-1ago8lo",
-      "title": "UK Energy Price Cap Jumps 26% in January, Highest Since 2023 - Crude Oil Prices Today | OilPrice.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUHQtRVBxVWx1MFlZMzdPR2lDQjNVWFpDRENRbHpjY2o2ZzE1WGlxdlVMcURaRkhZSFlTem1kRkRnX0Z2TkNMajVlN3NKVWV5SkYxeXR0UnpsOG5XTWY2Q0d6S19OdkRoRk11U0lUZW83c0NaTHhobHFGMXRIVmp0ZVZYR0hXQjByd1ZFNXp0alpjQkJfNUJ3WENPbUJxTzdfcVpZbFZkdlB6ajY3Qjk2Mk9Da2TSAboBQVVfeXFMTlpGWDFJN2JkeWlfcm5GcTl0SGpZOE83ZEc2TUZLcFBxazNuU1lHTHlBWk0yamZ0YjZ4TllyUkpJOG1Rc20xQmhuYXNhaWs4aUEybW9nQUQxLVJvWkNaWnpnZEpCelVlUTJnYTdVMHMyX1BKU0RwalZldFVzY0lLeXFUcmdVUUg1OFRrQy1KYVhnS2drd3Uzd0ZMclFZMVhaYWdOc29SWWQ3U3lNUktHN1c2N3Z5d3V5ZWV3?oc=5",
-      "source": "Crude Oil Prices Today | OilPrice.com",
-      "publishedAt": "2026-11-25T08:00:00.000Z",
-      "region": "GLOBAL",
-      "category": "oil_commodities",
+      "id": "news-ch3pmq",
+      "title": "UK bank sell-off masks positive earnings outlook - S&P Global",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONVBacm83U3RZMWh3M2phRGR3QkwxXzFZdHcydE9JZkZvTC1ZQkkxQ1I0ZzVCUEhHdkVKLTBZZjBmVnVRbUhHTnpibWN6NmRzY3NYcGZ3NUp1RElWSE82dEwtb2cySE14Z08wOVNyZjJfVnZ3c0Q4ZzcwV0VSRUpOM0pQSVdXbkJDZ1lwZjBNX0x2SlduV1NRSkd6U3JpZGNtZnZxNGtNeUs5M01GZnhSbHZqTVg1ZXE4UWs3cDZDaUx4WlJ0V3dCX0dncjVaNUNJZUtv?oc=5",
+      "source": "S&P Global",
+      "publishedAt": "2026-11-12T08:00:00.000Z",
+      "region": "US",
+      "category": "earnings_guidance",
       "relevanceScore": 36,
       "relevanceLevel": "low",
-      "reason": "Oil / commodities development",
+      "reason": "Earnings / guidance update",
       "matchedStocks": [],
       "corroboration": 1,
       "official": false,
       "corroboratingSources": [
-        "Crude Oil Prices Today | OilPrice.com"
+        "S&P Global"
       ]
     },
     {
@@ -2438,11 +3554,11 @@
       ]
     },
     {
-      "id": "news-1bplyyv",
+      "id": "news-7pc4ij",
       "title": "Carlsberg India IPO fully subscribed as investors back premium beer push - Reuters",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNX1d2MmRDTUZiWnktWmsxRWY5SS1TdU1nUGk1a0tJYXlVMzN5TklKcnh2bW0yRXBkOU5WbzVMeE1ucXcwSFFJaHZJSGZwcXJCMFM4bDgwQ2NwTlRDcEl2R1B3Y3Z0dWlqSUdMZFdCU09JXzFoZHVHOEpWM1RoNkxmS2IzZEE0M0RBVGdKWU16OS1Za1NqWFNndGpWaU1lcDJadFFJNXdjNjFzQk1IcEItaE5aZDlqVllKSl9qZw?oc=5",
       "source": "Reuters",
-      "publishedAt": "2026-12-18T05:10:00.000Z",
+      "publishedAt": "2026-12-18T07:54:42.000Z",
       "region": "IN",
       "category": "other_market_moving",
       "relevanceScore": 35,
@@ -2474,6 +3590,42 @@
       ]
     },
     {
+      "id": "news-mh7iw8",
+      "title": "S&P 500 Will Fall Short of Reclaiming Its Record High in 2027: Markets Pulse - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZU9RNnVrSFAxemVFQjI3US1uQWZrbEczODhUaTdLVlRkTllSUW5XV0pJTVRyY0U3bzIxblZmTXJiMmpVdlNCVkM5TFdnOFRnd3FiNkNoZGZQTnc0dGtsTHRVOFdfd0JqY3g5MGxaanNJemFwMHN2MnJlaEs4U1FUNjFmcTF6dmdobHIydVZuUzNwcmpONW1IblZuNUZlckVidHl2YjJrMXZQMlJWODB5MWNaZ2xISklMQUNlckdPMVZocTND?oc=5",
+      "source": "Bloomberg.com",
+      "publishedAt": "2026-12-16T15:40:00.000Z",
+      "region": "US",
+      "category": "other_market_moving",
+      "relevanceScore": 35,
+      "relevanceLevel": "low",
+      "reason": "Broader market-moving development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Bloomberg.com"
+      ]
+    },
+    {
+      "id": "news-ectaxg",
+      "title": "The S&P 500 is in a correction. Bear markets and recessions don't always follow - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTm5DeGJHejVWUHhCa2RES3A3NklOdlY0WUM0UnVOYjBkWTRGaldZQUlvLU12ZWUyQ3VfT3F1RnhXVEFxWEhPZnFXQlF2WEYxMUNfUWFVRUtDampTbWc3RlpUc1JiQ0JZZDhSaU80WUdKanh4bFRSRzBNOG1CRFl4QWtIMlB6QmpTbWZ5R2RjRnRRRHFzbDhkbHVXcWJpNzhZOVBveXp2V0ZmRC1HeTZJM2lNTdIBuAFBVV95cUxNaWstM2xzU1BIS191TkZCaXhOaEpBUkQ5OTlKNU9GV3hDRWRndjBxWXlxbTRxckhlTF9nT0g3RlNXWjR5STg5RnFGM1pia2MwS3lJYVpYYUJOUzlZWkZSVEo1N1h5TzJWejY2UjNSa1dyaS1pd0o5bGluYWMzNWJabnVfNm5hR1llVEZxOG9mVVlEaEJtOTRER0tMRFdxaUpCUm1iS0FZSGRpS1hHLWphaDZaYmd5NW1x?oc=5",
+      "source": "CNBC",
+      "publishedAt": "2026-11-27T08:00:00.000Z",
+      "region": "US",
+      "category": "other_market_moving",
+      "relevanceScore": 35,
+      "relevanceLevel": "low",
+      "reason": "Broader market-moving development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "CNBC"
+      ]
+    },
+    {
       "id": "news-2he8ws",
       "title": "India’s Motel 6 owner Oyo goes public on third attempt - Financial Times",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSnhEMWVORU1iOFVjRnY2RTNob1EwekNKdUNsVVhMa01BYTFDU1RBRG5fWDRmU2FIOEZ0ZkFOWDNpcGZzd0JkXzFic3ExRlppQWFSTm1uSVJrQWZXM3JBN2Y4dHo2VGVwUUI3MUl2VkliWXJnVUkwRlM3Ykp4ZTJPNDU5LUk?oc=5",
@@ -2492,6 +3644,24 @@
       ]
     },
     {
+      "id": "news-v5dmen",
+      "title": "Stock market holiday next week: Nifty, Sensex to remain closed on Christmas Day, Dec 25 – Check MCX holiday schedule - Livemint",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQQWlUT2p1ZUdOVHp1VFpmaUR4dFJybkRJeU5XQjVFYlpxZlk1bGZFZHRBSmhoalo4T0hsZWlXMl93bnBUaUJJc2lXNDFRc3U0UVluUlVWZ2ItdlhpaFNob1NRUWdTUk9vYS1TVzM4QnpSNmE1V0s1OTY4TU1qY1paY0FVeU9kYVRObnR2RUlzbE55R3B6dDBlR2p1SnNDNWkxRUpSdzdMWEdFV1hpMWRIcHNCNEx0YVBNeXIyWmNhNHBTUVFjV3Bxbko4Q0tOaE1iWi0ybXMwQ0xoU09BeHc4N2h5eGdUbDBNU2FXZ2dmTXI0WThiVzlfcEFXUkJ0b3pkdUZ6WFZOS3VjY3JzSEHSAZMCQVVfeXFMTzczZGx3SUtDczVVdWlOZXZ4c1VFelVYV1E3Q2VPRUUyaGtvR2FfTWQzTjVuX3V0TEY2SnYzRVdlamRIMmRVdmRHWF9LRzFGRjNzY19DQWM1ZDF1WmQ1VDdSMnNkdlJGUkNVU25udk5XcjV2Vk9WcXp0b3RpVWQ1M2Jncjd3N1R1RTBSRVg2RzFLeVlsZmR5QUR3Wk5yRDVqaUFXUjhZZTYyUXBRNnQwc1JNUmo2c0t0SG1vNmFoa0lqX2QwWUZzLUozc0F2a3pTWGpnRmExNV9JRjRNTjB4amltNUxuYU9neElSaWRvaDNLOVZwbmh0c1BoTU96SzM0dUxvNjc0SThYdTB3ZUpZWnJXWHc?oc=5",
+      "source": "Livemint",
+      "publishedAt": "2026-12-19T13:32:15.000Z",
+      "region": "IN",
+      "category": "other_market_moving",
+      "relevanceScore": 33,
+      "relevanceLevel": "low",
+      "reason": "Broader market-moving development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Livemint"
+      ]
+    },
+    {
       "id": "news-1ijn2mb",
       "title": "Can Nifty 50 climb to new peak amid Santa Claus rally 2026 buzz in Indian stock market? Top 3 factor, 10 stocks to watch - Livemint",
       "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOMGxRWVMzWVlLcTVtREU3bkJTcXQzQWZqTS1pTVc5dDBkR0FUUTBRVkxUa3pENlRkQld1WU1wNVpLVEFBdllmUWdDbGo5R0tZS0x0R3dIeEdBTWpQdi1zLVc1VmFReTc3dE03VW8zYldUem45OW1JMkIyRHFDenZTMVFZRDI1X0hwSmEyOU1OLXJQTno4bGxNT0sxYjNJc01hVWx2MUwwaWpWaUVNQm9MQmVuT2hLVFBnZGNabVZkcXRiVWxNR0E5SG81MUMzY3RtTlp4WWs0d0o5THJxWEdDWi1qLXQ0cENpbkZEaU8tLXljZllEeWtqZWtCbVNnXzlIc2pYY0tPd2o2cnRvd3g0YzZrNjQtVnfSAZwCQVVfeXFMT2ZiUmxWX2wxbl9pUmxWa2dvTXlPYkI2SUZlWVY0OWUzVHBJRkxRQkdBd0FVd0hnSFFyc3lvWkIwRVo5eHhPRi1ZV0NmbTNPb1d4SWR0UHpPV2tjRWtkZDhFOUhBUy1TbTlXQlBEZjNvbURfOWVYeVBMN0g2bHI0V211UW9MdVBIbklLUGc2ZjJwMUFpYmFvYmV1Mm1fWkNMMjg1dkFpM3k3eEZIdUI4eHdqVXpjWkRRVVJKY04zb2s4aWh3M2c1MFY3TGxNRjFzRDF6ZUFzNENvc2VoYU15YTM0Umhpak1ad0dtVVNuc1UydjFqMDhpc0RPdUo5QVB1ZndoVDR5Zy1taWYzSWtwVmNSUWNSZ3dkNzk4QVE?oc=5",
@@ -2507,6 +3677,42 @@
       "official": false,
       "corroboratingSources": [
         "Livemint"
+      ]
+    },
+    {
+      "id": "news-qs15j1",
+      "title": "Ten Wall Street Banks Weigh In on 2027 U.S. Stocks, With the Most Bullish Calling for the S&P 500 to Hit 9,000 - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15dTF3dURLV003MVBoWGVvQ2RqOTB1UmpYeGhVZVROU2xrRXhtNTh2NFR0NHo2VVRqa1hXVUFnaUprcjM3TXV0NC1ZQzdZYUhHcUhaNEdNR1ZVSVVyQzU2T0NwTUJ0bU0tSVdib0R4NVphZjlTbkE?oc=5",
+      "source": "BigGo Finance",
+      "publishedAt": "2026-12-19T10:55:00.000Z",
+      "region": "US",
+      "category": "other_market_moving",
+      "relevanceScore": 33,
+      "relevanceLevel": "low",
+      "reason": "Broader market-moving development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "BigGo Finance"
+      ]
+    },
+    {
+      "id": "news-gjh901",
+      "title": "Wall Street's \"Buy the Dip\" Strategy Fails: S&P 500 Gains Just 7% for the Year, Gold Plunges 16% in Worst Showing in Over a Decade - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0SkQ0VzBPLVo5a3dKS3ItamdtNHV6ZTJsMTBxb0QySmxzZG4wXzNrNFFiUkNSb19vdXdzeFA5UDJhQnNPY0NaQi1jbkVCU0xZR25GZHN3M3VSV1R3Wk9Tb1BNUDM4eDNsUERPYkJ3a2Rtb2dxX3c?oc=5",
+      "source": "BigGo Finance",
+      "publishedAt": "2026-12-19T10:35:00.000Z",
+      "region": "US",
+      "category": "other_market_moving",
+      "relevanceScore": 33,
+      "relevanceLevel": "low",
+      "reason": "Broader market-moving development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "BigGo Finance"
       ]
     },
     {
@@ -2546,6 +3752,24 @@
       ]
     },
     {
+      "id": "news-1njtdq4",
+      "title": "Stock Market Weekly: Nifty Falls 0.75%, Pharma Soars - HDFC Sky",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbHphc0ZYbUlXTmkyNDByaDJtQjhreVdXN1hOMl9uWnN0bl9jYUpyOUZvWHd0b3k0S1pfZ0xYSDlQUnVwSEVYOXRkUkVqc0lWSmVfbTJMMkJrYVcxLUZIeENJaHRhTElRRXJZYUhVU2c1RFlGWENad29FS3Y5VEhXZ1QtWDI4YnRIT0hkNUd2V250ZWNxSWRIbVRMQzMzSnU0eHZBMEduRGE0clFCd3dzajB1NA?oc=5",
+      "source": "HDFC Sky",
+      "publishedAt": "2026-12-19T08:13:04.000Z",
+      "region": "IN",
+      "category": "other_market_moving",
+      "relevanceScore": 33,
+      "relevanceLevel": "low",
+      "reason": "Broader market-moving development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "HDFC Sky"
+      ]
+    },
+    {
       "id": "news-15016s",
       "title": "Global Markets Today, Dec 19: Nasdaq Surges 5.51% This Week, Oil Near $90; What It Means for Nifty - NiftyTrader",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNGJNZzFocVB0cHpkLXRSRzN3VUl0bmkzLUE3dG1wbEdqajY1S2xTcXlndmZuTHRsd1pJUXM5alM5d3BBS0t1VFBFZGN6OEw2VVBLTXpJdUl5NTJ2MWt5X09wWlIydVRHRFJmUWdpQ0hfZ3M1VXpWZ1FEZ1FXcjJuREVB?oc=5",
@@ -2579,6 +3803,24 @@
       "official": false,
       "corroboratingSources": [
         "The Economic Times"
+      ]
+    },
+    {
+      "id": "news-1085mov",
+      "title": "S&P 500 Forecast: Is Market Weakness Taking Over Again? - stonex.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONS1VSGRXRnU5MVhjSVZMMEZJYVBtNWJaRnBoUDBZWWZ3OVJ6MHBGN3AwbEg0M0QzQXpmNEVfU0tZMmwtNzlqd2w0a3lJb1pyVFRZU19RTWhFTkZ0VVVTWjMtWGVLZ2M2MXh3VjBud3pVdzFyYlJ0cXR6VHdPa2JVUlNFMTcxdnVfcHA5SHc3a1dWWW85cERVa3pRTFlHaTJVemZwVy13?oc=5",
+      "source": "stonex.com",
+      "publishedAt": "2026-12-19T06:18:46.000Z",
+      "region": "US",
+      "category": "other_market_moving",
+      "relevanceScore": 33,
+      "relevanceLevel": "low",
+      "reason": "Broader market-moving development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "stonex.com"
       ]
     },
     {
@@ -2618,23 +3860,147 @@
       ]
     },
     {
-      "id": "news-witw4m",
-      "title": "Sensex Today | Stock Market Live: Nifty around 25,750, Sensex rises 100 pts; BSE, Sun Pharma, Hindal - IndiaIPO",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQ2lCanRxMVBmTG8yRVdLdE1mU2k1c1UxTUVUVzBkRk04U2tFWHc5MXRRZW5GckUxUGgtVE9TQV9nVFktMEZ1VV9YV3dSTHpMa0twMURLeXRJcnpqWHh0VkNMVUt0RWk4YlZNOWJYUk9KNEZOYVZiOEw1UGhUNDZlbDQzbWx0NG9yX09Ub2F0OElLdTFYd21wQlhKRzR1ZEhLRjFvMkZCUWFxQUtUbnMxZGk1Nk1DcTBuZGh0emxDd0RJUGNfM29N?oc=5",
-      "source": "IndiaIPO",
-      "publishedAt": "2026-12-19T01:44:33.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
+      "id": "news-1kj0v0c",
+      "title": "S&P 500 and Bitcoin outlook: AI worries and crypto sell-off test risk appetite - www.stonex.com",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQa3lrdVhxTlROdkpmcDlDdGw2eWVvVkNVZUxaTjQyTlZ6WkVRZnFBazdGZ04yeE9yN2ZQcG1lSkFhc2NWcnVRbktDbmQ5QVRkUVJCT05zdi1qTVJFTy05WGFZZHU4ZEtQc3F1QW5TYXhHRDNtTFY0RjZOSTVFLU01S09yUXBGZ0Q4aHRRZ1FFQTF2TDRtZXR4MlhEQnpIT3hLLUxRNWYxWjQzSGlJMFlYdG41SXFPdkpqV3lCRXBuMDVrT1V2dUE?oc=5",
+      "source": "www.stonex.com",
+      "publishedAt": "2026-12-19T00:58:57.000Z",
+      "region": "US",
+      "category": "technology",
       "relevanceScore": 33,
       "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [
-        "BSE"
-      ],
+      "reason": "Technology-sector development",
+      "matchedStocks": [],
       "corroboration": 1,
       "official": false,
       "corroboratingSources": [
-        "IndiaIPO"
+        "www.stonex.com"
+      ]
+    },
+    {
+      "id": "news-6ujgnx",
+      "title": "Stock indexes tumble as Trump blames the Fed - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdjg2YVJJQzl1WUczLXBqTjNLeDI0NmJ2Y0NjVk9kSE1Jdm5DQTlTX21HSm4tcHNWbmtYRld6UGQ1UzRkMWNUY1dXQlM5N2F5VzBxMlI0WlNnRkZKM3VucC11NjlTdUZQdXcyRW9WM0hMck11MlNzN0N4WjFjUkQwY2ZPYmRwcDREU05POVg2RXFhbHdxN2h1aFVCb0FsU0tkQ01sVF9CQUx6U1E?oc=5",
+      "source": "The Washington Post",
+      "publishedAt": "2026-12-11T05:44:18.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 33,
+      "relevanceLevel": "low",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "The Washington Post"
+      ]
+    },
+    {
+      "id": "news-1coq6he",
+      "title": "U.S. Stocks Flat After Fed Hikes Rates, Hints at More ‘27 Increases - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUzNQRm5hNkhHbEtIZ21wUlNsa0dfWUhaSk5rQms0LXZTQkVsT1pWdm1xRlB0NWlVZzU5TVdlakR0bjJUbjlzT2NUVGRqUXdSWXFELUFBa3p4LXMxMkRnMDlmOENPQWFGVDBMdnl0THEydlF0cmF3blEyQXJLYWpnNDhicmgxal9JMEVtLUpnMk94TkhLUGRuN3NKN2VnTUk1bEJlOWFDeTEycjJGSm1VcFJjZnFXZjA4Z3c?oc=5",
+      "source": "WSJ",
+      "publishedAt": "2026-12-09T08:00:00.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 33,
+      "relevanceLevel": "low",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "WSJ"
+      ]
+    },
+    {
+      "id": "news-mwflsh",
+      "title": "U.S. Stocks Up Ahead of Fed Decision - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMEczUERLZ1NUMlh5QXl6aFBkX1kteWRsaDVBc3N0QllIcENvRzFGc0VTMlhrU2taYUtvd1lzYlZZWG9nZXRZV2J0ZFBwa0tIbnFyS251MTJOeUZtQldzMmlCbnR0WUZKS3AtVkdEUnZUb1pCa2tfUjR4RmZfV0hMcVVtbWtHdw?oc=5",
+      "source": "WSJ",
+      "publishedAt": "2026-12-08T08:00:00.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 33,
+      "relevanceLevel": "low",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "WSJ"
+      ]
+    },
+    {
+      "id": "news-1ceipc6",
+      "title": "Wall Street indexes advance as tech rebounds, investors await Fed decision - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVEVkYzdKdE5oVm8xTldsTG04aGFQUGJLY3ZNY2dfaGpsdTloQi1TUzFxeUM0V21WaVNlQ1NQX2RuaEVMZG1DVEh3RHR6V0dUaUtteFJSZ0dNUEpsdHBvd3l6N2h2eWJ4aldSRUFNUllvSG5MLWdMOXdLMFNVSlh4cDI1by1ReTVCVlk2aGpOa1dzZw?oc=5",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-08T08:00:00.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 33,
+      "relevanceLevel": "low",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Yahoo Finance"
+      ]
+    },
+    {
+      "id": "news-1fvhghu",
+      "title": "Kevin Warsh's Fed Is About to Do Something It's Done Only 14 Times Since 2000. History Says It's Clear What Comes Next. - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZW5EOEROcFNPdXhtdWlVcDZaSW1kQ1N3NmMySnVWdm9nQzJPeUh4a3NDb0tiX0ZBNU03LW8zbEpmY0pzX0M3azM2VFRNa1o4NUU0VjU5TWlJNW9QQnNKRUpDUDN1MnNPWTdtRVlORmJmcWV4c1I4eDRaZm9NSkNzRXIwNGY2ZUk5c1ZMaVNkUlVhbzhQb3gwSGMwN29RY1YxTEhiemdDbkJjbG5fMGdNOENPb3ppaDhTUXY1VDZHc2J2OTA?oc=5",
+      "source": "The Motley Fool",
+      "publishedAt": "2026-12-03T08:00:00.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 33,
+      "relevanceLevel": "low",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "The Motley Fool"
+      ]
+    },
+    {
+      "id": "news-14mrn0a",
+      "title": "The Fed Is All but Guaranteed to Hike Rates in December. Here's the Good News for Investors. - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVi1teFZVZW5rLVRRNDdrNHItLVh0cmJwQ1pnYk5NRFg5dXJyV0FST0R3WUxySnBLQzBLdXpacjZ3bEgyVTZMTWR5UzB0MlF2Q282TFhoblhCNmxDaVc3RVdpV3NOZ0hGaEhHN0c4N2pKazFHWF9VZnVaTFAydFdpSFQ2aTdDNFFkUlJvcUVCZ1ptN3lZQ3VJbjVvTEpjS2tlNHFzcVRnS21ERDVmdFJEYWRn?oc=5",
+      "source": "The Motley Fool",
+      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 33,
+      "relevanceLevel": "low",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "The Motley Fool"
+      ]
+    },
+    {
+      "id": "news-1r48g1i",
+      "title": "U.S. Stocks Add to Gains Ahead of Earnings, Fed Statement - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbXFITkNuNWUwVzRMV055bkVYaTZWMmpSZTFCSnN1MGh4dWZJb0wyQVI3c1c1c0EyZFZRZHlsbWRVajExeEJzc0lDQWtUY2VFRE1QRE1zM0ZJak93QllaNjlvQTZKaG81STFFelRWNnpDd204ZFRWYnB1T3ppdXFHT1JTTndZYV80R3N5SFUwdFJwTXJpRWtBanNCOWwxU0pC?oc=5",
+      "source": "WSJ",
+      "publishedAt": "2026-10-27T07:00:00.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 33,
+      "relevanceLevel": "low",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "WSJ"
       ]
     },
     {
@@ -2653,6 +4019,78 @@
       "official": false,
       "corroboratingSources": [
         "Global Regulation Tomorrow"
+      ]
+    },
+    {
+      "id": "news-pl4p3q",
+      "title": "Stock market returns after Fed hikes, holds and cuts: What history shows ahead of the September 2026 meeting - Chase Bank",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZk5DYnRUeXFDbWpLeTI5QjFLdWNjdjV6YWNvRW1KZ2hCNlRKV1djZk1nb1RYMlJPeHFGUGh4MVY0OW1BblFCQlBENkhnZEtfOVVzMExORC12YVVPVHZubnRuUC1xTWNLU1YxcVJkZGY1WWNhb01BRFlSUFZNNjNrRUxCUGZtdk5SdnN6a21KVmozMy1IWk5fMVk5M2tKa3E4LVM3QVpOd2N2WWQzVmpzU1VMNmZCOGo1OHFBWllnZVp6N3ZyaDktUFZoRF9nTy00Z3pWd0dFNUtCNE9uM3IwZFdWUGFyM216Yzlnang1Zw?oc=5",
+      "source": "Chase Bank",
+      "publishedAt": "2026-09-14T07:00:00.000Z",
+      "region": "US",
+      "category": "central_bank",
+      "relevanceScore": 33,
+      "relevanceLevel": "low",
+      "reason": "Central-bank / rates development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Chase Bank"
+      ]
+    },
+    {
+      "id": "news-sc3l6u",
+      "title": "Indian Futures Market Costs Reach $558.60 Per $1 Million - Multibagg AI",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01elAxYjFwYWJTcGxWOEZuYnRKdjI1Z0FwOGhmdGFIa2c1ZG52M2o2Qjktby1oaXFFc0YzQkgwODUyanNjU2d2WW5jNVNoRi0ybF9CLUNTMElWZDJJZ3p4YkpmOFd1LUtBS29xbzdKZjJDT1ZlLWFIaGZzcnlFRzQ?oc=5",
+      "source": "Multibagg AI",
+      "publishedAt": "2026-12-19T21:19:28.000Z",
+      "region": "IN",
+      "category": "technology",
+      "relevanceScore": 31,
+      "relevanceLevel": "low",
+      "reason": "Technology-sector development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Multibagg AI"
+      ]
+    },
+    {
+      "id": "news-1rdp3fa",
+      "title": "US stocks rally, powered by tech shares - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dGJZVVBMUl9ja3NyOVBvTy1IYVUzdVlFLVd0aA?oc=5",
+      "source": "Reuters",
+      "publishedAt": "2026-12-16T11:03:00.000Z",
+      "region": "US",
+      "category": "other_market_moving",
+      "relevanceScore": 31,
+      "relevanceLevel": "low",
+      "reason": "Broader market-moving development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Reuters"
+      ]
+    },
+    {
+      "id": "news-8101j7",
+      "title": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5",
+      "source": "Reuters",
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "region": "US",
+      "category": "technology",
+      "relevanceScore": 31,
+      "relevanceLevel": "low",
+      "reason": "Technology-sector development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Reuters"
       ]
     },
     {
@@ -2689,6 +4127,78 @@
       "official": false,
       "corroboratingSources": [
         "Reuters"
+      ]
+    },
+    {
+      "id": "news-12b870s",
+      "title": "US stocks surge over 1% as S&P 500 closes above 7,300 - US Muslims",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeVBjajVGNXcwN2l4Q0xrdEpEdFZYVnJQSGpqNDlCSjlXVGZlNS1yVkx5QlJGVnZpZjYxemZKaC0xaklkbEhJUFhlV085dkdZMDlpZS1BQndRa1p6U3k5WUM3NWhjTWpuTTZXMU1JSG8tLUhhM0ZKWFBUU3hYZ05DM0tiSzQ1NzBDajNqc3d2a0psUdIBogFBVV95cUxOZk9TbVU2QXJvMlRtWG1ZRmdadFdXaEE0WDFLV1BvN215UHEzaG9hamRGUnhEdjB5VG5xYXljTExmZGhic0M1cjJwSjRhdzNwSXI1T1MzZHo1MWxLNEFSODVOalZLSGZRTTVqLU43cHhaNzZFbEI3UnRFa01PQUFYTTg4X1hnV183Qnl6UU5oRVlNSXAxYW1OQXBqMmt1cHl5UFE?oc=5",
+      "source": "US Muslims",
+      "publishedAt": "2026-12-18T22:00:18.000Z",
+      "region": "US",
+      "category": "other_market_moving",
+      "relevanceScore": 27,
+      "relevanceLevel": "low",
+      "reason": "Broader market-moving development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "US Muslims"
+      ]
+    },
+    {
+      "id": "news-1r0nkqr",
+      "title": "Stocks rally and the S&P 500 heads for its best 3-day run since 2025 as AI fears ease - Quartz",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5NZlQtMmhKdTFreVVZeGdXRmF3SzhNN0RPdWZhWkl3ZHZKdWQybEItbkkzZE9OenM3WW1uTXpvSXloN1p4NUNtTG1HOUZjdFFpYmxVRU5VcUxlVU5YMUZWRWgzaE5TczVWdWtPUC11VHMxQko5OWRn?oc=5",
+      "source": "Quartz",
+      "publishedAt": "2026-12-18T18:28:47.000Z",
+      "region": "US",
+      "category": "technology",
+      "relevanceScore": 27,
+      "relevanceLevel": "low",
+      "reason": "Technology-sector development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Quartz"
+      ]
+    },
+    {
+      "id": "news-angr0h",
+      "title": "Veteran Strategist Flags Rare S&P 500 Pattern for 2027 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdk9pRWJILTFUNzB1eWd5N0NXYlNZWVRleGV5aHhNXzdReGFxSmdBb05JNlhzRXdXSnNUV2w5R0tZRjNPQ083Sjl4a1dxZDJuNnJhVjhNR3hJejBGUFdMRzk2Yjg0OHViUldsZENUNHNZUWtiZUc1LVVuY0Y0MDVnWDhRYXlhV2ZyNkppZTk3VVdnZVVxQ3NTNzVpSVIwQXRGUFhWTXZhSXE5TzJfUlNqUFd3YkU?oc=5",
+      "source": "TradingView",
+      "publishedAt": "2026-12-18T13:25:54.000Z",
+      "region": "US",
+      "category": "other_market_moving",
+      "relevanceScore": 27,
+      "relevanceLevel": "low",
+      "reason": "Broader market-moving development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "TradingView"
+      ]
+    },
+    {
+      "id": "news-crfo7l",
+      "title": "UBS Trims S&P 500 Target to 7,700, Urges Investors to Stay Put and Diversify - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBfN2wxZWNwR3RoaDVRTlduRFBYNWltTjFVZWZqTzd6SXg2enVNRFJEV2VrYUJvQzBkSGVVSnAwb2RwNGItWGFidzE0dHdWaGRWd3RReVgtdzdiYmd6QVZrWnNjOV9Nd1lITjlMaktJVGh5UGZiR1E?oc=5",
+      "source": "BigGo Finance",
+      "publishedAt": "2026-12-18T12:55:00.000Z",
+      "region": "US",
+      "category": "other_market_moving",
+      "relevanceScore": 27,
+      "relevanceLevel": "low",
+      "reason": "Broader market-moving development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "BigGo Finance"
       ]
     },
     {
@@ -2745,24 +4255,6 @@
       "official": false,
       "corroboratingSources": [
         "Investing.com"
-      ]
-    },
-    {
-      "id": "news-jify1h",
-      "title": "India shares higher at close of trade; Nifty 50 up 0.57% - Investing.com India",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQlpxdWU0Z2E1Qms4V0xJM09GbmFiYXpibE9GZ2JNR1dvck5mRlM4X1RmZktvdDduNTdDVU1lSXQ1RG9GUDJYMGRWRXVUUE5wR0dkYXNNaVVxXzhXcHJyMFZDV016emlxOFBMT3h6OVVmZzQ0akZrUXk2N3ljQVl0R0FxRUEwdFdBVjktejFPbDVWT0t4YUdVS2tPT2FVamVtTnNLZDg0UnNVdmVWMHc?oc=5",
-      "source": "Investing.com India",
-      "publishedAt": "2026-12-18T10:36:00.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 27,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "Investing.com India"
       ]
     },
     {
@@ -2843,24 +4335,6 @@
       ]
     },
     {
-      "id": "news-v2lah9",
-      "title": "Sensex slips over 350 pts in early trade; Nifty below 25,600 - bfsi.economictimes.indiatimes.com",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNzVsRjJYZXJ2cnRKc19PcFF4NlNaVUxWS3paUTBsSzJBRGRZXy1ES0ZVSEpoRlQxMi1hM0J3ZHd4eVl2V3lEeXQyYlc1MjY1dkpwbHhZc3pFMDZNbUl3T2lOM2NjcG0xRUtYR3BObzNXM3JrM3BILU15cDZiS29vazVJTXNMRERkTUthOEppRWctcVhnb1AzMlZDcEJKcWdsRVpMYThHeWhZWFdTSzZ2WkRTT0ZadG5zMlFv0gHAAUFVX3lxTE1ZZmpWX2p4N1o2SHNmV1dDeEZYeGJUSWpGSzd0QkVNNlg5OGxJU2tYZHhjcGYzUGdSTGg3c2EzM2trYmM5QTRDaks2VEstWGRtQ3dwQ3BnQi12VHZYRllUdWdrTzc2bUd6RG9BT0JfeFVIbDdVS2R1dDQ1bWFRN0hVcHJRVmYwWlBZR3FQU2VILXNtSmFFa2dGSldHWEY0Vko2bXhhdEZiZGdqeHFoLUxSOEpKMUpoS0JwNnhMa0lUMA?oc=5",
-      "source": "bfsi.economictimes.indiatimes.com",
-      "publishedAt": "2026-12-18T05:32:19.000Z",
-      "region": "IN",
-      "category": "other_market_moving",
-      "relevanceScore": 27,
-      "relevanceLevel": "low",
-      "reason": "Broader market-moving development",
-      "matchedStocks": [],
-      "corroboration": 1,
-      "official": false,
-      "corroboratingSources": [
-        "bfsi.economictimes.indiatimes.com"
-      ]
-    },
-    {
       "id": "news-r2saaa",
       "title": "Sensex Today Trades Lower | Nifty Below 25,600 | Asian Paints & HCL Tech Top Losers - Equitymaster",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNExsTlI0RW9ERWw0WDJKaVlod0hrVVp6WXo4bG5SREpMMFhJR0xQRXhrZUh0S1c2RWtYZXRYSmxnZ2NucEc5RDVmUTd4ZlVGQTR3eTN5bmxnYmVHbnZjeGRvb040SG8yemVuSGg3d3JuRzJUUzdnaUMyYmlXUE94anE4WVUxVGh4NnR4M0ZlNjFTaXoycVp4VWNXQWdNYjI5eW0tSmw5UVpsZDd0cmZTNC1nRDlrNHd4clNVdDVVdGVJaGU2WHV6UG14X28zSThQTnc4cVpPaw?oc=5",
@@ -2935,11 +4409,11 @@
       ]
     },
     {
-      "id": "news-q17xm2",
+      "id": "news-i9b0gi",
       "title": "Indian investors pull out from domestic stock market as foreign capital makes record comeback - CNBC",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1hakNxOUc4alJpRldyOHFHVDZlMktCNlM1SnNLME14YTVSRFhtbktRYnljUzNGVTQwNmIwdkw1Y0twaW1PTTdmTmRrTVFKZUJKakh6S2Y2RW9Ob0xJV1lmbTlaa3R1WlVIQ1VGZk43UV95cDRSMUJfSHJ30gF_QVVfeXFMTW8zY05sOVRhdV9UTlZXcHgwZm51NnBaOURzZGtNS1FwSmd4aGF2OHBBcFZXalBFVXdGVnc3cEFIellkQXBmODFCYUEwVFlYQlFOODFiM0ZBN1FiTWhudXFGc2h0S00wQXhDeVVoRTZIZEdvT2d5TXdWSUVjb2VuOA?oc=5",
       "source": "CNBC",
-      "publishedAt": "2026-12-11T07:02:01.000Z",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
       "region": "IN",
       "category": "other_market_moving",
       "relevanceScore": 27,
@@ -2971,21 +4445,21 @@
       ]
     },
     {
-      "id": "news-1dilvec",
-      "title": "Inside India newsletter: India’s economic growth is smashing forecasts, but its biggest stocks aren't feeling the love - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMmMtMC1ZYXZVbWQ3OFdmVFpod1RlV2JxRzBEZ2hlZmM5NmV4NVZTVUtmbFJvZnRTc2lFVVNlNVIxcFd0SVktT0pvUGJnbjBodU1Xb3dJSlp4a1JNS3otSHIwTVpwWVZmNDl4Q3U2Yk1LNkZMS1dubDZqZ0c2MVcyc3V5RUFSY1ZR0gGOAUFVX3lxTE14amIzRGJYTjFlNWtTTjhkWElGLTVVQ3ZpWVFlX3lGSHotbEVDRkUwWmVjeGJCZ0pOTmxvRkZENEVKWGhnbVJEalcwSDlmQnE5SDV0b194REp1Q3lkMHJGdU5HZlVXdHhJS3R5Zm11ZGtVSDBCV1ZBdmxWb1NxRnJwWTFQMV9Hd3NTZ1NJN1E?oc=5",
-      "source": "CNBC",
-      "publishedAt": "2026-09-02T07:00:00.000Z",
-      "region": "IN",
+      "id": "news-1wcybzs",
+      "title": "Goldman Sachs Warns: The Santa Rally Is Really a Short Squeeze, and Four Pillars of Support All Exit in Early January - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9mZklFN0RtMjZiTkxjaWtvanBiMzRxRmw5dlQ5UzdKMEZOUEhVcnJaVkVtc241eG1yMU1SOG52OEVqeE5BSDVOOVlWaEZ6YjBWVUQ2dHE0Q1AxV25DYTUtQUVaUVFQN3otQ3VkTEhiTDNjQUV0YkE?oc=5",
+      "source": "BigGo Finance",
+      "publishedAt": "2026-12-19T07:35:00.000Z",
+      "region": "US",
       "category": "other_market_moving",
-      "relevanceScore": 27,
+      "relevanceScore": 25,
       "relevanceLevel": "low",
       "reason": "Broader market-moving development",
       "matchedStocks": [],
       "corroboration": 1,
       "official": false,
       "corroboratingSources": [
-        "CNBC"
+        "BigGo Finance"
       ]
     },
     {
@@ -3062,6 +4536,42 @@
       "official": false,
       "corroboratingSources": [
         "Business Standard"
+      ]
+    },
+    {
+      "id": "news-10orb49",
+      "title": "Chip stocks power Wall Street's sharpest rally in months as S&P 500 jumps 3.11% - CEO Economy",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc0ZfdEI5SElBZjRaaE5FQ29fOG1MemRlSXFCb0ZpOGhBTUFZZjJGN1RsNFlFR0ZadTRfQ1RFTFhVV2d2YUFWaVFxUkNPNnFsMklZOS1WUnFLSFdjd1pKRkRBeGtIRzNqSXdQNHF0bjhjX1B3Nll3VXJCcGFKSDJ6dDhnWUdZTnJyUWpSV3dLTnhFZHVzZUxpRDZ0ZVZma1lOUXFB?oc=5",
+      "source": "CEO Economy",
+      "publishedAt": "2026-12-17T21:24:21.000Z",
+      "region": "US",
+      "category": "technology",
+      "relevanceScore": 23,
+      "relevanceLevel": "low",
+      "reason": "Technology-sector development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "CEO Economy"
+      ]
+    },
+    {
+      "id": "news-1m6w9at",
+      "title": "Stock market forecast 2027: Why the S&P 500 could rise about 25% by year-end - Chase Bank",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOHFxMVN5eVZ0bDJVbGdiUlBlOTRTYnFoRExzTmZSdDcxUl80NEVXc05WZUpydkxndUJ6RXNocTNKMl9NNnlqWDZoTDJkcEY4S3BrQkEwOThhX1NyTGJqS0hoUW1vTVVVbEFGX0RCaHdFclExTzBCYl9tQnBpRUhONFF1eVhzMTUyZ284U25UZmVXMUVfaDlnRG1zbVd0eUlFT0dhQTlnc01nX3RDa0piWjFlZXpQT0lDV2pabkhkaw?oc=5",
+      "source": "Chase Bank",
+      "publishedAt": "2026-12-17T18:11:23.000Z",
+      "region": "US",
+      "category": "banking_credit",
+      "relevanceScore": 23,
+      "relevanceLevel": "low",
+      "reason": "Banking / credit development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Chase Bank"
       ]
     },
     {
@@ -3248,6 +4758,42 @@
       ]
     },
     {
+      "id": "news-lbtba3",
+      "title": "J.P. Morgan and Jefferies cut S&P 500 targets over three 2027 risks - qz.com",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeEFfTUQtZ21FTTM1YldxMGd1ZFZ2MENYWmZvaW1pUTVBRDg2RVo4VWdJV2E3Nm5QS1NDbUZFSXFHckFyOG1tMnNKd1h0dkNvaTF6Z0FHbDQzMkpWX1dZamthWkFndldiLWJmUVJwTko4ajlOVV9vaFRsOFRUVVcwTGxzZldKQ1lQc1VsUV9B?oc=5",
+      "source": "qz.com",
+      "publishedAt": "2026-12-16T22:13:03.000Z",
+      "region": "US",
+      "category": "other_market_moving",
+      "relevanceScore": 23,
+      "relevanceLevel": "low",
+      "reason": "Broader market-moving development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "qz.com"
+      ]
+    },
+    {
+      "id": "news-1faqqfm",
+      "title": "S&P 500 to Rise More Than 10% in 2027? ETFs in Focus - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeU5PczFNX0FEY0VqSnY0MFhmai04cjN0cmNXU1cyRG5IeWRTVXIxZHNScjNtNUNucGZoQ012elhUYlFQTWVhNGoyb1hkZUthXzI5TWlYemJTT0FuMmlFLV9yeHUwU2R3cVdXcHNxejBjcGYtTHZnblh0T1ZScTIybVVIem9Nc2M1VkdJ?oc=5",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-16T13:40:00.000Z",
+      "region": "US",
+      "category": "other_market_moving",
+      "relevanceScore": 23,
+      "relevanceLevel": "low",
+      "reason": "Broader market-moving development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Yahoo Finance"
+      ]
+    },
+    {
       "id": "news-1cs1gyb",
       "title": "Sensex Today Tanks 923 Points | Nifty Below 25,700 | 4 Reasons Why Indian Share Markets Are Falling - Equitymaster",
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRFZuaHZaQTUwY2lVbDZMSkVFRDJFX0ozaUUxM0RPZmc5QUlVMjRFSHkxcmNQWUN0SkRLTGJZWF9EVHFuM1MxZk5EMHNoLVhNajlKckJ1M2phekI3Yl9tdzQ2blVTTDdaSWhEOFZ2bkdhbUhkUWxlazZwUXYwWTF1RVBQbmtwb0dRaU9aVzcwYnh2RzVWQl9WdEZqNW5acTRvWHdrVlVRdG9YRFhWOURnUEF6LS1kUlE1U1l5QzkyRVRMMnFGeFliV3VtSlF0SWhGNHVaX2dnTlJPQ1JnazRrdHh3T0xVOGhGelVfMnJ3?oc=5",
@@ -3266,6 +4812,24 @@
       ]
     },
     {
+      "id": "news-iu3vue",
+      "title": "S&P 500 Forward P/E Drops to 16.6, Below 10-Year Average - Gotrade",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sZkY2aG9Mb2diR1lmSHY1TG9Kd1dsRFhsOTV4eDlDbW44ZHYxU1ludUtMZE4yaTZiNmFLeEdYZUlXZklLczl0N0Q2cG1CQk1Md24wcnJoc1NNZjJuTk5KZGVzYW9IaGZ6VEZhcFlUamdxQnI5RmJqOGFSVnNPN28?oc=5",
+      "source": "Gotrade",
+      "publishedAt": "2026-12-16T08:46:00.000Z",
+      "region": "US",
+      "category": "other_market_moving",
+      "relevanceScore": 23,
+      "relevanceLevel": "low",
+      "reason": "Broader market-moving development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Gotrade"
+      ]
+    },
+    {
       "id": "news-1kq2nqd",
       "title": "Stock Market Update 16 December 2026: Sensex Fell Over 250 Points; Nifty 50 Below 25,850 in Early Trading - Kotak Neo",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOU2liNmhCcU9YbWJSTGJEQVFYYS1kb2RicHBOTTdBbDFKNGRjTVVLRFNKdF9fOXhMZl9IOGVaREs2cDMwSDhJSUd2b1o0Y1BfT3REdERPc3djZzd2MldCdTlvVHJyQ3VnclozcUNGOTlqTUlValVxLUNVanRueVU4eFNDRnJMX1JpMzNocEs4U2dnUUFTQ0xHanZvd0F4WHBHNlZwcFNVdEY0VU42YUNLcXlSWS1tblBIYzNVdW83T3p4cG1yTnB6cVJ4U2RXeE9fRFZET0FBZldlM1ZQTVE?oc=5",
@@ -3281,6 +4845,24 @@
       "official": false,
       "corroboratingSources": [
         "Kotak Neo"
+      ]
+    },
+    {
+      "id": "news-1sbj9mq",
+      "title": "Stock Market Today, S&P 500 Falls 1.2% to Close Below 7,000 - Gotrade",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOX1BJQWRNcDZqb0pvc09TMmI2dTFoNDZiYVVCekxmUldvME5aQ3pDQmJXYXlCaEZhN3dBQTRFeWwteEY0Z1NjbU1vYVBhcV9iRHYzQ0JET1FIOGVqdmJZdkpzQ0lKSFlyQTlsMWNKcF9WT3NyT2dkUTVTRWVQSm00TEdLWkI?oc=5",
+      "source": "Gotrade",
+      "publishedAt": "2026-12-15T07:32:00.000Z",
+      "region": "US",
+      "category": "other_market_moving",
+      "relevanceScore": 23,
+      "relevanceLevel": "low",
+      "reason": "Broader market-moving development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Gotrade"
       ]
     },
     {
@@ -3320,12 +4902,12 @@
       ]
     },
     {
-      "id": "news-qm2x6u",
-      "title": "Sensex Jumps Above 700 Points, Nifty Surges Above 25, 900: Key Reasons Why the Stock Market is Up Today - Kotak Neo",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSFhuSkJiQ1p6aHRjNlNGeERnd1dVTlB1S1V3YTE1aDFLdjl0VHBSVkRneGdaVzUtVjZzSzRIVVB0OXhsVlFhbDY5dW54cTdjRTk2SlhJbUhYcDZtcDFobzNXZGl1S3FUMlFzZ2RmRmZKZjNhajRrUkdIV0ViNnI0Nw?oc=5",
-      "source": "Kotak Neo",
-      "publishedAt": "2026-12-11T08:00:00.000Z",
-      "region": "IN",
+      "id": "news-rrukgg",
+      "title": "S&P 500 drops 1.2% after an early gain for US stocks quickly evaporates - AP News",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeGJfUGgwN2dWV0xCU1Fma2FPdWx4dGo3S1FKb3JtRThUZVBfUzhEbVVhR2U2dUQyYzdXM2lUZzk3RnJ0VjJnUG5hTXFCZ3R6ZGFEdWtnc0ItMXhfWFQ4c0FOS3JESTlCYWp2OWdWSnRhVVN5OWhKZ0g1bmdPNnlhX2VZUFFDR0daRmZ5bncxaTU?oc=5",
+      "source": "AP News",
+      "publishedAt": "2026-12-14T21:44:00.000Z",
+      "region": "US",
       "category": "other_market_moving",
       "relevanceScore": 23,
       "relevanceLevel": "low",
@@ -3334,15 +4916,51 @@
       "corroboration": 1,
       "official": false,
       "corroboratingSources": [
-        "Kotak Neo"
+        "AP News"
       ]
     },
     {
-      "id": "news-9bgqi8",
-      "title": "Stock Market Update 11 December 2026: Sensex Fell Over 250 Pts; Nifty 50 Below 25,650 in Early Trading - Kotak Neo",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQnR5Q1lXb09YbkR3dVN2WC1EYUtXcnI4ajBadVRyMWFzRWNMdTRvY0hZZFJURmRMTWZpWjBSckZlbVdKNk5aV3Y0eVRGYzQzTHRKRHhFMjRhZzhHR3duMEhXUWtVNmh4cXJMc0VGVlRjMEpQTGRrSWxFdjRzUk5CNzdGOXFrZGJ0eEVGVkdsU2VnSDd4cEUtUGwwOFk1d1JLRkY4b2w1VHE5QkRMRGxkbDRrLXRqUExrMnR6UWdpXzhOQktIZkZMY0FMcWdaX1pfU3hDT29Gd2dxUQ?oc=5",
+      "id": "news-dlko3",
+      "title": "S&P 500 Forecast: Is Market Weakness Taking Over Again? - Forex.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLXFKYWRzZGdFQVJkUlY5SU9Ub3dJU2VZenMtVHduMVJjX2F5dGdteW1hcGFhazR4VUJRdmdDbWN5dFRCTmlvU0l0NGE0aGhVSWR5VU9jM0gydnF2bzVBdlJrNmk4TWozNTBQNWdfZE1TWXNDM0VuNHczdzY2RVJzdnEwUzJCMUlXWkN2aHRoWmdKQ2hfRVJ6X1VEVllLNFdu?oc=5",
+      "source": "Forex.com",
+      "publishedAt": "2026-12-14T20:52:00.000Z",
+      "region": "US",
+      "category": "other_market_moving",
+      "relevanceScore": 23,
+      "relevanceLevel": "low",
+      "reason": "Broader market-moving development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Forex.com"
+      ]
+    },
+    {
+      "id": "news-1vc61pd",
+      "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil - The Detroit News",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdy1Ra1NZNk0yNWlya2VTQmVzcDl4LXVyYUNJMWQ2WVg2b2Y3LWdsYXNuaHJNUzNDY0xBckluYmE3V2M1ci1OLTBvWFlkcER0X2xrOXFnVkR3UU9RTGpLWXJGNG1VVlRyZ3piUEpiSEVXQURKTFhHbHRmVTNjdkIxNGlwN0p0cVZ4OGxMOXB0bGEtWF94ZWtsd1VtR0xXeDRVTlVKcnhXVVZRS3lPN2ZXREF2TWdYSk1JY2ZsaGZuaTlNYk5KNE10N3hFcG5SMkNZOGJV?oc=5",
+      "source": "The Detroit News",
+      "publishedAt": "2026-12-11T21:45:00.000Z",
+      "region": "US",
+      "category": "other_market_moving",
+      "relevanceScore": 23,
+      "relevanceLevel": "low",
+      "reason": "Broader market-moving development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "The Detroit News"
+      ]
+    },
+    {
+      "id": "news-qm2x6u",
+      "title": "Sensex Jumps Above 700 Points, Nifty Surges Above 25, 900: Key Reasons Why the Stock Market is Up Today - Kotak Neo",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSFhuSkJiQ1p6aHRjNlNGeERnd1dVTlB1S1V3YTE1aDFLdjl0VHBSVkRneGdaVzUtVjZzSzRIVVB0OXhsVlFhbDY5dW54cTdjRTk2SlhJbUhYcDZtcDFobzNXZGl1S3FUMlFzZ2RmRmZKZjNhajRrUkdIV0ViNnI0Nw?oc=5",
       "source": "Kotak Neo",
-      "publishedAt": "2026-12-11T04:59:30.000Z",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
       "region": "IN",
       "category": "other_market_moving",
       "relevanceScore": 23,
@@ -3374,6 +4992,24 @@
       ]
     },
     {
+      "id": "news-1dmnatp",
+      "title": "Stock Market Update 9 December 2026: Sensex Gains Over 300 Points; Nifty 50 Below 25,950 in Early Trading - Kotak Neo",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOZWNjaEs0c3ZaVjd5TUhTb2F5dG1DUVhyM1ZTVzI5Q0R6dFlLUjZCSmNVTDJMejFraWN0cGhhZER3Vk5lSEc5NkRUZ2dEOWJxa0ZQWHk1ZXRRajFib2tSa1VsM2VzY3lPdlRkOXpQaHZUTUZHb0dqdkwxUlQ0S0JvSEtkRF9KVXBhR1VhMUZ5cV9YZjg1eWdPTG03bkticUViZWQtTkdvUHI4RUZlNnd4ZzhzMHJZWlRmVmRDWmJvVElrM3gydmVhUGVodXBYV0lvV1dPU2JwMHJnYy1rd1E?oc=5",
+      "source": "Kotak Neo",
+      "publishedAt": "2026-12-09T08:00:00.000Z",
+      "region": "IN",
+      "category": "other_market_moving",
+      "relevanceScore": 23,
+      "relevanceLevel": "low",
+      "reason": "Broader market-moving development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Kotak Neo"
+      ]
+    },
+    {
       "id": "news-1rkl00t",
       "title": "US Stock Market Timings in India Change From December 7 as Nasdaq Introduces 23-Hour Trading - Kotak Neo",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeE5PRVlRWnJpbERCb0txWDBNel9IbW5iTkxuNUFEODB6enJ5ZG4xMW9kdE5tWWtGc3FKWXliSWsyRHpTSUEzbEZtdWN3MWpmc1A2NS11WFBlelBqaG8yQUFIZ1lVOWJLX1ZkUW00MHpoMERYSWVYZWdJMFA2UGdPdE1wWXJ6U3luaEVRbU5aZHBxRmx2aHYzdG00bWF4bS1kTHcxX1RJNmJHSXFTakFXUjkyWk91X3hoVDlJ?oc=5",
@@ -3389,6 +5025,60 @@
       "official": false,
       "corroboratingSources": [
         "Kotak Neo"
+      ]
+    },
+    {
+      "id": "news-14oqqb2",
+      "title": "S&P 500 and Nasdaq post worst November since 2008: What to watch in December - Chase Bank",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUXl2Yzc5MWZkUXpITUllcVo3LXZXbVJfUTI3ZVUwN2JlcFVhcW83Q2JEUFZzdFBhNDVRY0tta0k2ckVPRGp6MUlySUE3VmVqZHVpSzNURE5RSzFTbGVXU1BZOV94VThpemd1d0Z0XzA2RHRyank2b1FmbGNMUU1nTjdjSEUwRndLUTZMSlg4ek9aMlFLdUVnOHN5ZVgzSU1UWHRfVW5oTWo?oc=5",
+      "source": "Chase Bank",
+      "publishedAt": "2026-12-07T08:00:00.000Z",
+      "region": "US",
+      "category": "banking_credit",
+      "relevanceScore": 23,
+      "relevanceLevel": "low",
+      "reason": "Banking / credit development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Chase Bank"
+      ]
+    },
+    {
+      "id": "news-t2ekvg",
+      "title": "Stock Market: Will S&P 500 Open Up or Down Today? - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUmRyQ1dvQXk1UmotU0R2ZlVCbG5mUjA2aDRaa2hERUR4VmNfZ3p0Nmw1eXFjSWhRekR5amw2cG9YZGRQTW0zTFJpemNCendiZWE4VTlGRGtvYlhrZzZaOWdEX1JPY3p6Um5BcGZvNmpFV1FaQVEtZjFCeHpxbUtCX09hRU5FODFOSXJOLU83Y2hnUQ?oc=5",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-06T08:00:00.000Z",
+      "region": "US",
+      "category": "other_market_moving",
+      "relevanceScore": 23,
+      "relevanceLevel": "low",
+      "reason": "Broader market-moving development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Yahoo Finance"
+      ]
+    },
+    {
+      "id": "news-tnp37s",
+      "title": "S&P 500 Forecast: SPX rises, extending gains with AI stocks in focus - StoneX",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTVJBcG8xSjBOTGZWTjU4MUpNRWljeWQ4cXhtWWFsUkFNeEJTQUZOdk93Y3FLUDBETDRXUXlZWXE3QXM0aTExMXdMbmxHTmpyMVRabk5ZQkhhNGNGVDNDMFFuU0VSUGFUTENmUWRFQ1NBU2c4X2l5Z3JGVFk0LVF3R1FSNEVLdUo5bTUxYU1vNHpGc1hpamZxV3RpS01tMnlRQi1aZXRjQnFHaVZWNWZpNXd0YUstTGM?oc=5",
+      "source": "StoneX",
+      "publishedAt": "2026-12-05T15:38:03.000Z",
+      "region": "US",
+      "category": "technology",
+      "relevanceScore": 23,
+      "relevanceLevel": "low",
+      "reason": "Technology-sector development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "StoneX"
       ]
     },
     {
@@ -3425,6 +5115,24 @@
       "official": false,
       "corroboratingSources": [
         "Kotak Neo"
+      ]
+    },
+    {
+      "id": "news-64qa7p",
+      "title": "Nasdaq and S&P 500 notch gains as bruised AI trade steadies - Virginia Business",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdTU3d2trVEpzLWlBVVJ4OXF5a1plN0FuTHhBMWxNZDcyNl9mc1RkblFEeDFsSHg1LXdzNzlZQUlIT3V4SEw3czZYd2FZemJKOTY2ZWxtbVNWNUN0NVRpd1htRmRRYXBJZlhIVk9HU1JXanVBZUR2OVFPSlo5cU5ZMTIyUQ?oc=5",
+      "source": "Virginia Business",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "region": "US",
+      "category": "technology",
+      "relevanceScore": 23,
+      "relevanceLevel": "low",
+      "reason": "Technology-sector development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Virginia Business"
       ]
     },
     {
@@ -3557,6 +5265,24 @@
       ]
     },
     {
+      "id": "news-m15blg",
+      "title": "Can the S&P 500 Rally as Treasury Yields Rise? - Goldman Sachs",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS3FOVkFqcl9uTDhxTmIxcFJMS0c3Zy1wMGNRRGs4MFBzWlZacEZEVjk3V0UxazdjdnNEaHYyZnVkMkxiYTNtV29WRGR0d2JRRlRpLXJ1RWozTzR2RVZsSHRPVnB2T3NBSVBsRWdGRW5kM3hrdk1XdTg3aFMxdGhzZF9ZeW41S1RWdmxvc1lDcjRkQjFjRjduRWJiemQ?oc=5",
+      "source": "Goldman Sachs",
+      "publishedAt": "2026-09-15T07:00:00.000Z",
+      "region": "US",
+      "category": "other_market_moving",
+      "relevanceScore": 23,
+      "relevanceLevel": "low",
+      "reason": "Broader market-moving development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Goldman Sachs"
+      ]
+    },
+    {
       "id": "news-fbevag",
       "title": "Stock Market Weekly Round-Up (Dec 14–18, 2026) - The Indian Awaaz",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBoZzBjNXRRYmY4enh5ak1CNnRCUDdCREg5Q0hKSXJJNDZvY2xVWGttWGdxZWUtbHFOLW5odlRKdW5Id2JIaUtkelJSSjdMTTZRdmVGTlhGX3hnSkJOdWRlUmVMYTNJeE12LU1UakxQM0NDYmxhZC1MYWJtMA?oc=5",
@@ -3590,6 +5316,24 @@
       "official": false,
       "corroboratingSources": [
         "PRESS Insider"
+      ]
+    },
+    {
+      "id": "news-1py1zpn",
+      "title": "US stocks surge violently: Is this the start of a Santa Claus rally, or the last escape door before a 2027 bear market? - Longbridge",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9qRE4ya2Y2TzI4TEpBZl8xemhkZ29zMWpoS2dTSHhLSGVLVXdKR3FTV0VLZ1FJWWwtVXVKMUFXSm9ZYlNZMkFXN1pmZ2F2RWlXakJ3?oc=5",
+      "source": "Longbridge",
+      "publishedAt": "2026-12-18T11:43:15.000Z",
+      "region": "US",
+      "category": "other_market_moving",
+      "relevanceScore": 19,
+      "relevanceLevel": "low",
+      "reason": "Broader market-moving development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Longbridge"
       ]
     },
     {
@@ -3737,6 +5481,24 @@
       ]
     },
     {
+      "id": "news-1doc3bh",
+      "title": "Stock market's biggest risk in 2027, Wall Street rally, Carlsberg India IPO, mutual funds in November and more - LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWlEwUUt1aVBEU285Y3VLNzVlcWZSaC1VczduYW9zQlJhaTYwbGpVM0tjbFQycWktNTJBbnNKZUxRZ2dra0FKSWtNWjRXQnJlbXI0OXJzbnYwdDBDdmtGWjIyT0daM2E1Y0V0V1lGZnExYVZvYUw1X0VPWDlYZUpicjlMZjR4TjNUWFA5V01sbXhLSjU5UENlWGRxc1c?oc=5",
+      "source": "LinkedIn",
+      "publishedAt": "2026-12-17T05:27:37.000Z",
+      "region": "IN",
+      "category": "other_market_moving",
+      "relevanceScore": 15,
+      "relevanceLevel": "low",
+      "reason": "Broader market-moving development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "LinkedIn"
+      ]
+    },
+    {
       "id": "news-ipluir",
       "title": "India Inc Likely to Raise Over $60 Billion in 2027 Through IPOs, Secondary Sales and QIPs, Says Goldman Sachs - Kotak Neo",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVmtMRHBNT0JhZTBaQk0xWTFpQTJDaEs1OHJ4ekVuUTNRTk1QbXhoS0dVdUREc3d3Njdsa3NpeV9jSDJKcjB0NUhxWk9zaXk0YXJId19oZXFudFlWMDNrMjFiN2ZBOTc0RUdaUW9qYXhXSkVnVmFIRFpJQ1JFVXQ2SHRjdFY4Mm5ZNVEzQ2JNdGlTUFFGa2FXaExzU21uQUFSVjgxSVo1Yk5hWDVUTHZmS3ZYZGpYTDVuU2hLRlZaaDAzdVlCNmZ6a2lySWhWeG4tUTZKaGFUbGRhT3VxVVN6SDBzaw?oc=5",
@@ -3788,6 +5550,24 @@
       "official": false,
       "corroboratingSources": [
         "Kotak Neo"
+      ]
+    },
+    {
+      "id": "news-glnx0b",
+      "title": "US stocks rally, powered by tech shares - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaEQzR19LWDJER3ljZUV5MG1lYnZxOHRFZDZhaUQtRGJyVDlncDIxeWVFZWhLX29xTTdUUy1KdUFuLW9oQndCSjJqRm55NmtST1lzVm5ZUUgxM1Vxb3Y1R29ONlRaWDlLMzVTTVduOGZ3OHRtbUNULXdJVVFRUmFMSFRNaGdJRGxPcVBNb09KOGRzYTA?oc=5",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-16T21:24:23.000Z",
+      "region": "US",
+      "category": "other_market_moving",
+      "relevanceScore": 15,
+      "relevanceLevel": "low",
+      "reason": "Broader market-moving development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "Yahoo Finance"
       ]
     },
     {
@@ -3860,6 +5640,24 @@
       "official": false,
       "corroboratingSources": [
         "Invesco"
+      ]
+    },
+    {
+      "id": "news-148kmed",
+      "title": "U.S. Stocks Rise on Continued AI Strength - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZXZIS3BYYkNMOENvVkJxTEJhdU9UckptVUxXdU1vdHBQOVFYTjk0Vk9mMXRGMXFpR3NfMVZxZlU4MDRaMGt5Tk5EbEpDRzJhcE9KYV9yNXp3VlI0UUV3MjdQYUNRYUIyallmQ1c0bjZuR0NnY2VILXd3ZDJxVTlLWFBMMjdDeFU2ckJKSQ?oc=5",
+      "source": "WSJ",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "region": "US",
+      "category": "technology",
+      "relevanceScore": 15,
+      "relevanceLevel": "low",
+      "reason": "Technology-sector development",
+      "matchedStocks": [],
+      "corroboration": 1,
+      "official": false,
+      "corroboratingSources": [
+        "WSJ"
       ]
     },
     {
