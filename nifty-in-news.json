@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-19T10:19:10.528Z",
-  "source": "https://capitallooser.github.io/global-events/nifty50.json",
-  "status": "fallback",
-  "error": "Error: official 403",
+  "updatedAt": "2026-12-19T15:31:26.147Z",
+  "source": "https://archives.nseindia.com/content/indices/ind_nifty50list.csv",
+  "status": "ok",
+  "error": null,
   "items": [
     {
       "symbol": "CIPLA",
       "company": "Cipla Ltd.",
       "industry": "Healthcare",
-      "relevanceLevel": "medium",
-      "relevanceScore": 43,
+      "relevanceLevel": "low",
+      "relevanceScore": 37,
       "reason": "RBI / regulatory action",
       "latestHeadline": "Sun Pharma and Cipla Shares Jump Over 4.5% Each as India-US Trade Deal Eases Pharma Tariff Concerns - Kotak Neo",
       "relatedStoryCount": 1,
@@ -18,54 +18,6 @@
         "Kotak Neo"
       ],
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUk9DRmdWZENrTDdWSVpBM0JHOG5HVVgwaGdNVHdBWkFwc0Y0V2J3anVmbFJmcFk2NEgzZ0tjUEtkd3hrUm5aSExXdzU3QXN5dmhnVTFjbHE0VWt4eVBXZzBuX1lsdnVMTGl3QjJpbThNUkFzYnpaXzVISUJQQXdrUlVsS0tqTXFDS1F5MlE5X0dRQ1AxYU9IUXdIM1pEcTllTWJGMGpHSW5VdmVNMUJ1Y0Y0TnRtRlViYkpsSWJVT01BdG5MU1JyLVBuM2ZmRFNOOE5yNzVmcHk3YTV2VEE?oc=5"
-    },
-    {
-      "symbol": "INFY",
-      "company": "Infosys Ltd.",
-      "industry": "Information Technology",
-      "relevanceLevel": "medium",
-      "relevanceScore": 40,
-      "reason": "Multiple related developments",
-      "latestHeadline": "Infosys Share Price, TCS Share Price Rise as Nifty IT Gains After Accenture Results; HAL Share Price Under Pressure - Kotak Neo",
-      "relatedStoryCount": 4,
-      "publishedAt": "2026-12-18T06:51:20.000Z",
-      "sources": [
-        "Kotak Neo",
-        "NDTV Profit",
-        "Equitymaster",
-        "India Infoline"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVng3S1BpbWY4VHBiOHVkZGZ3eFV4ZUk2bWVHT3NvZFVPc2tlTXM5aURhdllheW9BN1F0VEViZXpCQkFUMU9acllUMHNWOUk3V3pGU2hJdUIwbUJpWmNINlN5cVVNMTBVZ2MycUV6WHk0cktRNXZZbnowR25mZmVHN1RJTUQ5czBnSlF3eEE4di1fSm42c1ZQSzZVbWhaODlPekQ5ZGo3WmZjMkU5UVZQRHUxcDFRZTI3bExKNk5GenNJUFVESU05Z0tHMk44SEtJUGZYUEVtTlNBZktIVnhBNjVXUGxEUQ?oc=5"
-    },
-    {
-      "symbol": "ITC",
-      "company": "ITC Ltd.",
-      "industry": "Fast Moving Consumer Goods",
-      "relevanceLevel": "medium",
-      "relevanceScore": 40,
-      "reason": "Earnings / guidance",
-      "latestHeadline": "Stock Market Highlights: Sensex Ends Flat, Nifty At 25,660; Trent, ITC Gain, Infosys, Wipro Drag - NDTV Profit",
-      "relatedStoryCount": 1,
-      "publishedAt": "2026-12-17T13:21:26.000Z",
-      "sources": [
-        "NDTV Profit"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQalBwMk5iX1diM09fNUNfVm1tZTJndFAzMDRsY3E3Vk9BTVFjU01lZ2U4aEJzNmdZWngxMXdWOG9TRmQ2UVJNV0M3bzJkQzNBaFNDZkNMR0J5ZnA0VkNQZHY2UjliYkdFdlM1azdBQnJId0tGbkRxYTVVY1MyWmJkTy15WGQ4RHI4ZlhIbWFkdDBLbkhJSURud0ZYZ1BjRHlLLWFaS3o1aV9VUEx4SmdQTmVseGhpaEhXSHNLMzlEaW1UZGRLZmpIZV9YRDlpSGFHVTlJUXVUNFBMVjFCV1Rmc3N6bWhYXzVPcmh0RUJCaFRlRHpxcjFNV1p5UUROX1E4QmJhaTVjdzlmM3NNc3lMems1eWd3clJsYjNRUlA2VdIBpwJBVV95cUxPLXVMMldxem9EZ0N3SFlVaE0ybkpheGZxZTJYUXRTWlc4aEZfMzhYRzk4b21MSjBjM2pmLXdKQ050MVlqNV9wNEJJYzZlRm01bG1ZNkFZTWFuc2xMR2MyQmZmcDgxMC1CX3U3c2w1MXlkd0hZVTh4X0RXRHhrSGRMV1EwY1ZwRGp0azdJZ0lpSXhmQ201clBKTVB1c2xRU083bFpic0Vrbmd4TWVXLVBXTFFJOXJNSTJyaE1ZSEZlRXA2Z3o3V2poQ2ZLX0Mwbjh2dmpjRW94Q0FnY2loNzRzaXI2aFpvVHNkcDU0S1RWeU5xajhENllNY1VOMVlOMHdCV0Q2WjJkNElsT0JqMVgxNTZ5UE9uRDI5eWkxQjBuQUNsMkVhbWU0?oc=5"
-    },
-    {
-      "symbol": "TRENT",
-      "company": "Trent Ltd.",
-      "industry": "Consumer Services",
-      "relevanceLevel": "medium",
-      "relevanceScore": 40,
-      "reason": "Earnings / guidance",
-      "latestHeadline": "Stock Market Highlights: Sensex Ends Flat, Nifty At 25,660; Trent, ITC Gain, Infosys, Wipro Drag - NDTV Profit",
-      "relatedStoryCount": 1,
-      "publishedAt": "2026-12-17T13:21:26.000Z",
-      "sources": [
-        "NDTV Profit"
-      ],
-      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQalBwMk5iX1diM09fNUNfVm1tZTJndFAzMDRsY3E3Vk9BTVFjU01lZ2U4aEJzNmdZWngxMXdWOG9TRmQ2UVJNV0M3bzJkQzNBaFNDZkNMR0J5ZnA0VkNQZHY2UjliYkdFdlM1azdBQnJId0tGbkRxYTVVY1MyWmJkTy15WGQ4RHI4ZlhIbWFkdDBLbkhJSURud0ZYZ1BjRHlLLWFaS3o1aV9VUEx4SmdQTmVseGhpaEhXSHNLMzlEaW1UZGRLZmpIZV9YRDlpSGFHVTlJUXVUNFBMVjFCV1Rmc3N6bWhYXzVPcmh0RUJCaFRlRHpxcjFNV1p5UUROX1E4QmJhaTVjdzlmM3NNc3lMems1eWd3clJsYjNRUlA2VdIBpwJBVV95cUxPLXVMMldxem9EZ0N3SFlVaE0ybkpheGZxZTJYUXRTWlc4aEZfMzhYRzk4b21MSjBjM2pmLXdKQ050MVlqNV9wNEJJYzZlRm01bG1ZNkFZTWFuc2xMR2MyQmZmcDgxMC1CX3U3c2w1MXlkd0hZVTh4X0RXRHhrSGRMV1EwY1ZwRGp0azdJZ0lpSXhmQ201clBKTVB1c2xRU083bFpic0Vrbmd4TWVXLVBXTFFJOXJNSTJyaE1ZSEZlRXA2Z3o3V2poQ2ZLX0Mwbjh2dmpjRW94Q0FnY2loNzRzaXI2aFpvVHNkcDU0S1RWeU5xajhENllNY1VOMVlOMHdCV0Q2WjJkNElsT0JqMVgxNTZ5UE9uRDI5eWkxQjBuQUNsMkVhbWU0?oc=5"
     },
     {
       "symbol": "BSE",
@@ -99,6 +51,23 @@
         "India Today"
       ],
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdzRINUE1NXM5ME83LTdTNF93Ri14eHg5dWE1b09Pb0lWVC1SMWJrUU9KOGdwMWNUeV9OXzBadXE1ZFRxdGNQckgyNWNuOGtDZjhSb3VJMmI4T3dnYkdNM0dXWTFEdzJYZ0ZQNnpKVF9wWERfMHk2WXV4UVNBYWI0RUFDSF9iaGFKNUlZa1NBVElET2plcUtyS2JiektqYVlKMHJyS2hWZEtTWkwzeEpKNldjNDVMcGtLdldGS2NXZXVpT2hKWEttTEFzWnE1cldmREE3LTJUYTJ3c2Nic3fSAeMBQVVfeXFMT2tBV1VaQWxEQnZaWGtjUWw2ZEhHRFo4YXBlTTcxVFFja0h2SDBIU0VRd3FiUnJlVFhPTTYycEJwZlBYbnlBVnFVemQ4N0cxOUVYdEppQWVibGdEdHNTcG5IcjI5UHlKZVE4SDZtSnlOMThlUzRrR2pDNTlvWkhzUE9WbEVKdDh4YnRyc3R3ZG1oYmpZMTZtdzFLVXAyMkZVdzV0YmhpQTBRNEpoUTRjSnVKTjV3LUE4YWZtMXJoSVNpdEhpY2ZFUVY5RFVpaS1IakdpOEtrSzBqSmZXUWZBaURHUGc?oc=5"
+    },
+    {
+      "symbol": "INFY",
+      "company": "Infosys Ltd.",
+      "industry": "Information Technology",
+      "relevanceLevel": "low",
+      "relevanceScore": 27,
+      "reason": "Company-specific development",
+      "latestHeadline": "Infosys Share Price, TCS Share Price Rise as Nifty IT Gains After Accenture Results; HAL Share Price Under Pressure - Kotak Neo",
+      "relatedStoryCount": 3,
+      "publishedAt": "2026-12-18T06:51:20.000Z",
+      "sources": [
+        "Kotak Neo",
+        "Equitymaster",
+        "India Infoline"
+      ],
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVng3S1BpbWY4VHBiOHVkZGZ3eFV4ZUk2bWVHT3NvZFVPc2tlTXM5aURhdllheW9BN1F0VEViZXpCQkFUMU9acllUMHNWOUk3V3pGU2hJdUIwbUJpWmNINlN5cVVNMTBVZ2MycUV6WHk0cktRNXZZbnowR25mZmVHN1RJTUQ5czBnSlF3eEE4di1fSm42c1ZQSzZVbWhaODlPekQ5ZGo3WmZjMkU5UVZQRHUxcDFRZTI3bExKNk5GenNJUFVESU05Z0tHMk44SEtJUGZYUEVtTlNBZktIVnhBNjVXUGxEUQ?oc=5"
     },
     {
       "symbol": "TCS",
