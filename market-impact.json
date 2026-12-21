@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T20:18:38Z",
+  "updatedAt": "2026-12-21T23:16:15Z",
   "methodology": {
     "minimumDirectionalSample": 8,
     "oneDayDefinition": "Close-to-close first reaction session",
@@ -26,22 +26,22 @@
     "sp500": {
       "label": "S&P 500",
       "priceSource": "Yahoo Finance chart",
-      "points": 2254
+      "points": 2255
     },
     "nasdaq": {
       "label": "Nasdaq Composite",
       "priceSource": "Yahoo Finance chart",
-      "points": 2254
+      "points": 2255
     },
     "gold": {
       "label": "Gold",
       "priceSource": "Yahoo Finance chart",
-      "points": 2256
+      "points": 2257
     },
     "crude": {
       "label": "WTI Crude Oil",
       "priceSource": "Yahoo Finance chart",
-      "points": 2256
+      "points": 2257
     },
     "usdinr": {
       "label": "USD/INR",
@@ -51,7 +51,7 @@
     "bitcoin": {
       "label": "Bitcoin",
       "priceSource": "Yahoo Finance chart",
-      "points": 3276
+      "points": 3277
     }
   },
   "eventTypes": {
@@ -3146,22 +3146,22 @@
       "sp500": {
         "status": "ok",
         "source": "Yahoo Finance chart",
-        "points": 2254
+        "points": 2255
       },
       "nasdaq": {
         "status": "ok",
         "source": "Yahoo Finance chart",
-        "points": 2254
+        "points": 2255
       },
       "gold": {
         "status": "ok",
         "source": "Yahoo Finance chart",
-        "points": 2256
+        "points": 2257
       },
       "crude": {
         "status": "ok",
         "source": "Yahoo Finance chart",
-        "points": 2256
+        "points": 2257
       },
       "usdinr": {
         "status": "ok",
@@ -3171,7 +3171,7 @@
       "bitcoin": {
         "status": "ok",
         "source": "Yahoo Finance chart",
-        "points": 3276
+        "points": 3277
       }
     }
   }
