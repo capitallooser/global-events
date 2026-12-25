@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T08:35:13Z",
+  "updatedAt": "2026-12-25T15:57:46Z",
   "instruments": [
     {
       "key": "nifty",
@@ -9,7 +9,7 @@
       "changePct": -0.962,
       "sourceTimestamp": "2026-12-24T10:00:00Z",
       "sourceName": "Yahoo Finance",
-      "status": "Delayed"
+      "status": "Last available"
     },
     {
       "key": "banknifty",
@@ -19,7 +19,7 @@
       "changePct": -0.021,
       "sourceTimestamp": "2026-12-24T10:00:00Z",
       "sourceName": "Yahoo Finance",
-      "status": "Delayed"
+      "status": "Last available"
     },
     {
       "key": "sensex",
@@ -29,7 +29,7 @@
       "changePct": -0.993,
       "sourceTimestamp": "2026-12-24T10:00:00Z",
       "sourceName": "Yahoo Finance",
-      "status": "Delayed"
+      "status": "Last available"
     },
     {
       "key": "sp500",
@@ -84,10 +84,10 @@
     {
       "key": "bitcoin",
       "label": "Bitcoin",
-      "price": 49807.4805,
-      "change": 614.6685,
-      "changePct": 1.25,
-      "sourceTimestamp": "2026-12-25T08:35:09Z",
+      "price": 49355.0508,
+      "change": 162.2388,
+      "changePct": 0.33,
+      "sourceTimestamp": "2026-12-25T15:57:45Z",
       "sourceName": "Yahoo Finance",
       "status": "Live"
     }
