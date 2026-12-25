@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-25T01:53:24Z",
+  "updatedAt": "2026-12-25T08:35:13Z",
   "instruments": [
     {
       "key": "nifty",
       "label": "NIFTY 50",
       "price": 25280.4004,
-      "change": -282.1996,
-      "changePct": -1.104,
+      "change": -245.5996,
+      "changePct": -0.962,
       "sourceTimestamp": "2026-12-24T10:00:00Z",
       "sourceName": "Yahoo Finance",
       "status": "Delayed"
@@ -15,8 +15,8 @@
       "key": "banknifty",
       "label": "Bank NIFTY",
       "price": 62977.1016,
-      "change": 70.2016,
-      "changePct": 0.112,
+      "change": -13.3984,
+      "changePct": -0.021,
       "sourceTimestamp": "2026-12-24T10:00:00Z",
       "sourceName": "Yahoo Finance",
       "status": "Delayed"
@@ -25,8 +25,8 @@
       "key": "sensex",
       "label": "Sensex",
       "price": 82141.1875,
-      "change": -1136.6125,
-      "changePct": -1.365,
+      "change": -824.1125,
+      "changePct": -0.993,
       "sourceTimestamp": "2026-12-24T10:00:00Z",
       "sourceName": "Yahoo Finance",
       "status": "Delayed"
@@ -74,20 +74,20 @@
     {
       "key": "usdinr",
       "label": "USD/INR",
-      "price": 92.827,
-      "change": 0.0,
-      "changePct": 0.0,
-      "sourceTimestamp": "2026-12-25T00:17:23Z",
+      "price": 92.93,
+      "change": 0.103,
+      "changePct": 0.111,
+      "sourceTimestamp": "2026-12-25T03:30:19Z",
       "sourceName": "Yahoo Finance",
       "status": "Delayed"
     },
     {
       "key": "bitcoin",
       "label": "Bitcoin",
-      "price": 49523.2891,
-      "change": 330.4771,
-      "changePct": 0.672,
-      "sourceTimestamp": "2026-12-25T01:53:21Z",
+      "price": 49807.4805,
+      "change": 614.6685,
+      "changePct": 1.25,
+      "sourceTimestamp": "2026-12-25T08:35:09Z",
       "sourceName": "Yahoo Finance",
       "status": "Live"
     }
