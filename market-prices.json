@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T01:19:34Z",
+  "updatedAt": "2026-12-26T07:28:05Z",
   "instruments": [
     {
       "key": "nifty",
@@ -25,7 +25,7 @@
       "key": "sensex",
       "label": "Sensex",
       "price": 82141.1875,
-      "change": -824.1125,
+      "change": -824.1425,
       "changePct": -0.993,
       "sourceTimestamp": "2026-12-24T10:00:00Z",
       "sourceName": "Yahoo Finance",
@@ -79,15 +79,15 @@
       "changePct": 0.111,
       "sourceTimestamp": "2026-12-25T03:30:00Z",
       "sourceName": "Yahoo Finance",
-      "status": "Delayed"
+      "status": "Last available"
     },
     {
       "key": "bitcoin",
       "label": "Bitcoin",
-      "price": 49883.8516,
-      "change": 25.9686,
-      "changePct": 0.052,
-      "sourceTimestamp": "2026-12-26T01:19:30Z",
+      "price": 48981.5,
+      "change": -876.383,
+      "changePct": -1.758,
+      "sourceTimestamp": "2026-12-26T07:28:00Z",
       "sourceName": "Yahoo Finance",
       "status": "Live"
     }
