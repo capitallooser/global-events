@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T12:56:58Z",
+  "updatedAt": "2026-12-29T20:42:04Z",
   "instruments": [
     {
       "key": "nifty",
@@ -34,60 +34,60 @@
     {
       "key": "sp500",
       "label": "S&P 500",
-      "price": 7418.9702,
-      "change": -11.9598,
-      "changePct": -0.161,
-      "sourceTimestamp": "2026-12-28T21:00:00Z",
+      "price": 7394.0801,
+      "change": -24.8899,
+      "changePct": -0.335,
+      "sourceTimestamp": "2026-12-29T20:42:04Z",
       "sourceName": "Yahoo Finance",
-      "status": "Delayed"
+      "status": "Live"
     },
     {
       "key": "nasdaq",
       "label": "Nasdaq Composite",
-      "price": 25090.6309,
-      "change": -96.5191,
-      "changePct": -0.383,
-      "sourceTimestamp": "2026-12-28T21:00:00Z",
+      "price": 24939.6211,
+      "change": -151.0089,
+      "changePct": -0.602,
+      "sourceTimestamp": "2026-12-29T20:42:03Z",
       "sourceName": "Yahoo Finance",
-      "status": "Delayed"
+      "status": "Live"
     },
     {
       "key": "gold",
       "label": "Gold",
-      "price": 3602.2,
-      "change": -0.9,
-      "changePct": -0.025,
-      "sourceTimestamp": "2026-12-29T12:46:56Z",
+      "price": 3554.1001,
+      "change": -48.9999,
+      "changePct": -1.36,
+      "sourceTimestamp": "2026-12-29T20:32:00Z",
       "sourceName": "Yahoo Finance",
       "status": "Live"
     },
     {
       "key": "crude",
       "label": "WTI Crude Oil",
-      "price": 79.9,
-      "change": 0.01,
-      "changePct": 0.013,
-      "sourceTimestamp": "2026-12-29T12:46:56Z",
+      "price": 78.81,
+      "change": -1.08,
+      "changePct": -1.352,
+      "sourceTimestamp": "2026-12-29T20:31:18Z",
       "sourceName": "Yahoo Finance",
       "status": "Live"
     },
     {
       "key": "usdinr",
       "label": "USD/INR",
-      "price": 93.5725,
-      "change": 0.0925,
-      "changePct": 0.099,
-      "sourceTimestamp": "2026-12-29T10:02:33Z",
+      "price": 93.567,
+      "change": 0.087,
+      "changePct": 0.093,
+      "sourceTimestamp": "2026-12-29T19:58:34Z",
       "sourceName": "Yahoo Finance",
-      "status": "Delayed"
+      "status": "Live"
     },
     {
       "key": "bitcoin",
       "label": "Bitcoin",
-      "price": 48317.1016,
-      "change": -648.4084,
-      "changePct": -1.324,
-      "sourceTimestamp": "2026-12-29T12:56:56Z",
+      "price": 47887.6016,
+      "change": -1077.9084,
+      "changePct": -2.201,
+      "sourceTimestamp": "2026-12-29T20:42:01Z",
       "sourceName": "Yahoo Finance",
       "status": "Live"
     }
