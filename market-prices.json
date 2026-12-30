@@ -1,93 +1,93 @@
 {
-  "updatedAt": "2026-12-30T08:40:57Z",
+  "updatedAt": "2026-12-30T16:35:41Z",
   "instruments": [
     {
       "key": "nifty",
       "label": "NIFTY 50",
-      "price": 25098.3496,
-      "change": -292.3504,
-      "changePct": -1.151,
-      "sourceTimestamp": "2026-12-30T08:40:56Z",
+      "price": 25078.6504,
+      "change": -312.0496,
+      "changePct": -1.229,
+      "sourceTimestamp": "2026-12-30T10:00:00Z",
       "sourceName": "Yahoo Finance",
-      "status": "Live"
+      "status": "Delayed"
     },
     {
       "key": "banknifty",
       "label": "Bank NIFTY",
-      "price": 62578.1992,
-      "change": -813.6008,
-      "changePct": -1.283,
-      "sourceTimestamp": "2026-12-30T08:40:57Z",
+      "price": 62653.4492,
+      "change": -738.3508,
+      "changePct": -1.165,
+      "sourceTimestamp": "2026-12-30T10:00:00Z",
       "sourceName": "Yahoo Finance",
-      "status": "Live"
+      "status": "Delayed"
     },
     {
       "key": "sensex",
       "label": "Sensex",
-      "price": 81594.9219,
-      "change": -924.1781,
-      "changePct": -1.12,
-      "sourceTimestamp": "2026-12-30T08:25:55Z",
+      "price": 81642.6875,
+      "change": -876.4125,
+      "changePct": -1.062,
+      "sourceTimestamp": "2026-12-30T10:00:00Z",
       "sourceName": "Yahoo Finance",
-      "status": "Live"
+      "status": "Delayed"
     },
     {
       "key": "sp500",
       "label": "S&P 500",
-      "price": 7393.3999,
-      "change": -25.5701,
-      "changePct": -0.345,
-      "sourceTimestamp": "2026-12-29T21:00:00Z",
+      "price": 7352.9702,
+      "change": -40.4298,
+      "changePct": -0.547,
+      "sourceTimestamp": "2026-12-30T16:35:40Z",
       "sourceName": "Yahoo Finance",
-      "status": "Delayed"
+      "status": "Live"
     },
     {
       "key": "nasdaq",
       "label": "Nasdaq Composite",
-      "price": 24936.332,
-      "change": -154.298,
-      "changePct": -0.615,
-      "sourceTimestamp": "2026-12-29T21:00:00Z",
+      "price": 24787.4453,
+      "change": -148.8867,
+      "changePct": -0.597,
+      "sourceTimestamp": "2026-12-30T16:35:39Z",
       "sourceName": "Yahoo Finance",
-      "status": "Delayed"
+      "status": "Live"
     },
     {
       "key": "gold",
       "label": "Gold",
-      "price": 3568.6001,
-      "change": 4.4001,
-      "changePct": 0.123,
-      "sourceTimestamp": "2026-12-30T08:30:53Z",
+      "price": 3543.7,
+      "change": -20.5,
+      "changePct": -0.575,
+      "sourceTimestamp": "2026-12-30T16:04:58Z",
       "sourceName": "Yahoo Finance",
       "status": "Live"
     },
     {
       "key": "crude",
       "label": "WTI Crude Oil",
-      "price": 77.87,
-      "change": -1.06,
-      "changePct": -1.343,
-      "sourceTimestamp": "2026-12-30T08:30:54Z",
+      "price": 76.8,
+      "change": -2.13,
+      "changePct": -2.699,
+      "sourceTimestamp": "2026-12-30T16:04:53Z",
       "sourceName": "Yahoo Finance",
       "status": "Live"
     },
     {
       "key": "usdinr",
       "label": "USD/INR",
-      "price": 93.7175,
-      "change": 0.1505,
-      "changePct": 0.161,
-      "sourceTimestamp": "2026-12-30T08:40:53Z",
+      "price": 93.675,
+      "change": 0.108,
+      "changePct": 0.115,
+      "sourceTimestamp": "2026-12-30T16:04:22Z",
       "sourceName": "Yahoo Finance",
       "status": "Live"
     },
     {
       "key": "bitcoin",
       "label": "Bitcoin",
-      "price": 48703.9883,
-      "change": 670.2653,
-      "changePct": 1.395,
-      "sourceTimestamp": "2026-12-30T08:40:51Z",
+      "price": 48846.1602,
+      "change": 812.4372,
+      "changePct": 1.691,
+      "sourceTimestamp": "2026-12-30T16:35:38Z",
       "sourceName": "Yahoo Finance",
       "status": "Live"
     }
