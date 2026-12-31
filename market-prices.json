@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T18:06:34Z",
+  "updatedAt": "2026-12-31T23:30:43Z",
   "instruments": [
     {
       "key": "nifty",
@@ -34,40 +34,40 @@
     {
       "key": "sp500",
       "label": "S&P 500",
-      "price": 7232.1602,
-      "change": -99.2798,
-      "changePct": -1.354,
-      "sourceTimestamp": "2026-12-31T18:06:33Z",
+      "price": 7265.6099,
+      "change": -65.8301,
+      "changePct": -0.898,
+      "sourceTimestamp": "2026-12-31T21:00:00Z",
       "sourceName": "Yahoo Finance",
-      "status": "Live"
+      "status": "Delayed"
     },
     {
       "key": "nasdaq",
       "label": "Nasdaq Composite",
-      "price": 24339.0898,
-      "change": -390.7282,
-      "changePct": -1.58,
-      "sourceTimestamp": "2026-12-31T18:06:33Z",
+      "price": 24493.168,
+      "change": -236.65,
+      "changePct": -0.957,
+      "sourceTimestamp": "2026-12-31T21:00:00Z",
       "sourceName": "Yahoo Finance",
-      "status": "Live"
+      "status": "Delayed"
     },
     {
       "key": "gold",
       "label": "Gold",
-      "price": 3593.7,
-      "change": 60.1,
-      "changePct": 1.701,
-      "sourceTimestamp": "2026-12-31T17:04:57Z",
+      "price": 3588.9,
+      "change": 55.3,
+      "changePct": 1.565,
+      "sourceTimestamp": "2026-12-31T21:59:55Z",
       "sourceName": "Yahoo Finance",
       "status": "Delayed"
     },
     {
       "key": "crude",
       "label": "WTI Crude Oil",
-      "price": 80.94,
-      "change": 4.58,
-      "changePct": 5.998,
-      "sourceTimestamp": "2026-12-31T17:04:56Z",
+      "price": 80.64,
+      "change": 4.28,
+      "changePct": 5.605,
+      "sourceTimestamp": "2026-12-31T21:59:58Z",
       "sourceName": "Yahoo Finance",
       "status": "Delayed"
     },
@@ -84,10 +84,10 @@
     {
       "key": "bitcoin",
       "label": "Bitcoin",
-      "price": 49061.1992,
-      "change": -879.9608,
-      "changePct": -1.762,
-      "sourceTimestamp": "2026-12-31T18:06:28Z",
+      "price": 49191.3984,
+      "change": -749.7616,
+      "changePct": -1.501,
+      "sourceTimestamp": "2026-12-31T23:30:33Z",
       "sourceName": "Yahoo Finance",
       "status": "Live"
     }
