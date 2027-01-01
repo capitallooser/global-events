@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2027-01-01T03:58:52Z",
+  "updatedAt": "2027-01-01T12:35:03Z",
   "instruments": [
     {
       "key": "nifty",
       "label": "NIFTY 50",
-      "price": 25203.4492,
-      "change": -106.4508,
-      "changePct": -0.421,
-      "sourceTimestamp": "2027-01-01T03:58:51Z",
+      "price": 25275.5,
+      "change": 196.8,
+      "changePct": 0.785,
+      "sourceTimestamp": "2027-01-01T10:00:00Z",
       "sourceName": "Yahoo Finance",
-      "status": "Live"
+      "status": "Delayed"
     },
     {
       "key": "banknifty",
       "label": "Bank NIFTY",
-      "price": 62683.5,
-      "change": -276.05,
-      "changePct": -0.438,
-      "sourceTimestamp": "2027-01-01T03:58:51Z",
+      "price": 62838.0,
+      "change": 184.6,
+      "changePct": 0.295,
+      "sourceTimestamp": "2027-01-01T10:00:00Z",
       "sourceName": "Yahoo Finance",
-      "status": "Live"
+      "status": "Delayed"
     },
     {
       "key": "sensex",
       "label": "Sensex",
-      "price": 82051.02,
-      "change": -198.17,
-      "changePct": -0.241,
-      "sourceTimestamp": "2027-01-01T03:43:50Z",
+      "price": 82228.8281,
+      "change": 682.4281,
+      "changePct": 0.837,
+      "sourceTimestamp": "2027-01-01T10:00:00Z",
       "sourceName": "Yahoo Finance",
-      "status": "Live"
+      "status": "Delayed"
     },
     {
       "key": "sp500",
@@ -74,20 +74,20 @@
     {
       "key": "usdinr",
       "label": "USD/INR",
-      "price": 93.565,
-      "change": -0.015,
-      "changePct": -0.016,
-      "sourceTimestamp": "2027-01-01T03:58:48Z",
+      "price": 93.555,
+      "change": -0.025,
+      "changePct": -0.027,
+      "sourceTimestamp": "2027-01-01T10:02:55Z",
       "sourceName": "Yahoo Finance",
-      "status": "Live"
+      "status": "Delayed"
     },
     {
       "key": "bitcoin",
       "label": "Bitcoin",
-      "price": 49149.9297,
-      "change": -172.5083,
-      "changePct": -0.35,
-      "sourceTimestamp": "2027-01-01T03:58:43Z",
+      "price": 49379.3711,
+      "change": 56.9331,
+      "changePct": 0.115,
+      "sourceTimestamp": "2027-01-01T12:34:59Z",
       "sourceName": "Yahoo Finance",
       "status": "Live"
     }
