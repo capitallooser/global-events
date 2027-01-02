@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2027-01-02T01:31:34Z",
+  "updatedAt": "2027-01-02T08:26:13Z",
   "instruments": [
     {
       "key": "nifty",
       "label": "NIFTY 50",
       "price": 25275.5,
-      "change": 196.8,
-      "changePct": 0.785,
+      "change": -34.4,
+      "changePct": -0.136,
       "sourceTimestamp": "2027-01-01T10:00:00Z",
       "sourceName": "Yahoo Finance",
       "status": "Delayed"
@@ -15,8 +15,8 @@
       "key": "banknifty",
       "label": "Bank NIFTY",
       "price": 62838.0,
-      "change": 184.6,
-      "changePct": 0.295,
+      "change": -121.55,
+      "changePct": -0.193,
       "sourceTimestamp": "2027-01-01T10:00:00Z",
       "sourceName": "Yahoo Finance",
       "status": "Delayed"
@@ -25,8 +25,8 @@
       "key": "sensex",
       "label": "Sensex",
       "price": 82228.8281,
-      "change": 682.4281,
-      "changePct": 0.837,
+      "change": -20.3719,
+      "changePct": -0.025,
       "sourceTimestamp": "2027-01-01T10:00:00Z",
       "sourceName": "Yahoo Finance",
       "status": "Delayed"
@@ -84,10 +84,10 @@
     {
       "key": "bitcoin",
       "label": "Bitcoin",
-      "price": 47050.9688,
-      "change": -286.4713,
-      "changePct": -0.605,
-      "sourceTimestamp": "2027-01-02T01:31:34Z",
+      "price": 46807.9688,
+      "change": -529.4713,
+      "changePct": -1.119,
+      "sourceTimestamp": "2027-01-02T08:26:10Z",
       "sourceName": "Yahoo Finance",
       "status": "Live"
     }
