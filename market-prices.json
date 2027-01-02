@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T20:28:41Z",
+  "updatedAt": "2027-01-02T01:31:34Z",
   "instruments": [
     {
       "key": "nifty",
@@ -39,7 +39,7 @@
       "changePct": -0.898,
       "sourceTimestamp": "2026-12-31T21:00:00Z",
       "sourceName": "Yahoo Finance",
-      "status": "Delayed"
+      "status": "Last available"
     },
     {
       "key": "nasdaq",
@@ -49,7 +49,7 @@
       "changePct": -0.957,
       "sourceTimestamp": "2026-12-31T21:00:00Z",
       "sourceName": "Yahoo Finance",
-      "status": "Delayed"
+      "status": "Last available"
     },
     {
       "key": "gold",
@@ -59,7 +59,7 @@
       "changePct": 1.565,
       "sourceTimestamp": "2026-12-31T21:59:55Z",
       "sourceName": "Yahoo Finance",
-      "status": "Delayed"
+      "status": "Last available"
     },
     {
       "key": "crude",
@@ -69,7 +69,7 @@
       "changePct": 5.605,
       "sourceTimestamp": "2026-12-31T21:59:58Z",
       "sourceName": "Yahoo Finance",
-      "status": "Delayed"
+      "status": "Last available"
     },
     {
       "key": "usdinr",
@@ -77,17 +77,17 @@
       "price": 93.555,
       "change": -0.025,
       "changePct": -0.027,
-      "sourceTimestamp": "2027-01-01T10:02:55Z",
+      "sourceTimestamp": "2027-01-01T10:00:00Z",
       "sourceName": "Yahoo Finance",
       "status": "Delayed"
     },
     {
       "key": "bitcoin",
       "label": "Bitcoin",
-      "price": 48896.3711,
-      "change": -426.0669,
-      "changePct": -0.864,
-      "sourceTimestamp": "2027-01-01T20:28:36Z",
+      "price": 47050.9688,
+      "change": -286.4713,
+      "changePct": -0.605,
+      "sourceTimestamp": "2027-01-02T01:31:34Z",
       "sourceName": "Yahoo Finance",
       "status": "Live"
     }
